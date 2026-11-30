@@ -67,6 +67,7 @@ Branch `claude/blissful-hamilton-k7clws` (push only there, no PRs). All code is 
 - **Current job**: `output/` (`job.json`, `storyboard.json`, `staged/`, `qa_report.md`). The saved Flow top-down clip is at `input/flow_topdown_dbcurl_alfonso.mp4`.
 
 ## Key decisions
+- **Titles behind him (Alfonso 2026-11-30):** Pull Day stays as sent. He asked why no title was behind him: going front_only to save time when he says "hurry" was the Director's shortcut. Next time do the full layered attempt (y sweep, then front_only only where it fails) even if he asks to hurry; tell him it takes ~4 min per title.
 - **AI angles = Higgsfield Kling 3.0 Omni image-reference 720p** (`kling_o3_image_reference`, std, 3 s, silent) on his credits; Director runs it (standing answer 12). Balance 2026-11-20: 908 credits (plus plan). (Alfonso's standing rules)
 - **90 seconds, hard rule.** Every video is 90s ±1s (`config.yaml` `video_length`).
 - **Footage and music**: all footage he gives is his. Only his own songs. The footage's baked-in music is always muted; his chosen song never is.
