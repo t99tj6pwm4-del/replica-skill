@@ -19,9 +19,9 @@
     "semantic_hash": ""
   },
   "posted/ledger.json": {
-    "mtime": 1795521134.6783721,
-    "seen": 1795859052.1410432,
-    "ast_hash": "478a211522067326fdf0b770f2c37a84",
+    "mtime": 1795861778.055461,
+    "seen": 1796013732.922425,
+    "ast_hash": "5ecd048c0fa96d64aa73790e728ba733",
     "semantic_hash": ""
   },
   "remotion/package.json": {
@@ -139,9 +139,9 @@
     "semantic_hash": ""
   },
   "scripts/layered_title.py": {
-    "mtime": 1795422185.480205,
-    "seen": 1795423161.1835415,
-    "ast_hash": "c90428a43e2562e61de0136f666e7876",
+    "mtime": 1796013714.3932443,
+    "seen": 1796013732.9225192,
+    "ast_hash": "1f62e63eef0ff695edd827ac028842ba",
     "semantic_hash": ""
   },
   "scripts/multicam_generate.py": {
@@ -211,9 +211,9 @@
     "semantic_hash": ""
   },
   "HANDOVER.md": {
-    "mtime": 1795858604.759576,
-    "seen": 1795859052.141358,
-    "ast_hash": "05d0b3356b4ba8a47c87ab82e7de9465",
+    "mtime": 1796013701.439392,
+    "seen": 1796013732.9225948,
+    "ast_hash": "66216b442e867724c1cc870e7ac2ab00",
     "semantic_hash": ""
   },
   "README.md": {
@@ -685,9 +685,9 @@
     "semantic_hash": ""
   },
   "posted/style_rotation.json": {
-    "mtime": 1795520968.1329446,
-    "seen": 1795859052.1410468,
-    "ast_hash": "323db8e5bbf5b2fa92dd9489e03d8fed",
+    "mtime": 1795861385.1672642,
+    "seen": 1796013732.9224298,
+    "ast_hash": "a912900f4c50ea3b9da0a820047ae36e",
     "semantic_hash": ""
   },
   "scripts/library_sfx.py": {

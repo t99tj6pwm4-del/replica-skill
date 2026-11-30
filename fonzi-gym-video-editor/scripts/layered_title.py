@@ -230,14 +230,16 @@ def build(base: Path, out: Path, at: float, dur: float, first: str, last: str, i
     frames = sorted((tmp / "in").glob("f*.png"))
     if not frames:
         die("layered title: could not read frames from the video")
-    session, model = cut_session()
+    # front_only with all three line positions given: no word goes behind him, so no cut-out is needed (saves ~4 min
+    # and ~13 GB per title; Director 2026-11-30)
+    skip_cut = front_only and all((ys or {}).get(k) for k in ("first_y", "intro_y", "last_y"))
+    session, model = (None, "none (front_only)") if skip_cut else cut_session()
     par = title_cfg().get("parallax") or {}
     on = bool(par.get("enabled", True))
     back_push, front_push = (float(par.get("back_push", 0.03)), float(par.get("front_push", 0.05))) if on else (0, 0)
     drift = float(par.get("drift_px", 12)) if on else 0.0
-    raws = raw_masks(session, model, frames)
-    first_mask = raws[0]
-    y1, y2, yi = layout(first_mask)
+    raws = None if skip_cut else raw_masks(session, model, frames)
+    y1, y2, yi = (0, 0, 0) if skip_cut else layout(raws[0])
     ys = ys or {}   # optional fixed line positions (pixels from the top), e.g. for a chest-up shot
     y1, yi, y2 = int(ys.get("first_y") or y1), int(ys.get("intro_y") or yi), int(ys.get("last_y") or y2)
     big1 = fit_font(SERIF, first.upper(), int(W * WIDTH_FRAC))
@@ -251,7 +253,7 @@ def build(base: Path, out: Path, at: float, dur: float, first: str, last: str, i
     front = text_layer(last.upper(), big2, y2)
     line = text_layer(intro, small, yi) if intro.strip() else Image.new("RGBA", (W, H), (0, 0, 0, 0))
     covered = []
-    masks = smooth_masks(raws, hold=hold_mask)
+    masks = None if skip_cut else smooth_masks(raws, hold=hold_mask)
     n = max(1, len(frames) - 1)
     behind0, front0, line0 = behind, front, line
     # the text_look once per word (shadow + 2 white glows + sharp white), then moved with the virtual camera
@@ -264,9 +266,10 @@ def build(base: Path, out: Path, at: float, dur: float, first: str, last: str, i
         behind_look = depth_move(behind_l, y1, t, back_push, -drift)
         front = depth_move(front_l, y2, t, front_push, drift)         # front words drift down, grow more
         line = depth_move(line_l, yi, t, front_push, drift)
-        mask = drop_specks(masks[k], behind)
-        person = img.copy()
-        person.putalpha(mask)
+        if not skip_cut:
+            mask = drop_specks(masks[k], behind)
+            person = img.copy()
+            person.putalpha(mask)
         if front_only:   # no word behind him: the first word is drawn in front too, same look
             comp = Image.alpha_composite(img, behind_look)
         else:
