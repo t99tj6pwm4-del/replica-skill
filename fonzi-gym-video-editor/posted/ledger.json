@@ -181,6 +181,32 @@
       "posted_at": "2026-11-28 10:29:38",
       "reel": {},
       "handed_to_alfonso": "exports/2026-11-28_shoulders-arms.mp4"
+    },
+    {
+      "sha256": "65634eabd501b6e0d858cd74233a1e05d051e0cff4acbf01a484f5ae079e1627",
+      "source_sha256": "71ec80c4f9931192138bcac454d2d2cd7b2d3d6c3da70c5ad6efa03f6677423f",
+      "fingerprint": [
+        "0000404d40000000",
+        "1393111164549123",
+        "91d1111104d41132",
+        "35213736f17d0613",
+        "7ffccc8d94b09f3f",
+        "d3939cbae1594d4d",
+        "d197cee9e96d6d4d",
+        "13136ef353c48406",
+        "0703463363e48406",
+        "1b6b7b6323306529",
+        "6e6cb2b89aab6e7c",
+        "4ec3f33286070771",
+        "6e79b98adacb6e7c",
+        "190b9bf2dabce1b9",
+        "f87027cd39011131",
+        "190b87da9320c0e0"
+      ],
+      "title": "Pull Day",
+      "posted_at": "2026-11-30 05:32:26",
+      "reel": {},
+      "handed_to_alfonso": "exports/2026-11-30_pull-day.mp4"
     }
   ]
 }
