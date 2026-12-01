@@ -207,6 +207,32 @@
       "posted_at": "2026-11-30 05:32:26",
       "reel": {},
       "handed_to_alfonso": "exports/2026-11-30_pull-day.mp4"
+    },
+    {
+      "sha256": "9a39a367e1f3f2c5c9c1df76573847f5d61cde3616b5e60d4cbaa5d91cd32ab1",
+      "source_sha256": "955ee3542b94903f34cfb41e70e8af39b62dbeb50afcf8907df19c65fb42f8f2",
+      "fingerprint": [
+        "0000506c00000000",
+        "8632784e551b3e9c",
+        "66f28896635bbc9c",
+        "0662f8cac3311b7c",
+        "177171379bed9bd8",
+        "137361633eed99d8",
+        "1cd555545898aeb1",
+        "1c90b0b4d8d88e31",
+        "3838bd1938f0f0f0",
+        "447cb939313cccce",
+        "e46c39393deccccc",
+        "6fbc6c6725b2930c",
+        "75b56d6f269293cd",
+        "75a57c65321a938d",
+        "75a56c6d269a938d",
+        "cc662b2e0fc91919"
+      ],
+      "title": "Leg Day",
+      "posted_at": "2026-12-01 13:16:26",
+      "reel": {},
+      "handed_to_alfonso": "exports/2026-12-01_leg-day.mp4"
     }
   ]
 }
