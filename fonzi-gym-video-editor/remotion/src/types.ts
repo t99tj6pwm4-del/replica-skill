@@ -50,7 +50,8 @@ export type TimedEvent = {
   to: number;
   kind: "punch_in" | "slow_mo" | "speed_ramp" | "cam";
   label?: string;
-  /** optional tag position in px (cam events only); default left 56, top 232 */
+  /** optional position in px: cam tag (default left 56, top 232); speed_ramp / slow_mo badge: y = top,
+   *  x = left edge (opt-in; absent x = the old right: 56) */
   x?: number;
   y?: number;
   /** punch_in only: which frame corners to draw ("tl" | "tr" | "bl" | "br"); absent = all four */

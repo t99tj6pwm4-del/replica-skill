@@ -550,7 +550,8 @@ const EventAccent: React.FC<{ ev: TimedEvent; brand: Brand; frames: number }> = 
           }}
         />
       ) : null}
-      <div style={{ position: "absolute", top: ev.y ?? 232, right: 56, transform: `scale(${pop})`, transformOrigin: "right center" }}>
+      {/* opt-in (WO-06 PPL Day): ev.x given = badge anchored LEFT at x px; absent = the old right: 56 */}
+      <div style={{ position: "absolute", top: ev.y ?? 232, ...(ev.x !== undefined ? { left: ev.x } : { right: 56 }), transform: `scale(${pop})`, transformOrigin: ev.x !== undefined ? "left center" : "right center" }}>
         <Glow style={{ fontFamily: BODY, fontWeight: 800, fontSize: 34, letterSpacing: 3, whiteSpace: "nowrap" }}>
           <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
             {slow ? (
