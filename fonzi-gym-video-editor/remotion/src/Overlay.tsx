@@ -282,12 +282,13 @@ const SegmentWipe: React.FC<{ brand: Brand }> = ({ brand }) => {
 /* Segmented progress bar (top)                                        */
 /* ------------------------------------------------------------------ */
 const ProgressBar: React.FC<{ segments: ProgressSegment[]; brand: Brand; showLabel?: boolean; top?: number;
-  hideLabelAt?: { from: number; to: number }[] }> = ({
+  hideLabelAt?: { from: number; to: number }[]; hideLineAt?: { from: number; to: number }[] }> = ({
   segments,
   brand,
   showLabel = true,
   top = 118,
   hideLabelAt = [],
+  hideLineAt = [],
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -298,10 +299,13 @@ const ProgressBar: React.FC<{ segments: ProgressSegment[]; brand: Brand; showLab
   const total = segments[segments.length - 1].to - segments[0].from;
   const current = segments.find((s) => t >= s.from && t < s.to) ?? segments[segments.length - 1];
   const appear = interpolate(frame, [0, 10], [0, 1], clamp);
+  // whole-bar blanking windows (props.progressLineHide): line + label fade out over 4 frames before `from`, back in after `to`
+  const lineVis = hideLineAt.reduce((v, w) => v * interpolate(frame,
+    [w.from * fps - 4, w.from * fps, w.to * fps, w.to * fps + 4], [1, 0, 0, 1], clamp), 1);
   // Alfonso 2026-11-23: the progress bar is a THIN WHITE LINE in the same glow look (no grey track box, no colour):
   // the done part is solid white 4 px, the part still to come a 2 px white hairline at 35 %; gaps between segments.
   return (
-    <div style={{ position: "absolute", top, left: 56, right: 56, opacity: appear }}>
+    <div style={{ position: "absolute", top, left: 56, right: 56, opacity: appear * lineVis }}>
       <Glow style={{ height: 12 }}>
         <div style={{ display: "flex", gap: 10, height: 12, alignItems: "center" }}>
           {segments.map((s, i) => {
@@ -1031,7 +1035,7 @@ const OverlayWhite: React.FC<OverlayProps> = (p) => {
      </AbsoluteFill>
       <Sequence from={0} durationInFrames={Math.max(1, fr(end))}>
         <ProgressBar segments={p.progress} brand={p.brand} showLabel={p.progressLabels !== false && !textHidden} top={p.layout.progressY ?? 118}
-          hideLabelAt={p.progressLabelHide ?? []} />
+          hideLabelAt={p.progressLabelHide ?? []} hideLineAt={p.progressLineHide ?? []} />
       </Sequence>
       {p.endCard && p.endCard.style !== "logo_drip" ? (
         <Sequence {...seq(p.endCard.from, p.endCard.to)}>
