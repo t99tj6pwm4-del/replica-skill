@@ -876,6 +876,7 @@ const RoutineChecklist: React.FC<{ item: ChecklistPopup; brand: Brand; frames: n
         TODAY'S ROUTINE
       </Glow>
       {item.items.map((name, i) => {
+        if (item.compact && Math.abs(i - item.current) > 1) return null; // WO-02: previous / current / next only
         const done = i < item.current;
         const cur = i === item.current;
         return (

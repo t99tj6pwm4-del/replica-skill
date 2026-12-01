@@ -90,6 +90,7 @@ export type ChecklistPopup = {
   items: string[]; // every lift in the video, in order
   current: number; // index of the lift on screen; items before it are done
   y: number;
+  compact?: boolean; // WO-02: only previous / current / next rows (absent / false = the full list)
 };
 
 export type Popups = {
