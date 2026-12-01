@@ -139,9 +139,9 @@
     "semantic_hash": ""
   },
   "scripts/layered_title.py": {
-    "mtime": 1796013714.3932443,
-    "seen": 1796013732.9225192,
-    "ast_hash": "1f62e63eef0ff695edd827ac028842ba",
+    "mtime": 1796126104.8046672,
+    "seen": 1796126123.4697285,
+    "ast_hash": "0378ece409255037c9a9c638cbb101dc",
     "semantic_hash": ""
   },
   "scripts/multicam_generate.py": {
@@ -211,9 +211,9 @@
     "semantic_hash": ""
   },
   "HANDOVER.md": {
-    "mtime": 1796096189.2637005,
-    "seen": 1796096284.4778283,
-    "ast_hash": "21dd27e5ed6b69e48ca8a95c77c31877",
+    "mtime": 1796126058.0395548,
+    "seen": 1796126123.4698067,
+    "ast_hash": "e0821a0be2c37b397d8ee182e71472b0",
     "semantic_hash": ""
   },
   "README.md": {

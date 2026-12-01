@@ -204,7 +204,8 @@ def layout(mask: Image.Image) -> tuple[int, int, int]:
 
 
 def build(base: Path, out: Path, at: float, dur: float, first: str, last: str, intro: str,
-          ys: dict | None = None, tag: str = "", hold_mask: bool = False, front_only: bool = False) -> dict:
+          ys: dict | None = None, tag: str = "", hold_mask: bool = False, front_only: bool = False,
+          src: Path | None = None) -> dict:
     try:
         import rembg  # noqa: F401
     except ImportError:
@@ -224,7 +225,9 @@ def build(base: Path, out: Path, at: float, dur: float, first: str, last: str, i
     k0, nf = int(round(at * FPS)), max(1, int(round(dur * FPS)))
     nf = min(nf, int(round(total * FPS)) - k0)
     at = k0 / FPS
-    run(["ffmpeg", "-v", "error", "-y", "-i", base, "-vf",
+    # src (optional): read the window's frames from this untouched video instead of `base` (chained titles: the
+    # previous title's re-encode would change the frame bytes and miss output/work/mask_cache; windows never overlap)
+    run(["ffmpeg", "-v", "error", "-y", "-i", src or base, "-vf",
          f"trim=start_frame={k0}:end_frame={k0 + nf},setpts=PTS-STARTPTS,scale={W}:{H}",
          "-fps_mode", "passthrough", tmp / "in" / "f%04d.png"])
     frames = sorted((tmp / "in").glob("f*.png"))
@@ -347,7 +350,7 @@ def build_exercise_titles(base: Path, out: Path) -> list[dict]:
     for n, p in enumerate(plans, 1):
         nxt = WORK / f"exercise_title_{n}.mp4"
         info = build(cur, nxt, p["at"], p["dur"], p["first"], p["last"], p["intro"], p["ys"], tag=f"_ex{n}",
-                     hold_mask=p["hold_mask"], front_only=p.get("front_only", False))
+                     hold_mask=p["hold_mask"], front_only=p.get("front_only", False), src=base)
         infos.append(info)
         if cur != base:
             cur.unlink(missing_ok=True)
