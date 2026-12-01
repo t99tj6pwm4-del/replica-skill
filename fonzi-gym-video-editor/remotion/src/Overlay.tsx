@@ -490,6 +490,8 @@ const EventAccent: React.FC<{ ev: TimedEvent; brand: Brand; frames: number }> = 
     const s = spring({ frame, fps, config: { damping: 12, stiffness: 240, mass: 0.5 } });
     const inset = interpolate(s, [0, 1], [10, 44]);
     const fade = interpolate(frame, [0, 3, frames - 5, frames], [0, 1, 1, 0], clamp);
+    // optional ev.corners (e.g. drop the corner his face moves into); absent = all four
+    const has = (c: "tl" | "tr" | "bl" | "br") => !ev.corners || ev.corners.includes(c);
     const corner = (pos: React.CSSProperties, bt: string, bs: string): React.ReactNode => (
       <div
         style={{
@@ -507,10 +509,10 @@ const EventAccent: React.FC<{ ev: TimedEvent; brand: Brand; frames: number }> = 
       <AbsoluteFill>
         <AbsoluteFill style={{ backgroundColor: "#fff", opacity: flash }} />
         <AbsoluteFill style={{ opacity: fade }}>
-          {corner({ top: 250 + inset, left: inset }, "borderTop", "borderLeft")}
-          {corner({ top: 250 + inset, right: inset }, "borderTop", "borderRight")}
-          {corner({ bottom: 330 + inset, left: inset }, "borderBottom", "borderLeft")}
-          {corner({ bottom: 330 + inset, right: inset }, "borderBottom", "borderRight")}
+          {has("tl") ? corner({ top: 250 + inset, left: inset }, "borderTop", "borderLeft") : null}
+          {has("tr") ? corner({ top: 250 + inset, right: inset }, "borderTop", "borderRight") : null}
+          {has("bl") ? corner({ bottom: 330 + inset, left: inset }, "borderBottom", "borderLeft") : null}
+          {has("br") ? corner({ bottom: 330 + inset, right: inset }, "borderBottom", "borderRight") : null}
         </AbsoluteFill>
       </AbsoluteFill>
     );

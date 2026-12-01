@@ -37,9 +37,9 @@
     "semantic_hash": ""
   },
   "remotion/src/Overlay.tsx": {
-    "mtime": 1796096195.959764,
-    "seen": 1796096284.4773068,
-    "ast_hash": "63098df0b88334a6ef83413fe3d61550",
+    "mtime": 1796097060.8222995,
+    "seen": 1796097283.8636198,
+    "ast_hash": "d8ccbf49ce86f4f605de0ce37f5435bc",
     "semantic_hash": ""
   },
   "remotion/src/Root.tsx": {
@@ -61,9 +61,9 @@
     "semantic_hash": "c96add9e4c09d452ec267482e9d4629c"
   },
   "remotion/src/types.ts": {
-    "mtime": 1796096195.9600954,
-    "seen": 1796096284.4773939,
-    "ast_hash": "42004123f078d53da96fcc09ceb67650",
+    "mtime": 1796097060.8216507,
+    "seen": 1796097283.8636343,
+    "ast_hash": "b19d22b96cea73aff8a84007e77dd270",
     "semantic_hash": ""
   },
   "remotion/tsconfig.json": {

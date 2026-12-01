@@ -53,6 +53,8 @@ export type TimedEvent = {
   /** optional tag position in px (cam events only); default left 56, top 232 */
   x?: number;
   y?: number;
+  /** punch_in only: which frame corners to draw ("tl" | "tr" | "bl" | "br"); absent = all four */
+  corners?: ("tl" | "tr" | "bl" | "br")[];
 };
 
 export type ListCardItem = {
