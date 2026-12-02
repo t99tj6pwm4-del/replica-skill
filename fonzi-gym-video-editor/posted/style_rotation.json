@@ -71,7 +71,7 @@
         "dur": 1.467,
         "planned_beats": 4
       },
-      "updated": "2026-12-02 06:28"
+      "updated": "2026-12-02 06:55"
     }
   ],
   "note": "Fonzi style rotation (finish_fx.py, Round 7): intro title strobe -> pulse -> glitch -> smash (intro = rendered, intro_planned = what the cycle asked for; an unfit glitch / smash renders pulse with fallback_reason), intro logo flat <-> 3d (no logo key = flat), logo drips slow -> heavy -> wet; one entry per video, in render order"
