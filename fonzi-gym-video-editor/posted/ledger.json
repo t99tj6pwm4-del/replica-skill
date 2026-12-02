@@ -233,6 +233,32 @@
       "posted_at": "2026-12-01 13:16:26",
       "reel": {},
       "handed_to_alfonso": "exports/2026-12-01_leg-day.mp4"
+    },
+    {
+      "sha256": "ebe3c8100f8a38113add68aecb0f83545856a447f94bf7eead963bea03ea21d2",
+      "source_sha256": "7b06fa38a63d70f5309deb423321f0d47a54dd1479f6d7107a22864994a9fe55",
+      "fingerprint": [
+        "00003e1a36360000",
+        "fdf6b00563630842",
+        "36c0d8fcf058f0d0",
+        "ccb2b2fcf17270f1",
+        "74b0a171e0ea7039",
+        "6ce1800080c1e070",
+        "670cd873332f27b1",
+        "ced4f07970663373",
+        "9e10794cf0cc33f3",
+        "d06434b433262686",
+        "1e3421210464e0b0",
+        "1ff1f1737179238f",
+        "1c3630f1f162b0e0",
+        "0c1e30f5f071b1e0",
+        "3161f1e0f6fef872",
+        "3079ab8f0ee0e060"
+      ],
+      "title": "PPL Day",
+      "posted_at": "2026-12-02 08:42:23",
+      "reel": {},
+      "handed_to_alfonso": "exports/2026-12-02_ppl-day.mp4"
     }
   ]
 }
