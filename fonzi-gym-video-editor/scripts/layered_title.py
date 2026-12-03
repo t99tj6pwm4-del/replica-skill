@@ -205,7 +205,7 @@ def layout(mask: Image.Image) -> tuple[int, int, int]:
 
 def build(base: Path, out: Path, at: float, dur: float, first: str, last: str, intro: str,
           ys: dict | None = None, tag: str = "", hold_mask: bool = False, front_only: bool = False,
-          src: Path | None = None) -> dict:
+          src: Path | None = None, width_frac: float | None = None) -> dict:
     try:
         import rembg  # noqa: F401
     except ImportError:
@@ -245,8 +245,9 @@ def build(base: Path, out: Path, at: float, dur: float, first: str, last: str, i
     y1, y2, yi = (0, 0, 0) if skip_cut else layout(raws[0])
     ys = ys or {}   # optional fixed line positions (pixels from the top), e.g. for a chest-up shot
     y1, yi, y2 = int(ys.get("first_y") or y1), int(ys.get("intro_y") or yi), int(ys.get("last_y") or y2)
-    big1 = fit_font(SERIF, first.upper(), int(W * WIDTH_FRAC))
-    big2 = fit_font(SERIF, last.upper(), int(W * WIDTH_FRAC))
+    wf = float(width_frac) if width_frac else WIDTH_FRAC   # opt-in storyboard "width_frac" (WO-15: 0.64); default 0.90
+    big1 = fit_font(SERIF, first.upper(), int(W * wf))
+    big2 = fit_font(SERIF, last.upper(), int(W * wf))
     small = ImageFont.truetype(str(SANS), max(48, int(big2.size * 0.22)))
     try:
         small.set_variation_by_name("SemiBold")
@@ -334,7 +335,8 @@ def exercise_plans() -> list[dict]:
         out.append({"at": float(it["at"]), "dur": float(it.get("dur", 1.8)), "first": it["first"],
                     "last": it.get("last", ""), "intro": it.get("intro_line", ""),
                     "ys": {k: it[k] for k in ("first_y", "intro_y", "last_y") if it.get(k)},
-                    "hold_mask": bool(it.get("hold_mask")), "front_only": bool(it.get("front_only"))})
+                    "hold_mask": bool(it.get("hold_mask")), "front_only": bool(it.get("front_only")),
+                    "width_frac": float(it["width_frac"]) if it.get("width_frac") else None})
     return sorted(out, key=lambda x: x["at"])
 
 
@@ -350,7 +352,8 @@ def build_exercise_titles(base: Path, out: Path) -> list[dict]:
     for n, p in enumerate(plans, 1):
         nxt = WORK / f"exercise_title_{n}.mp4"
         info = build(cur, nxt, p["at"], p["dur"], p["first"], p["last"], p["intro"], p["ys"], tag=f"_ex{n}",
-                     hold_mask=p["hold_mask"], front_only=p.get("front_only", False), src=base)
+                     hold_mask=p["hold_mask"], front_only=p.get("front_only", False), src=base,
+                     width_frac=p.get("width_frac"))
         infos.append(info)
         if cur != base:
             cur.unlink(missing_ok=True)

@@ -139,9 +139,9 @@
     "semantic_hash": ""
   },
   "scripts/layered_title.py": {
-    "mtime": 1796126104.8046672,
-    "seen": 1796126123.4697285,
-    "ast_hash": "0378ece409255037c9a9c638cbb101dc",
+    "mtime": 1796331296.4235754,
+    "seen": 1796331670.0948768,
+    "ast_hash": "2d00c037aaf3c27019b4a66286259446",
     "semantic_hash": ""
   },
   "scripts/multicam_generate.py": {
