@@ -82,6 +82,7 @@ export type FormTipPopup = {
   lift: string;
   cue: string; // English cue
   cueEs: string; // Spanish line
+  strongEs?: boolean; // opt-in: bold + dark shadow on the Spanish line (absent = unchanged)
   y: number;
 };
 
