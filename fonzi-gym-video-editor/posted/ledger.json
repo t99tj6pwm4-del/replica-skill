@@ -259,6 +259,32 @@
       "posted_at": "2026-12-02 08:42:23",
       "reel": {},
       "handed_to_alfonso": "exports/2026-12-02_ppl-day.mp4"
+    },
+    {
+      "sha256": "7b2f8668d9d3150e79306a0c05bc90f802a5e13da39050f83cb62559495767a3",
+      "source_sha256": "977c9343db1330283a4184d2ada0999ad262a3d49862fbeb3d6bc775f1d5e7fe",
+      "fingerprint": [
+        "0000003130000000",
+        "1313b17363434307",
+        "91d1111144269e19",
+        "6c4b53934fe366c1",
+        "34207b37f178a613",
+        "dd9a5a30707c9c8c",
+        "de9a7273707ccd9c",
+        "0426c446077bc7a7",
+        "9993dce8e149494d",
+        "23b2cc4f17f0f086",
+        "0743436543418406",
+        "1f99a0b3a3e3e59f",
+        "6e6c749a920a6e7e",
+        "6e6c7e1e1acb6efe",
+        "8707c63539bc7830",
+        "87070b3e0e987231"
+      ],
+      "title": "Upper Day",
+      "posted_at": "2026-12-03 23:59:41",
+      "reel": {},
+      "handed_to_alfonso": "exports/2026-12-03_upper-day.mp4"
     }
   ]
 }
