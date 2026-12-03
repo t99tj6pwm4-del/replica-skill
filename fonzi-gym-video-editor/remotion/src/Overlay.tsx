@@ -848,7 +848,7 @@ const FormTipCard: React.FC<{ item: FormTipPopup; brand: Brand; frames: number }
           style={{
             fontFamily: MONTSERRAT, fontWeight: item.strongEs ? WEIGHT.bold : WEIGHT.regular, fontSize: 36, lineHeight: 1.3, marginTop: 16,
             // strongEs (opt-in, QA 2026-12-03): heavier weight + a tight dark shadow so the thin Spanish line reads on bright backgrounds
-            ...(item.strongEs ? { textShadow: "0 0 5px rgba(0,0,0,0.9), 0 2px 12px rgba(0,0,0,0.8), 0 0 28px rgba(0,0,0,0.6)" } : {}),
+            ...(item.strongEs ? { textShadow: "0 0 3px rgba(0,0,0,0.22), 0 1px 6px rgba(0,0,0,0.12)" } : {}),
           }}
         >
           {item.cueEs}
