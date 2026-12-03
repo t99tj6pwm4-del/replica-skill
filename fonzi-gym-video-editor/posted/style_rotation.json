@@ -1,0 +1,91 @@
+{
+  "videos": [
+    {
+      "video": "input/icloud_08bSldXW.mp4",
+      "intro": "strobe",
+      "intro_planned": "strobe",
+      "logo": "flat",
+      "drips": "wet",
+      "updated": "2026-11-23 03:58"
+    },
+    {
+      "video": "input/icloud_06aqEh5B.mov",
+      "intro": "video_text",
+      "intro_planned": "video_text",
+      "logo": null,
+      "drips": "slow",
+      "opener": {
+        "beats": 3,
+        "dur": 2.067,
+        "planned_beats": 3
+      },
+      "updated": "2026-11-24 11:49"
+    },
+    {
+      "video": "input/icloud_0f9TiGQq.mov",
+      "intro": "video_text",
+      "intro_planned": "video_text",
+      "logo": null,
+      "drips": "heavy",
+      "opener": {
+        "beats": 3,
+        "dur": 1.6,
+        "planned_beats": 3
+      },
+      "updated": "2026-11-28 10:23"
+    },
+    {
+      "video": "input/icloud_0e5ci1fq.mov",
+      "intro": "video_text",
+      "intro_planned": "video_text",
+      "logo": null,
+      "drips": "wet",
+      "opener": {
+        "beats": 3,
+        "dur": 1.833,
+        "planned_beats": 3
+      },
+      "updated": "2026-11-30 05:28"
+    },
+    {
+      "video": "input/icloud_013WQfCG.mov",
+      "intro": "video_text",
+      "intro_planned": "video_text",
+      "logo": null,
+      "drips": "slow",
+      "opener": {
+        "beats": 3,
+        "dur": 2.233,
+        "planned_beats": 3
+      },
+      "updated": "2026-12-01 13:13"
+    },
+    {
+      "video": "input/icloud_03dMtUtZ.mov",
+      "intro": "video_text",
+      "intro_planned": "video_text",
+      "logo": null,
+      "drips": "heavy",
+      "opener": {
+        "beats": 4,
+        "dur": 1.467,
+        "planned_beats": 4
+      },
+      "updated": "2026-12-02 08:39"
+    },
+    {
+      "video": "input/icloud_05cTkzsX.mov",
+      "intro": "video_text",
+      "intro_planned": "video_text",
+      "logo": null,
+      "drips": "wet",
+      "opener": {
+        "beats": 4,
+        "dur": 1.633,
+        "planned_beats": 4
+      },
+      "updated": "2026-12-03 22:41"
+    }
+  ],
+  "note": "Fonzi style rotation (finish_fx.py, Round 7): intro title strobe -> pulse -> glitch -> smash (intro = rendered, intro_planned = what the cycle asked for; an unfit glitch / smash renders pulse with fallback_reason), intro logo flat <-> 3d (no logo key = flat), logo drips slow -> heavy -> wet; one entry per video, in render order"
+}
