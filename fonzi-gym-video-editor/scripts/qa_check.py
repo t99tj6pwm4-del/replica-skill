@@ -558,8 +558,15 @@ def main():
         shots = [i for i in inserts if i.get("shot")]
         if shots:
             cats = [i["category"] for i in shots]
-            add("library shots from different categories", len(set(cats)) == len(cats),
-                ", ".join(f"#{i['shot']} ({i['category']})" for i in shots), "multicam")
+            cat_detail = ", ".join(f"#{i['shot']} ({i['category']})" for i in shots)
+            wv = sb.get("multicam_category_waiver") or {}
+            if len(set(cats)) != len(cats) and wv.get("waived") is True:
+                # explicit, recorded Director waiver (storyboard "multicam_category_waiver"): pass, but say so plainly
+                add("library shots from different categories", True,
+                    f"repeated categories WAIVED by {wv.get('by', 'Director')}: {wv.get('reason', 'no reason recorded')} | "
+                    + cat_detail, "multicam")
+            else:
+                add("library shots from different categories", len(set(cats)) == len(cats), cat_detail, "multicam")
             logf = OUT / "multicam_shots_log.md"
             logged = logf.exists() and all(f"#{i['shot']} " in logf.read_text().splitlines()[-1] for i in shots)
             add("shots logged in output/multicam_shots_log.md", logged,
