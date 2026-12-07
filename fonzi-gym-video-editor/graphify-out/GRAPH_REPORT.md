@@ -1,7 +1,7 @@
-# Graph Report - fonzi-gym-video-editor  (2026-12-03)
+# Graph Report - fonzi-gym-video-editor  (2026-12-07)
 
 ## Corpus Check
-- 68 files · ~128,228 words
+- 68 files · ~128,722 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 11 file(s) not represented in the graph (top: (none) 6, .ttf 4, .example 1)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `6eb40436`
+- Built from commit: `12074151`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -116,10 +116,10 @@
   scripts/cut_video.py → scripts/motion_cuts.py
 - `remember()` --calls--> `save_json()`  [EXTRACTED]
   scripts/post_to_meta.py → scripts/common.py
+- `main()` --calls--> `die()`  [EXTRACTED]
+  scripts/cut_video.py → scripts/common.py
 - `main()` --calls--> `load_config()`  [EXTRACTED]
-  scripts/qa_check.py → scripts/common.py
-- `main()` --calls--> `probe()`  [EXTRACTED]
-  scripts/qa_check.py → scripts/common.py
+  scripts/cut_video.py → scripts/common.py
 
 ## Import Cycles
 - None detected.
@@ -443,16 +443,16 @@ Nodes (5): DEFAULT_LOOK, LookCard, LookCtx, LookLayer, TextLook
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `die()` connect `multicam_generate.py` to `json`, `re`, `load_config`, `common.py`, `run`, `die`, `motion_cuts.py`, `run`, `effects.py`, `layered_title.py`, `load_json`?**
-  _High betweenness centrality (0.043) - this node is a cross-community bridge._
+  _High betweenness centrality (0.040) - this node is a cross-community bridge._
 - **What connects `DO_NOT_TRACK`, `HYPERFRAMES_NO_TELEMETRY` to the rest of the system?**
   _2 weakly-connected nodes found - possible missing edges._
 - **Should `package.json` be split into smaller, more focused modules?**
   _Cohesion score 0.1286549707602339 - nodes in this community are weakly interconnected._
 - **Why does `sfx` connect `library` to `roles`, `config.yaml`?**
-  _High betweenness centrality (0.026) - this node is a cross-community bridge._
+  _High betweenness centrality (0.024) - this node is a cross-community bridge._
 - **Should `round5/build.py` be split into smaller, more focused modules?**
   _Cohesion score 0.13768115942028986 - nodes in this community are weakly interconnected._
-- **Why does `library` connect `library` to `cutout_hit`, `intro_impact`, `intro_whoosh`, `logo_click`, `logo_crackle`, `popup_pop`, `riser`, `title_whoosh`, `zoom_whoosh`?**
-  _High betweenness centrality (0.020) - this node is a cross-community bridge._
+- **Why does `providers` connect `providers` to `google-flow`, `seedance-2.5`, `wan-free`, `kling-multicam`, `ltx-cheap`, `minimax-h3`, `ltx-2.5`, `config.yaml`?**
+  _High betweenness centrality (0.019) - this node is a cross-community bridge._
 - **Should `load_config` be split into smaller, more focused modules?**
   _Cohesion score 0.0673758865248227 - nodes in this community are weakly interconnected._

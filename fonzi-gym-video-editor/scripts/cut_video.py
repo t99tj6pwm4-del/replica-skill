@@ -177,6 +177,8 @@ def plan_motion_cuts(sb: dict, dead: list, period, phase, src, info, usable) -> 
             lock = None
             if a_seg.get("cut_lock") in ("out", "both") or b_seg.get("cut_lock") in ("in", "both"):
                 lock = b_seg.get("cut_lock_note") or a_seg.get("cut_lock_note") or "cut_lock in storyboard"
+            if not lock and a_seg.get("type") == "hook" and abs(a_t - b_t) < 1e-3:
+                lock = "continuous shot with the hook, no jump, no repeat, no gap"  # one shot: never slip it
             lim = mc.cut_limits(a_seg, b_seg, lock, cfg)
             ea, eb = _effect_span(a_seg), _effect_span(b_seg)
             a_in, b_out = float(a_seg["src_in"]), float(b_seg["src_out"])
