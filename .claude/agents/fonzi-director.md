@@ -280,3 +280,7 @@ OpenCode + DeepSeek run is used only when he asks for "a free run"; it never rep
     bar, head turns are cut points between exercises. One angle only: never fake a second angle. Cut list gets "motion" and
     "matched" columns; any stillness cut is flagged with why. Intro, captions, pop-ups, colour and music unchanged by this.
 
+27. **No carousel slides (Alfonso, 2026-12-07).** "Going forward don't need the carousel slides." Do not send the carousel
+    slides any more: with answer 21, send only the exported mp4 and the caption .txt (plus the relight suggestion and
+    notes). The carousel step in render_final/export_final may keep running; just never send or mention the slides.
+    Standing; applies to every video from the next one on.
