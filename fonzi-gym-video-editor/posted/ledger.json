@@ -285,6 +285,32 @@
       "posted_at": "2026-12-03 23:59:41",
       "reel": {},
       "handed_to_alfonso": "exports/2026-12-03_upper-day.mp4"
+    },
+    {
+      "sha256": "8e635884d88a569cf635cf9616e87da56d33d6af20be68d14f4f2c1549347350",
+      "source_sha256": "f3e5e66169883ec5b29a5cb80f1ee38831da92271d85df2f67c7a487706b8c13",
+      "fingerprint": [
+        "0000015302000000",
+        "e565e3c0c3126466",
+        "a2a2e6d0c3804466",
+        "d83ab0b41a4ec8c0",
+        "763f0299dd8c0c10",
+        "7d7f2299d90c2490",
+        "b382663ff8302070",
+        "0f0f353170262670",
+        "0d1e1a3d781878b8",
+        "0f1a1a38781878b8",
+        "b8384c98c0e30306",
+        "3cb85898c0810306",
+        "41c183b352ce8882",
+        "41c18399c1848786",
+        "30308ec32376e0c0",
+        "00002a0f0f40c080"
+      ],
+      "title": "Delt Day",
+      "posted_at": "2026-12-07 04:32:27",
+      "reel": {},
+      "handed_to_alfonso": "exports/2026-12-07_delt-day.mp4"
     }
   ]
 }
