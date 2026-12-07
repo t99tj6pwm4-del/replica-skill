@@ -311,6 +311,32 @@
       "posted_at": "2026-12-07 04:32:27",
       "reel": {},
       "handed_to_alfonso": "exports/2026-12-07_delt-day.mp4"
+    },
+    {
+      "sha256": "63a6146cf015d91c4006d4a6c2e496b01aabffa5d1f0863d862fe07efec2ab7e",
+      "source_sha256": "f3e5e66169883ec5b29a5cb80f1ee38831da92271d85df2f67c7a487706b8c13",
+      "fingerprint": [
+        "0000004d30000000",
+        "0fb33f9e393c3838",
+        "0fb33b9e39382828",
+        "b3725d690b4d690f",
+        "d0c0597ae0c0a0c1",
+        "93d9386178334004",
+        "78f0e013b351a160",
+        "70737239a1312169",
+        "583998b4ce4f6180",
+        "dc3898bcdadec2c2",
+        "3838589880608107",
+        "3cb85898c0090506",
+        "1030cec3a132f0b0",
+        "d0808ee32563e0e4",
+        "10b0f1cbd85a30a0",
+        "00002b0f8e901000"
+      ],
+      "title": "Pump Day",
+      "posted_at": "2026-12-07 17:32:29",
+      "reel": {},
+      "handed_to_alfonso": "exports/2026-12-07_pump-day.mp4"
     }
   ]
 }
