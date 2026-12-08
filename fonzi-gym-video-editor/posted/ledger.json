@@ -337,6 +337,32 @@
       "posted_at": "2026-12-07 17:32:29",
       "reel": {},
       "handed_to_alfonso": "exports/2026-12-07_pump-day.mp4"
+    },
+    {
+      "sha256": "36e94b9ec6034c235a0bdb1841bfe94850eab881038ff0d99a501e596f66c5ba",
+      "source_sha256": "797e447099662ccd64f12a7985f3d376fec41fc92ab2c4bf7096ed98f0d191aa",
+      "fingerprint": [
+        "000000662a000000",
+        "7327a786c3636064",
+        "7372ae87c363686e",
+        "94586046070e98d8",
+        "9554340c1c705353",
+        "955434040e0e5878",
+        "9db5b3f8e1d30066",
+        "1eb5b5f9d1d80066",
+        "4d3632c1e1e10066",
+        "8306ce4f650d282e",
+        "03c64e4f66142c2c",
+        "cfe09316d4c6b333",
+        "03c64e0f0e0c282e",
+        "33b0dcfc301e0c3c",
+        "6763d95b3600384e",
+        "39b0aa2e8e18186e"
+      ],
+      "title": "Pump Day",
+      "posted_at": "2026-12-08 04:51:09",
+      "reel": {},
+      "handed_to_alfonso": "exports/2026-12-08_pump-day.mp4"
     }
   ]
 }
