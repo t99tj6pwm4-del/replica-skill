@@ -363,6 +363,32 @@
       "posted_at": "2026-12-08 04:51:09",
       "reel": {},
       "handed_to_alfonso": "exports/2026-12-08_pump-day.mp4"
+    },
+    {
+      "sha256": "1c919ae2cb1d25baaad21f4392f5e544c9e0845c87972246089f7b6d5ad83879",
+      "source_sha256": "cf629fc26d54e6e523b319563626f5113ec2a278c7292b3643fc86ee826a4c29",
+      "fingerprint": [
+        "0000605520600000",
+        "3a1931f8e0ea7ce6",
+        "7f57b3b38c8f0d1f",
+        "3f19397c60f0d8c6",
+        "c3878fc6c2c36270",
+        "f37269f0f86dd4e8",
+        "3e37b3c8e060606c",
+        "3e37f3c9e860686c",
+        "83c7cfc3e0c34274",
+        "87e7c6b3617a63a7",
+        "260ac7e4b07adc92",
+        "07cace5c18d8d8e8",
+        "cacbd7dc988cccc6",
+        "0ccbef4eccccecf6",
+        "0f8e1e73e0e06068",
+        "0ccbcb0e8ed8d880"
+      ],
+      "title": "Curl & Row",
+      "posted_at": "2026-12-08 14:20:24",
+      "reel": {},
+      "handed_to_alfonso": "exports/2026-12-08_curl-row.mp4"
     }
   ]
 }
