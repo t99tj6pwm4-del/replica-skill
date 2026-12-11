@@ -458,6 +458,10 @@ def main():
     src = resolve(sb["source"]) if sb.get("source") else None
     src_sha = sha256(src) if src and src.exists() else None
     dup = find_duplicate(final, src_sha)
+    # Alfonso (2026-12-11): "take any footage, splice it, make new vids". A job flagged reuse_raw may share a raw with a
+    # posted video; the identical-file and visually-the-same checks still run (same raw footage alone is not a duplicate).
+    if dup and dup.get("match") == "same raw footage" and job.get("reuse_raw"):
+        dup = find_duplicate(final, None)
     # a new version Alfonso asked for (job.py replaces <export>) may reuse that export's footage, never its file
     allowed = bool(dup and job.get("replaces") and dup.get("handed_to_alfonso") == job["replaces"]
                    and dup["match"] != "identical file")

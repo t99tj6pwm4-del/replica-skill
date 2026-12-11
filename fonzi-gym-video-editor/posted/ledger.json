@@ -415,6 +415,32 @@
       "posted_at": "2026-12-10 03:48:19",
       "reel": {},
       "handed_to_alfonso": "exports/2026-12-10_turn-up.mp4"
+    },
+    {
+      "sha256": "d21139791a9cf61202560d29628f01149b2b69fd4ffe013422a69837b9c6d942",
+      "source_sha256": "71ec80c4f9931192138bcac454d2d2cd7b2d3d6c3da70c5ad6efa03f6677423f",
+      "fingerprint": [
+        "0000006728000000",
+        "ce9e7262707c9d8c",
+        "dd9e7230707c9d8c",
+        "cbc44c9e041c8110",
+        "ce64787a6c6c8300",
+        "cf6478766c2c8300",
+        "f1e1c7e6e5cdc5c5",
+        "cece0d8d1d51a131",
+        "7979c44161350c1e",
+        "6f69969696453307",
+        "7064c4c561350c1e",
+        "8303c635399c7830",
+        "8707c63d3db63230",
+        "6eacb81c34726020",
+        "6c8c0b73147c6020",
+        "2068291e0e004000"
+      ],
+      "title": "Upper Body",
+      "posted_at": "2026-12-11 16:01:42",
+      "reel": {},
+      "handed_to_alfonso": "exports/2026-12-11_upper-body.mp4"
     }
   ]
 }
