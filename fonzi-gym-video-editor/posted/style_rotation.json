@@ -137,6 +137,19 @@
         "planned_beats": 3
       },
       "updated": "2026-12-11 15:57"
+    },
+    {
+      "video": "input/icloud_0f4ek4zg.mov",
+      "intro": "video_text",
+      "intro_planned": "video_text",
+      "logo": null,
+      "drips": "slow",
+      "opener": {
+        "beats": 5,
+        "dur": 1.7,
+        "planned_beats": 5
+      },
+      "updated": "2026-12-11 18:16"
     }
   ],
   "note": "Fonzi style rotation (finish_fx.py, Round 7): intro title strobe -> pulse -> glitch -> smash (intro = rendered, intro_planned = what the cycle asked for; an unfit glitch / smash renders pulse with fallback_reason), intro logo flat <-> 3d (no logo key = flat), logo drips slow -> heavy -> wet; one entry per video, in render order"
