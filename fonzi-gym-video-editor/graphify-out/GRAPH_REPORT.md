@@ -1,7 +1,7 @@
-# Graph Report - fonzi-gym-video-editor  (2026-12-07)
+# Graph Report - fonzi-gym-video-editor  (2026-12-11)
 
 ## Corpus Check
-- 68 files · ~128,722 words
+- 69 files · ~129,670 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 11 file(s) not represented in the graph (top: (none) 6, .ttf 4, .example 1)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `12074151`
+- Built from commit: `64355552`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -112,14 +112,14 @@
 ## Surprising Connections (you probably didn't know these)
 - `b_shared()` --calls--> `load_json()`  [INFERRED]
   style-lab/round8/build.py → scripts/common.py
-- `main()` --calls--> `cut_list_md()`  [EXTRACTED]
-  scripts/cut_video.py → scripts/motion_cuts.py
 - `remember()` --calls--> `save_json()`  [EXTRACTED]
   scripts/post_to_meta.py → scripts/common.py
-- `main()` --calls--> `die()`  [EXTRACTED]
-  scripts/cut_video.py → scripts/common.py
+- `main()` --calls--> `cut_list_md()`  [EXTRACTED]
+  scripts/cut_video.py → scripts/motion_cuts.py
 - `main()` --calls--> `load_config()`  [EXTRACTED]
-  scripts/cut_video.py → scripts/common.py
+  scripts/qa_check.py → scripts/common.py
+- `main()` --calls--> `probe()`  [EXTRACTED]
+  scripts/qa_check.py → scripts/common.py
 
 ## Import Cycles
 - None detected.
@@ -443,7 +443,7 @@ Nodes (5): DEFAULT_LOOK, LookCard, LookCtx, LookLayer, TextLook
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `die()` connect `multicam_generate.py` to `json`, `re`, `load_config`, `common.py`, `run`, `die`, `motion_cuts.py`, `run`, `effects.py`, `layered_title.py`, `load_json`?**
-  _High betweenness centrality (0.040) - this node is a cross-community bridge._
+  _High betweenness centrality (0.039) - this node is a cross-community bridge._
 - **What connects `DO_NOT_TRACK`, `HYPERFRAMES_NO_TELEMETRY` to the rest of the system?**
   _2 weakly-connected nodes found - possible missing edges._
 - **Should `package.json` be split into smaller, more focused modules?**
