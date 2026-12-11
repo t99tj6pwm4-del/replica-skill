@@ -441,6 +441,32 @@
       "posted_at": "2026-12-11 16:01:42",
       "reel": {},
       "handed_to_alfonso": "exports/2026-12-11_upper-body.mp4"
+    },
+    {
+      "sha256": "669b1030578d353300f9a37c1c86cb80ac7f9a1c23238b6aaad77ff53aea5116",
+      "source_sha256": "d0a381a511d6084072878d01cfbc6c33a2c33dbf9203e3884a0acf9ebdc5f43b",
+      "fingerprint": [
+        "0000005c70000000",
+        "7e7a1e3e3deef076",
+        "c59e72626179998c",
+        "c59a1e18707f9d8c",
+        "c7925e187171988c",
+        "7031c1f474387070",
+        "7031f0fc787e7070",
+        "601ccecea3cf8b9b",
+        "d9cecd4b6170f382",
+        "e2eb9d5b617df1a4",
+        "4d46e8e8cc8c3147",
+        "66a6b0f8f13a6030",
+        "8a0726f0e1a0e030",
+        "1a8f8670e1a0e030",
+        "3f7c6e8eb81ebeec",
+        "3e7c2b1f8e68c4e4"
+      ],
+      "title": "Full Send",
+      "posted_at": "2026-12-11 18:19:03",
+      "reel": {},
+      "handed_to_alfonso": "exports/2026-12-11_full-send.mp4"
     }
   ]
 }
