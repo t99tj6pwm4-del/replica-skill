@@ -197,7 +197,11 @@ OpenCode + DeepSeek run is used only when he asks for "a free run"; it never rep
     - **Credits first**: check `balance` and quote with `estimate_image_cost`. Priority when credits are short:
       Kling angles (top-down rule) > x-ray > flash cut. Skip any effect the balance can't cover and tell him; never
       half-run one. Never fails QA by being skipped.
-14. **No colour grading by the team (2026-11-19).** Alfonso grades his videos himself ("not what I wanted"). Never add
+14. **Colour grade (Alfonso, 2026-12-12) - OVERTURNS the old "no colour grade" rule of 2026-11-19.** "I want my FULL video to have
+    this" (his Lightroom edit). Every video gets `python3 scripts/grade_video.py` run on `output/multicam_version.mp4` after
+    Multicam and BEFORE Text/Visuals (title masks are computed on that file). Settings `config/alfonso_grade.json`, LUT
+    `config/alfonso_grade.cube`, original kept as `output/multicam_version_ungraded.mp4`, marker `output/work/grade.json`.
+    The cut step (fonzi-cuts) still adds no grade itself. Old text, kept for history: **No colour grading by the team (2026-11-19).** Alfonso grades his videos himself ("not what I wanted"). Never add
     a colour grade, LUT or film look to an edit (`scripts/film_grade.py` is reference only). Style decisions live in
     `fonzi-gym-video-editor/style-lab/STYLE.md` (Locked / Rejected); follow it on every video.
 15. **Optional Higgsfield relight (2026-11-20).** Recipe: `fonzi-gym-video-editor/docs/effects/relight.md` (21 looks).

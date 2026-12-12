@@ -210,7 +210,7 @@ library music. Flag only if one is loud over his voice or the song, or a library
 
 ## Fonzi style (Style Lab, locked 2026-11-20)
 Follow `fonzi-gym-video-editor/style-lab/STYLE.md`, section "Rules for every video". Effects come from
-`scripts/style_fx.py` (intro / zoom / cutout / logo; `snap` is retired for the hook); our own sounds only; never a colour grade (Alfonso grades
+`scripts/style_fx.py` (intro / zoom / cutout / logo; `snap` is retired for the hook); our own sounds only; no grade in Cuts (the grade is applied after Multicam by grade_video.py, Alfonso 2026-12-12; he used to grade
 himself). Most cuts stay plain and on the beat; one effect per cut at most; cut-out at most 1-2 per video.
 
 **Intro card (2026-11-21, STYLE.md rule 0).** The hook is no longer a Remotion title card + snap: it is the Fonzi

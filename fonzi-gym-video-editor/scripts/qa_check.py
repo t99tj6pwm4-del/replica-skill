@@ -515,10 +515,20 @@ def main():
 
         _all = {}
 
+        # Alfonso's colour grade (2026-12-12) is baked into multicam_version.mp4, so the plain cut must go through
+        # the same grade (at 72x128) before the frame-by-frame diff, otherwise "outside the slot" never matches.
+        graded = (WORK / "grade.json").exists()
+        grade_vf = ""
+        if graded:
+            sys.path.insert(0, str(Path(__file__).parent))
+            import grade_video
+            grade_vf = grade_video.vf_chain(load_json(ROOT_BRAND.parent / "alfonso_grade.json")) + ","
+
         def gray_frames(video, f_from, f_to):
             # decode the whole video once (small, grey) and index by frame number: seeking can land a frame off
             if video not in _all:
-                raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(video), "-vf", "scale=72:128,format=gray",
+                vf = "scale=72:128," + (grade_vf if (graded and video == base_cut) else "") + "format=gray"
+                raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(video), "-vf", vf,
                                       "-f", "rawvideo", "-"], capture_output=True).stdout
                 k = len(raw) // (72 * 128)
                 _all[video] = np.frombuffer(raw[: k * 72 * 128], dtype=np.uint8).reshape(k, 128, 72).astype(np.float32)
@@ -534,7 +544,8 @@ def main():
                 if k < 3:
                     continue
                 d = np.abs(m[:k] - c[:k]).mean(axis=(1, 2))
-                outside_ok = d[0] < 2.0 and (k < f1 - f0 + 3 or d[-1] < 2.0)
+                tol = 4.0 if graded else 2.0  # graded cut is re-graded at 72x128, small resample difference remains (measured 1.6-2.0)
+                outside_ok = d[0] < tol and (k < f1 - f0 + 3 or d[-1] < tol)
                 inside = d[1:k - 1] if k == f1 - f0 + 3 else d[1:]
                 inside_ok = bool(len(inside)) and float(np.median(inside)) >= 2.0
                 detail.append(f"{i['id']} {i['from']:.3f}-{i['to']:.3f}s: before/after {d[0]:.1f}/{d[-1]:.1f}, "
