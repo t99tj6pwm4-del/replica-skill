@@ -90,3 +90,9 @@ Branch `claude/blissful-hamilton-k7clws` (push only there, no PRs). All code is 
 - **Spending**: free first (wan-free, then a free-local crop). Paid Seedance only with his yes. No Sora. Apinex was cancelled (the key he pasted should be rotated).
 - **Posting**: stage the video and show frames first. He posts it himself. Never post twice.
 - **Secrets**: only in `.env`. Never printed or committed.
+
+## UPDATE 2026-12-13
+- Batch video 3 "Leg Grind" DONE and sent (exports/2026-12-13_leg-grind.mp4 + .txt). QA passed first run. Colour grade is now a standing step (scripts/grade_video.py, after Multicam, before Text/Visuals); qa_check timing check grades the cut (tol 4.0).
+- Titles: ex1 a3 layered, ex2 a2 layered, ex3/4/5 front_only after full ladder. Drips heavy (record in style_rotation if not already; next wet, slow, heavy).
+- Videos 4 and 5: WAITING on Alfonso's music; do NOT start. Run job.py init then set reuse_raw true if raw was used before.
+- Disk ~7 GB free; output/multicam_version_ungraded.mp4 can be deleted after shipping. Do not delete anything else without asking.

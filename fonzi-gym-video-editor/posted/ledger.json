@@ -467,6 +467,32 @@
       "posted_at": "2026-12-11 18:19:03",
       "reel": {},
       "handed_to_alfonso": "exports/2026-12-11_full-send.mp4"
+    },
+    {
+      "sha256": "090dd5900fcb1da5169f6f1610e4e9bf986e5d6b3ed0719fd25bdb5de4233719",
+      "source_sha256": "955ee3542b94903f34cfb41e70e8af39b62dbeb50afcf8907df19c65fb42f8f2",
+      "fingerprint": [
+        "0000002c30000000",
+        "17797177bbed9b18",
+        "139296139b03301b",
+        "137171771fed9b18",
+        "26262e38594947cf",
+        "ff7cc10d5c796fce",
+        "303839193879f8e6",
+        "66f20c76231b309c",
+        "c4e686c61d9f0740",
+        "42184c468313309c",
+        "1c909034d0da8a31",
+        "1f1f714ccf0706f0",
+        "7ba36f783d3a8d06",
+        "b6b6ec6f66b9b10f",
+        "55b46c6d2692130d",
+        "7c38707c3d9a9306"
+      ],
+      "title": "Leg Grind",
+      "posted_at": "2026-12-13 00:23:14",
+      "reel": {},
+      "handed_to_alfonso": "exports/2026-12-13_leg-grind.mp4"
     }
   ]
 }
