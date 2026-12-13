@@ -106,3 +106,10 @@ Branch `claude/blissful-hamilton-k7clws` (push only there, no PRs). All code is 
 ## UPDATE 2026-12-13 (two new standing rules from Alfonso)
 - **NO colour grade again:** "let's stop doing the color correcting thing". grade_video.py step is OFF (dormant in repo; do not run it). Director rule 14 rewritten. Videos 1-4 of the batch that were graded (Leg Grind, Cable Burn) stay as sent.
 - **Original video always silenced, only music plays:** config audio.silence_original_audio true; render_final.mute_if_rule no longer keeps his voice. Only his own song is ever heard. QA should confirm no raw audio is audible in the final (song-only).
+
+## UPDATE 2026-12-13 (video 5, batch complete)
+- Batch video 5 "Iron Grind" DONE and sent (exports/2026-12-13_iron-grind.mp4 + .txt, 90.233 s, QA pass; song-only audio verified by correlation 0.993 at lag 40 samples@8k). Raw input/icloud_02brMemW.mov (720x1280, 753.7 s; album 02brMemW...), song songs/alfonso_music_094Zku61.mp3 window 125.96-215.96, 160.14 bpm, opener 4 beats, drips SLOW (next: heavy, then wet).
+- The batch of 5 is COMPLETE (Upper Body, Full Send, Leg Grind, Cable Burn, Iron Grind). No video pending.
+- cut_video.py bug fixed: raw audio was left under the song whenever analysis.json was missing; now config audio.silence_original_audio forces it silent. Earlier videos (Upper Body..Cable Burn) may have had raw sound under the song: unverified.
+- Titles: ex1 a3 layered, ex2 front_only, ex3 front_only, ex4 a2 layered. Progress line hidden ~72% (bright footage; cheap fix noted: luma-rule 40% instead of 20%).
+- QA caveat: the QA agent cannot compute audio correlation; the Director must run it (snippet: correlate final audio vs song at song_start).

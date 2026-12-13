@@ -519,6 +519,32 @@
       "posted_at": "2026-12-13 06:26:16",
       "reel": {},
       "handed_to_alfonso": "exports/2026-12-13_cable-burn.mp4"
+    },
+    {
+      "sha256": "92200eaffde73f83857d9ad78d7fc311f63f78f10d88e71e4d092cf423e63780",
+      "source_sha256": "80d13e991e9b4095700b2926c61f227dbf0345ebf653a51e51c7c08253d9e454",
+      "fingerprint": [
+        "0000003318000000",
+        "1c9ec68cce620028",
+        "1f9e6e8cc9600028",
+        "6f334c8e16b2b268",
+        "cee96d8cce52c0f9",
+        "f0d8f8c0e10e2e4a",
+        "58c4c0c0e01e6e4a",
+        "78c4c0e0e01e6e4a",
+        "7590c1c0801e6a4a",
+        "c13865710b2fa682",
+        "5cbc93992327309a",
+        "582cd79123273682",
+        "18643410b6a726a6",
+        "17f5707133e6454c",
+        "c39e8da524a5ddac",
+        "37f570703acb4d4c"
+      ],
+      "title": "Iron Grind",
+      "posted_at": "2026-12-13 17:42:13",
+      "reel": {},
+      "handed_to_alfonso": "exports/2026-12-13_iron-grind.mp4"
     }
   ]
 }
