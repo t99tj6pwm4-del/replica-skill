@@ -102,3 +102,7 @@ Branch `claude/blissful-hamilton-k7clws` (push only there, no PRs). All code is 
 - Container reset lost input/, songs/, output/ (all gitignored). iCloud grabber was rewritten at scratchpad icl/grab.js (Playwright; capture CPLMaster resOriginalRes.downloadURL from shared/records lookup/query responses). Only album links in this chat survive: video 06f6kTAE, 001ZDVbC; music 095OxD1p, 045zOo8q, 0e9ofzgj, 075EYgtm, 035qp7pg.
 - Titles: ex1 front_only, ex2 a2 layered, ex3 a2 layered, ex4 front_only (a3 blocked by drop_specks min_px 2500 in scripts/layered_title.py hiding the thin I; consider scaling min_px to font size, not done).
 - Video 5: WAITING on Alfonso's music; do NOT start. Needs a raw (he said use clips not used so far).
+
+## UPDATE 2026-12-13 (two new standing rules from Alfonso)
+- **NO colour grade again:** "let's stop doing the color correcting thing". grade_video.py step is OFF (dormant in repo; do not run it). Director rule 14 rewritten. Videos 1-4 of the batch that were graded (Leg Grind, Cable Burn) stay as sent.
+- **Original video always silenced, only music plays:** config audio.silence_original_audio true; render_final.mute_if_rule no longer keeps his voice. Only his own song is ever heard. QA should confirm no raw audio is audible in the final (song-only).

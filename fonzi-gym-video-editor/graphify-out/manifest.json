@@ -7,9 +7,9 @@
     "ast_empty": true
   },
   "config.yaml": {
-    "mtime": 1797138059.33068,
-    "seen": 1797138083.8060365,
-    "ast_hash": "39aeb354bb1aa527feee7a6334b2c955",
+    "mtime": 1797175233.8952043,
+    "seen": 1797175246.600707,
+    "ast_hash": "9943ff978ce8ce2809f122dc8b70fde2",
     "semantic_hash": ""
   },
   "config/brand.json": {
@@ -19,9 +19,9 @@
     "semantic_hash": ""
   },
   "posted/ledger.json": {
-    "mtime": 1797138059.3442008,
-    "seen": 1797138083.8060718,
-    "ast_hash": "f0287a95081ac680e174511f979064c1",
+    "mtime": 1797143176.425665,
+    "seen": 1797175246.6007185,
+    "ast_hash": "b41ad37fec19d523d5af9b5b2e830dbc",
     "semantic_hash": ""
   },
   "remotion/package.json": {
@@ -175,9 +175,9 @@
     "semantic_hash": "c973d8d30c0fab05785a8c7ccb10bc6d"
   },
   "scripts/render_final.py": {
-    "mtime": 1797138059.5911882,
-    "seen": 1797138083.806348,
-    "ast_hash": "3cfda9e19d5cb86daf12aa1cf035c97f",
+    "mtime": 1797175233.894599,
+    "seen": 1797175246.6007836,
+    "ast_hash": "d3b339717d7d777e1e5f155561a5baca",
     "semantic_hash": ""
   },
   "scripts/setup.sh": {
@@ -211,9 +211,9 @@
     "semantic_hash": ""
   },
   "HANDOVER.md": {
-    "mtime": 1797138059.3199384,
-    "seen": 1797138083.8063738,
-    "ast_hash": "0efdeba76dc4d182e93c958a6fa452f8",
+    "mtime": 1797175241.7469308,
+    "seen": 1797175246.600851,
+    "ast_hash": "d24ec654cd51668ccdc239aa32e9fe5c",
     "semantic_hash": ""
   },
   "README.md": {
@@ -517,9 +517,9 @@
     "semantic_hash": ""
   },
   "style-lab/STYLE.md": {
-    "mtime": 1797138059.608946,
-    "seen": 1797138083.8063986,
-    "ast_hash": "16d146018fa0345137595139ed22901d",
+    "mtime": 1797175241.7232451,
+    "seen": 1797175246.6008804,
+    "ast_hash": "66e6daa1db421dd598683fd57c03861a",
     "semantic_hash": ""
   },
   "style-lab/style-lab.html": {
@@ -685,9 +685,9 @@
     "semantic_hash": ""
   },
   "posted/style_rotation.json": {
-    "mtime": 1797138059.3442008,
-    "seen": 1797138083.8060741,
-    "ast_hash": "eb2ce7cee6d6135a65f7a394c610328a",
+    "mtime": 1797143078.327296,
+    "seen": 1797175246.600721,
+    "ast_hash": "39032348ff6fb551bf362076c357d531",
     "semantic_hash": ""
   },
   "scripts/library_sfx.py": {

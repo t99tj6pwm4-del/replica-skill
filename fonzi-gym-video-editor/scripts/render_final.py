@@ -453,7 +453,8 @@ def mute_if_rule(final: Path) -> bool:
     if sb.get("song"):
         return False
     words = load_json(WORK / "transcript.json", default={"words": []}).get("words", [])
-    if len(words) >= 3:
+    # Alfonso (2026-12-13): "the original video is always silenced, only music should be playing" - his voice too.
+    if len(words) >= 3 and not cfg.get("silence_original_audio"):
         save_json(WORK / "audio_rule.json", {"muted": False, "reason": "he speaks in the video: voice kept"})
         return False
     tmp = final.with_name("final_muted.mp4")

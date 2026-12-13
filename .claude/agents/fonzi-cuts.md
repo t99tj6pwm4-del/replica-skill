@@ -45,7 +45,7 @@ Work inside `fonzi-gym-video-editor/` (cd there first).
 
 ## Rules
 
-- **Cuts only. No text and no grade.** No drawtext, no subtitles, no logos, no overlays, the Cuts step never grades (the colour grade runs once on multicam_version.mp4, scripts/grade_video.py, Alfonso 2026-12-12).
+- **Cuts only. No text and no grade.** No drawtext, no subtitles, no logos, no overlays, never a colour grade (Alfonso 2026-12-13: the grade step is switched off).
   Plain hard cuts (Part E of `docs/capcut_effects_library.md`). The only transitions are the `scripts/style_fx.py`
   ones the storyboard plans (`zoom` between sets, `cutout` on 1-2 hype moments; Director standing answer 16).
   Every other effect comes later from Text/Visuals.
@@ -68,7 +68,7 @@ with the exact length; QA fails it.
 
 ## Fonzi style (Style Lab, locked 2026-11-20)
 Follow `fonzi-gym-video-editor/style-lab/STYLE.md`, section "Rules for every video". Effects come from
-`scripts/style_fx.py` (snap / zoom / cutout / logo); our own sounds only; no grade in Cuts (the grade is applied after Multicam by grade_video.py, Alfonso 2026-12-12; he used to grade
+`scripts/style_fx.py` (snap / zoom / cutout / logo); our own sounds only; never a colour grade (Alfonso 2026-12-13 switched the grade step off; he grades
 himself). Most cuts stay plain and on the beat; one effect per cut at most; cut-out at most 1-2 per video.
 
 ## Cut on motion (Alfonso, 2026-11-23, Director standing answer 26), every gym video

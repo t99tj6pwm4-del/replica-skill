@@ -99,7 +99,7 @@ scaled into the room (min 1.6 s), reason logged. Tool: `style_fx.py intro --styl
 
 ## Rules for every video (written 2026-11-20 after round 4)
 **First: rule zero-A (white text look, A2 + the checklist / bar card) at the top of this file. Rule zero-B (video-inside-text intro, B5, 3.4 s) is the default intro; rule 0's rotation is replaced. The card behind the checklist and bar is black 50% (round 8b C1).**
-Tool: `scripts/style_fx.py` (snap / zoom / cutout / logo). Our own sounds only (`sfx/`). Colour grade: only via scripts/grade_video.py (Alfonso 2026-12-12), never inside a style piece.
+Tool: `scripts/style_fx.py` (snap / zoom / cutout / logo). Our own sounds only (`sfx/`). Never a colour grade (Alfonso 2026-12-13 switched the grade step off; the team does not grade).
 1. **Name title**: layered title (Montserrat Black; white text look, rule zero-A; gold #D4A017 replaced 2026-11-23): big word behind him, small intro line on his
    chest, second line in front of his chest (`layered_title.py`). The big name moment lands with `style_fx.py snap`
    (flash + punch-in + shake + impact); exercise titles stay clean with a whoosh in.

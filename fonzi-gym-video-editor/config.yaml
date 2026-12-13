@@ -115,6 +115,7 @@ audio:
   songs_dir: songs               # only Alfonso's own mp3s; no stock or AI music
   allow_generated_music: false
   original_audio_is_truth: true  # generated clips never replace or shift the audio
+  silence_original_audio: true  # Alfonso (2026-12-13): the original video's sound is ALWAYS silenced, even his voice; only music (his own song) plays
   mute_baked_music: true         # Alfonso (2026-11-15): "always mute" music baked into his uploads. With no
                                  # speech in the cut the final video's sound is muted (he adds a sound in the app,
                                  # or we mix one of his own mp3s from songs/). His own voice is never muted.
