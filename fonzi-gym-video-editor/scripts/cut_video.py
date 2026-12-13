@@ -434,6 +434,11 @@ def main():
             and analysis.get("source") == rel(src) and len(analysis.get("raw_words", [])) < 3):
         voice_vol = 0.0
         print("audio: no speech, baked-in footage audio muted (Alfonso's rule); song only")
+    # Alfonso (2026-12-13): the original video's sound is ALWAYS silenced, only his music plays (config
+    # audio.silence_original_audio). The speech check above needs analysis.json and was silently skipped when the
+    # storyboard step did not write it, so the raw sound stayed under the song: this makes it unconditional.
+    if load_config().get("audio", {}).get("silence_original_audio"):
+        voice_vol = 0.0
     fc = [f"[0:v]tpad=stop_mode=clone:stop_duration={tail},fps={FPS},format=yuv420p[v]",
           f"[0:a]volume={voice_vol},apad=pad_dur={tail}[voice]"]
     cmd = ["ffmpeg", "-v", "error", "-y", "-i", joined]

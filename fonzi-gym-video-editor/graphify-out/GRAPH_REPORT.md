@@ -1,7 +1,7 @@
 # Graph Report - fonzi-gym-video-editor  (2026-12-13)
 
 ## Corpus Check
-- 90 files · ~132,024 words
+- 90 files · ~132,078 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 12 file(s) not represented in the graph (top: (none) 6, .ttf 4, .example 1)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `78901164`
+- Built from commit: `c7a6c378`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -493,17 +493,17 @@ Nodes (5): behind, color, opacity, radius, card
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `sfx` connect `library` to `roles`, `config.yaml`?**
-  _High betweenness centrality (0.038) - this node is a cross-community bridge._
+- **Why does `die()` connect `common.py` to `resolve`, `re`, `load_config`, `die`, `save_json`, `finish_fx.py`, `numpy`, `probe`, `motion_cuts.py`, `main`, `effects.py`, `cut_video.py`, `layered_title.py`, `main`?**
+  _High betweenness centrality (0.037) - this node is a cross-community bridge._
 - **What connects `DO_NOT_TRACK`, `HYPERFRAMES_NO_TELEMETRY` to the rest of the system?**
   _2 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `package.json` be split into smaller, more focused modules?**
   _Cohesion score 0.1286549707602339 - nodes in this community are weakly interconnected._
-- **Why does `die()` connect `common.py` to `resolve`, `re`, `load_config`, `die`, `save_json`, `finish_fx.py`, `numpy`, `probe`, `motion_cuts.py`, `main`, `effects.py`, `cut_video.py`, `layered_title.py`, `main`?**
-  _High betweenness centrality (0.031) - this node is a cross-community bridge._
+- **Why does `sfx` connect `library` to `roles`, `config.yaml`?**
+  _High betweenness centrality (0.022) - this node is a cross-community bridge._
 - **Should `round5/build.py` be split into smaller, more focused modules?**
   _Cohesion score 0.13768115942028986 - nodes in this community are weakly interconnected._
-- **Why does `library` connect `library` to `cutout_hit`, `intro_impact`, `intro_whoosh`, `logo_click`, `logo_crackle`, `popup_pop`, `riser`, `title_whoosh`, `zoom_whoosh`?**
-  _High betweenness centrality (0.028) - this node is a cross-community bridge._
+- **Why does `providers` connect `providers` to `google-flow`, `seedance-2.5`, `wan-free`, `kling-multicam`, `ltx-cheap`, `minimax-h3`, `ltx-2.5`, `config.yaml`?**
+  _High betweenness centrality (0.017) - this node is a cross-community bridge._
 - **Should `load_config` be split into smaller, more focused modules?**
   _Cohesion score 0.09411764705882353 - nodes in this community are weakly interconnected._
