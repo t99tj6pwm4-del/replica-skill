@@ -260,8 +260,13 @@ def main():
     if vl.get("target_seconds"):
         # Alfonso's hard rule (2026-11-17): every video is 90 seconds
         tgt, tol = float(vl["target_seconds"]), float(vl.get("tolerance_seconds", 1.0))
-        add(f"length {tgt:.0f}s (Alfonso's hard rule, +/-{tol:g}s)", abs(info["duration"] - tgt) <= tol,
-            f"{info['duration']:.2f}s", "cuts")
+        if vl.get("max_seconds"):   # Alfonso (2026-12-19): going over 90 s is fine
+            lo_s, hi_s = float(vl.get("min_seconds", tgt - tol)), float(vl["max_seconds"])
+            add(f"length {lo_s:g}-{hi_s:g}s (90 s target, Alfonso 2026-12-19: over 90 is ok)",
+                lo_s <= info["duration"] <= hi_s, f"{info['duration']:.2f}s", "cuts")
+        else:
+            add(f"length {tgt:.0f}s (Alfonso's hard rule, +/-{tol:g}s)", abs(info["duration"] - tgt) <= tol,
+                f"{info['duration']:.2f}s", "cuts")
     else:
         lo, hi = sb.get("min_duration", 60), sb.get("max_duration", 90)
         add(f"length {lo}-{hi}s", lo <= info["duration"] <= hi, f"{info['duration']:.2f}s", "cuts")

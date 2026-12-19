@@ -147,6 +147,10 @@ titles:
 video_length:
   target_seconds: 90
   tolerance_seconds: 1.0
+  # Alfonso (2026-12-19): "It's ok if we go over 90 sec". 90 s stays the default target, but a video may run LONGER.
+  # QA / storyboard check use min_seconds..max_seconds when set (max is my own sanity cap, he gave no number).
+  min_seconds: 89
+  max_seconds: 120
 
 # Alfonso 2026-11-19: a quiet sound on every text move, mixed UNDER the voice / his song, never replacing it.
 # Alfonso 2026-11-23: "start swapping the sound effects with the ones in the new folder": every sound now comes from

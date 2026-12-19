@@ -157,7 +157,7 @@ OpenCode + DeepSeek run is used only when he asks for "a free run"; it never rep
    checklist pop in right after each gold title. Spanish is allowed in these pop-ups only (approved exception to
    English-only). Text/Visuals adds them to a hand-edited overlay_props.json with `scripts/add_popups.py`.
 
-9. **Length: HARD RULE, every video is 90 seconds** (Alfonso, 2026-11-17), end card included, +/- 1s
+9. **Length (relaxed 2026-12-19, Alfonso: "It's ok if we go over 90 sec"): 90 s is still the default target, but a video may run longer** (config `video_length` min_seconds 89, max_seconds 120, my own sanity cap; QA and storyboard check use that range). Do not pad to reach 90 and do not cut good footage just to stay under. Old text: **HARD RULE, every video is 90 seconds** (Alfonso, 2026-11-17), end card included, +/- 1s
    (config `video_length`). Tell the Storyboard Agent "90 seconds" on every job, whatever the brief says.
    If the footage or the song cannot fill 90s of good material, stop and tell Alfonso before cutting
    (options: AI extension on his yes, or loop/extend his song); never hand over a shorter video.

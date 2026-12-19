@@ -116,6 +116,8 @@ def validate(sb: dict, src_duration: float | None = None) -> tuple[list, list, f
     if vl.get("target_seconds"):
         tgt, tol = float(vl["target_seconds"]), float(vl.get("tolerance_seconds", 1.0))
         lo, hi = tgt - tol, tgt + tol
+        if vl.get("max_seconds"):   # Alfonso (2026-12-19): going over 90 s is fine
+            lo, hi = float(vl.get("min_seconds", lo)), float(vl["max_seconds"])
     if not lo <= total <= hi:
         errors.append(f"planned length is {total:.1f}s; it must land between {lo} and {hi}s "
                       "(pauses removed by the Cuts Agent will shorten it a little more)")
