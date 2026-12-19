@@ -67,6 +67,14 @@ scaled into the room (min 1.6 s), reason logged. Tool: `style_fx.py intro --styl
 8. **Sound:** his own songs. SFX (Alfonso, 2026-11-23): from OpenFilm's free CC0 library (`scripts/openfilm_library.sh`), one pick per role in config.yaml `sfx.roles` / `sfx.library`, prepared by `scripts/library_sfx.py prep` into `sfx/library/fonzi/`; our synthesised `sfx/*.wav` (`scripts/make_sfx.py`) are only the fallback. Always UNDER his song, never replacing it. No library music, no paid packs, no AI sounds.
 9. **Build first:** TODO (ask).
 
+## ROUND 9 VERDICTS (Alfonso, 2026-12-19, via the Style Lab page). NOT YET IN PRODUCTION CODE
+Previews: `output/style_lab/r9/<id>/` (gitignored); builders: `style-lab/round9/r9_*.py` + `r9_*_curves.js`. Motion = GSAP 3.13 curves computed in node.
+- **Front-only title:** KEEP r9-1a (thin white line draws between the words on beat 2; make it a bit thicker, it was faint on busy backgrounds) and KEEP r9-1c (word 1 pops on a beat, word 2 on the next, GSAP back.out 2.2). DROP r9-1b (slow drift).
+- **Progress indicator:** KEEP r9-2b (4 white dots, one per lift, filled = done, current pulses +30% on the beat; hide windows still needed near his head). DROP r9-2a (dark pill) and r9-2c (thin top line).
+- **Rep counter (new pop-up):** KEEP r9-3a (big white number + small REP label, back.out(2.6) bounce) and KEEP r9-3b (row of 12 ticks + growing number). DROP r9-3c (N / 12 digit roll). Tick on every 2nd beat at 160 bpm (about one rep per 0.75 s).
+- **Beat transition at a lift change:** KEEP r9-4a (whip pan, 6 frames, very heavy at its peak) and KEEP r9-4b (zoom blur, 6 frames). r9-4c (hard cut + text glow pulse) was NOT rated. One effect per cut.
+- No notes written on any card.
+
 ## Locked
 - **Cut out + punch in, original background flickering to black** (r4-c2, round 4): the shot freezes on its last
   frame, he is cut out, the original background strobes to black behind him for 10 frames (irregular), then a

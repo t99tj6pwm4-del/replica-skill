@@ -135,3 +135,7 @@ Branch `claude/blissful-hamilton-k7clws` (push only there, no PRs). All code is 
 ## UPDATE 2026-12-19 (round 9 loaded into the Style Lab artifact)
 - Round 9 is LOADED in the Style Lab artifact https://claude.ai/artifact/Xez5Sv5JbCzCsqC7oz1Chc: round/current v17 ("Round 9: four new ideas"), sections r9-title / r9-progress / r9-rep / r9-trans, cards r9-1a..r9-4c (12 videos uploaded as assets; preview = full = the same clip). The locked cards (r1..r8b) were NOT touched; the old round doc "Round 8b locked" was overwritten by round 9.
 - NEXT: when he says "done", read the newest doc in submissions + the notes collection, then update STYLE.md (keeps under Locked, drops under Rejected with his reason), and only then wire picks into production.
+
+## UPDATE 2026-12-19 (round 9 verdicts in; STYLE.md updated)
+- Alfonso said "Done". Verdicts (no notes): KEEP 1a line, 1c word pops, 2b dots, 3a big number, 3b 12 ticks, 4a whip pan, 4b zoom blur. DROP 1b, 2a, 2c, 3c. 4c unrated. Written to style-lab/STYLE.md "ROUND 9 VERDICTS".
+- NOT built into production yet. Several sections have two keeps (title, rep counter, transition): decide rotate vs. pick one per video. Wiring needs: front-only variants in the title ladder (layered_title / production front_only), the dot indicator + hide windows, a new rep-counter pop-up (new pop-up type, Style Lab first for placement rules), and a whip/zoom-blur transition at lift changes (cut_video / render_final). One piece at a time, via a work order.
