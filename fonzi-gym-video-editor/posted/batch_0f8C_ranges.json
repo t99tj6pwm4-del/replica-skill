@@ -1,0 +1,42 @@
+{
+ "raw": "input/icloud_0f8CCKF4.mov",
+ "note": "raw-time ranges (seconds) already used by each finished video of the 5-video batch of 2026-12-20; later videos must avoid them",
+ "videos": [
+  {
+   "day": 1,
+   "song": "0d0m5uNB",
+   "title": "Heavy Day",
+   "ranges": [
+    [
+     584.0,
+     589.79
+    ],
+    [
+     499.5,
+     517.05
+    ],
+    [
+     532.0,
+     551.55
+    ],
+    [
+     613.0,
+     631.55
+    ],
+    [
+     656.0,
+     672.55
+    ],
+    [
+     750.0,
+     764.55
+    ]
+   ],
+   "status": "storyboard done"
+  }
+ ],
+ "raw_map": {
+  "unusable": "~60-310 s and 1275-1370 s baked reels/logo; 310-352 and 778-810 baked title cards",
+  "clean_unused": "0-60 olive tank curls (graded dark); 352-470 cable lateral raise/curl/preacher; 566-583 & 590-606 rack pulls; 700-748 & 765-775 shoulder press; 810-1275 leg machines/cable/dumbbell (sampled every 8 s only)"
+ }
+}

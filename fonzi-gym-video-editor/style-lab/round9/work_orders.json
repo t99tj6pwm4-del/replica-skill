@@ -1,0 +1,75 @@
+{
+ "round": "Style Lab round 9",
+ "style_sheet": "style-lab/round9/style_sheet.json",
+ "root": "/home/user/replica-skill/fonzi-gym-video-editor",
+ "dispatch": "ONE fonzi-vfx-worker at a time, in order 1a..4c (heavy Remotion/ffmpeg work; never two together). A worker may do one item (its three options) per dispatch. Then the supervisor reviews side by side.",
+ "common_rules": [
+  "Read ../.claude/agents/fonzi-vfx-worker.md and the style sheet first. Use no value that is not in the style sheet.",
+  "graphify query before grepping source.",
+  "Write ONLY to output/style_lab/r9/<id>/ and style-lab/round9/. Never touch production scripts, remotion/src existing files (add new files only if needed, named r9_*), output/final_edit.mp4, or inputs. No commits.",
+  "Use the same 4-6 s span of output/multicam_version.mp4 for all three options of one item so they compare fairly; pick a span where his face box is known and a lift change or a front-only title location exists.",
+  "Report: id, status, absolute output paths, ffprobe line, frames looked at, any rule bent."
+ ],
+ "orders": [
+  {
+   "id": "r9-1a",
+   "item": "Front-only title",
+   "piece": "Front-only title with a thin white accent line between the two words (line draws in on the beat)"
+  },
+  {
+   "id": "r9-1b",
+   "item": "Front-only title",
+   "piece": "Front-only title with a slow parallax drift (each word drifts 14 px in opposite directions over the hold, GSAP ease)"
+  },
+  {
+   "id": "r9-1c",
+   "item": "Front-only title",
+   "piece": "Front-only title where the two words pop in one by one on beats (GSAP back.out)"
+  },
+  {
+   "id": "r9-2a",
+   "item": "Progress indicator",
+   "piece": "Progress bar with a dark rounded pill behind it (black 50% like the checklist card) so it is readable on bright and dark footage"
+  },
+  {
+   "id": "r9-2b",
+   "item": "Progress indicator",
+   "piece": "Progress as small white dots, one per lift (filled = done), glow look, readable on any footage"
+  },
+  {
+   "id": "r9-2c",
+   "item": "Progress indicator",
+   "piece": "Thin white progress line at the very top edge of the frame (y 112-118) with no label, glow look"
+  },
+  {
+   "id": "r9-3a",
+   "item": "Rep counter",
+   "piece": "Rep counter pop-up: big white number ticks up each beat with a GSAP bounce, small 'REP' label, in a side slot clear of his face"
+  },
+  {
+   "id": "r9-3b",
+   "item": "Rep counter",
+   "piece": "Rep counter as a row of 12 small ticks that fill on the beat, with the current rep number growing"
+  },
+  {
+   "id": "r9-3c",
+   "item": "Rep counter",
+   "piece": "Rep counter as 'N / 12' that counts up with a vertical roll (digit slides) on each beat"
+  },
+  {
+   "id": "r9-4a",
+   "item": "Beat transition",
+   "piece": "Whip pan: a 6-frame horizontal motion-blur whip on the beat at a lift change (GSAP ease), one effect only"
+  },
+  {
+   "id": "r9-4b",
+   "item": "Beat transition",
+   "piece": "Zoom blur: a 6-frame radial punch-in blur on the beat at a lift change, one effect only"
+  },
+  {
+   "id": "r9-4c",
+   "item": "Beat transition",
+   "piece": "Beat-synced hard cut with a 3-frame white-glow pulse on the text only (no footage flash), one effect only"
+  }
+ ]
+}

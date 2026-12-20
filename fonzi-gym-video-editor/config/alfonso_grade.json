@@ -1,0 +1,23 @@
+{
+  "_note": "Alfonso's Lightroom-mobile edit (screenshots 2026-12-12). Read by scripts/grade_video.py. Slider values as shown in Lightroom.",
+  "light": {"exposure": 0, "contrast": 20, "highlights": -30, "shadows": -40, "whites": -11, "blacks": -40},
+  "color": {"temp": -12, "tint": 10, "vibrance": -10, "saturation": 15},
+  "vignette": {"amount": -18, "midpoint": 72, "roundness": 0, "feather": 81},
+  "color_mix": {
+    "red":     {"hue": 0,   "sat": 10,   "lum": 0},
+    "orange":  {"hue": -3,  "sat": 19,   "lum": 16},
+    "yellow":  {"hue": -92, "sat": 11,   "lum": 0},
+    "green":   {"hue": -2,  "sat": -100, "lum": 0},
+    "aqua":    {"hue": -15, "sat": -100, "lum": -13},
+    "blue":    {"hue": -13, "sat": -58,  "lum": -10},
+    "purple":  {"hue": 0,   "sat": -69,  "lum": 0},
+    "magenta": {"hue": 0,   "sat": -62,  "lum": 0}
+  },
+  "approximation": {
+    "band_centres_deg": {"red": 0, "orange": 30, "yellow": 60, "green": 120, "aqua": 180, "blue": 225, "purple": 270, "magenta": 315},
+    "hue_slider_100_deg": 30, "lum_slider_100_hsl_l": 0.35,
+    "wb_gain_per_slider": 0.30, "tint_gain_per_slider": 0.25, "contrast_s_amount_at_100": 1.5,
+    "tone_lobe_amp": {"highlights": 0.12, "shadows": 0.12, "whites": 0.10, "blacks": 0.08},
+    "vignette_ffmpeg": {"angle_rad": 0.33, "mode": "forward", "note": "ffmpeg angle: larger = stronger; 0.33 gives corners about 0.78x, edge mid about 0.94x (PI/6 was far too strong)"}
+  }
+}
