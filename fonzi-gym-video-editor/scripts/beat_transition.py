@@ -103,15 +103,23 @@ def apply(base: Path, out: Path) -> dict | None:
     if not patches:
         shutil.rmtree(tmp, ignore_errors=True)
         return None
+    # frame-exact splice in ONE graph: base pieces between the patches (trim by frame index) + the patches, concat, one
+    # re-encode (an overlay+enable graph silently did nothing on long files: measured 2026-12-20)
     cmd = ["ffmpeg", "-v", "error", "-y", "-i", base]
     for p, _ in patches:
         cmd += ["-i", p]
-    fc, last = [], "[0:v]"
+    fc, labels, pos = [], [], 0
     for i, (_, f0) in enumerate(patches, 1):
-        fc.append(f"[{i}:v]setpts=PTS+{f0 / FPS:.6f}/TB[p{i}]")
-        fc.append(f"{last}[p{i}]overlay=eof_action=pass:enable='between(n,{f0},{f0 + 5})':format=auto[v{i}]")
-        last = f"[v{i}]"
-    fc.append(f"{last}fps={FPS},format=yuv420p[vout]")
+        if f0 > pos:
+            fc.append(f"[0:v]trim=start_frame={pos}:end_frame={f0},setpts=PTS-STARTPTS,fps={FPS},format=yuv420p[b{i}]")
+            labels.append(f"[b{i}]")
+        fc.append(f"[{i}:v]setpts=PTS-STARTPTS,fps={FPS},format=yuv420p[q{i}]")
+        labels.append(f"[q{i}]")
+        pos = f0 + 6
+    if pos < nfr:
+        fc.append(f"[0:v]trim=start_frame={pos}:end_frame={nfr},setpts=PTS-STARTPTS,fps={FPS},format=yuv420p[bz]")
+        labels.append("[bz]")
+    fc.append("".join(labels) + f"concat=n={len(labels)}:v=1:a=0[vout]")
     cmd += ["-filter_complex", ";".join(fc), "-map", "[vout]", "-map", "0:a?", "-c:v", "libx264", "-preset", "medium",
             "-crf", "15", "-c:a", "copy", "-t", f"{dur:.3f}", out]
     run(cmd)

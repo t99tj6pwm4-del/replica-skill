@@ -153,8 +153,17 @@
     },
     {
       "video": "input/icloud_0f8CCKF4.mov",
+      "intro": "video_text",
+      "intro_planned": "video_text",
+      "logo": null,
+      "drips": "heavy",
+      "opener": {
+        "beats": 2,
+        "dur": 1.667,
+        "planned_beats": 2
+      },
+      "updated": "2026-12-20 17:25",
       "round9": {
-        "rep": "number",
         "transition": "whip"
       }
     }
