@@ -545,6 +545,32 @@
       "posted_at": "2026-12-13 17:42:13",
       "reel": {},
       "handed_to_alfonso": "exports/2026-12-13_iron-grind.mp4"
+    },
+    {
+      "sha256": "b20b2d293ca6272ad9f8abb9c2179acecc12e30d2e4b9e4b99beaa0a4e74a6f9",
+      "source_sha256": "e73499fd8e90495eb17e3705f0ed8ac6887f4bc1719504ac5f09e88a6331fe40",
+      "fingerprint": [
+        "0000006120000000",
+        "f28ed64b4504261c",
+        "2daed3d154568646",
+        "1d191973cfe96969",
+        "cd965a38307e9c8c",
+        "c49b7162607c9d8c",
+        "c6b3191270799d8c",
+        "303b31ac65362425",
+        "0f09397169ed330f",
+        "580d0d18a1023030",
+        "e6eb991b6131f1a4",
+        "eee7991bf1f0f1a2",
+        "d9acac5be1f0f1a6",
+        "24cdc171303201c0",
+        "2bcb41729223390c",
+        "2ccda5c19212a1c0"
+      ],
+      "title": "Heavy Day",
+      "posted_at": "2026-12-20 17:54:23",
+      "reel": {},
+      "handed_to_alfonso": "exports/2026-12-20_heavy-day.mp4"
     }
   ]
 }
