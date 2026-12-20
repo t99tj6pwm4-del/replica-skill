@@ -131,6 +131,11 @@ export type OverlayProps = {
   /** cut-time windows where only the progress label text is blanked (the thin line stays) */
   progressLabelHide?: { from: number; to: number }[];
   progressLineHide?: { from: number; to: number }[];
+  /** Alfonso 2026-12-19 (round 9, r9-2b): "dots" = one white dot per lift (done filled, current pulses on the beat), no label;
+   *  absent / "line" = the thin white segmented line + label */
+  progressStyle?: "line" | "dots";
+  /** song beat grid in cut time (cut_map.json beat): period s, phase s; drives the dot pulse */
+  beat?: { period: number; phase: number };
   /** pop-up cards: exercise bar, form tip, routine checklist (optional; absent = no pop-ups) */
   popups?: Popups;
   /** THE text look (config.yaml text_look, injected by render_final.py): white + 2 white glows + soft dark shadow */

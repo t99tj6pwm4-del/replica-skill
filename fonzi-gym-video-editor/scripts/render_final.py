@@ -170,6 +170,14 @@ def main():
         props["textLook"] = text_look.for_remotion()
     else:
         props.pop("textLook", None)
+    # Alfonso 2026-12-19 (round 9 r9-2b KEPT): progress = one dot per lift, pulsing on the song beat (config progress.style)
+    pstyle = str((__import__("common").load_config().get("progress") or {}).get("style", "line"))
+    props["progressStyle"] = pstyle
+    bt = (load_json(WORK / "cut_map.json", default={}) or {}).get("beat") or {}
+    if bt.get("period"):
+        props["beat"] = {"period": float(bt["period"]), "phase": float(bt.get("phase", 0.0))}
+    else:
+        props.pop("beat", None)
     b = brand()
     props.setdefault("brand", {}).update({k: v for k, v in b.items() if k in ("color", "textColor", "darkColor")})
     props["brand"]["popupColor"] = b.get("popup_color", "#FFFFFF")

@@ -332,6 +332,50 @@ const ProgressBar: React.FC<{ segments: ProgressSegment[]; brand: Brand; showLab
 };
 
 /* ------------------------------------------------------------------ */
+/* Progress dots (Style Lab round 9 r9-2b, kept 2026-12-19): one dot per lift */
+/* ------------------------------------------------------------------ */
+const ProgressDots: React.FC<{ segments: ProgressSegment[]; beat?: { period: number; phase: number }; top?: number;
+  hideLineAt?: { from: number; to: number }[] }> = ({ segments, beat, top = 138, hideLineAt = [] }) => {
+  const frame = useCurrentFrame();
+  const { fps, width } = useVideoConfig();
+  const t = frame / fps;
+  // the hook is not a lift: it gets no dot (the dots stay hollow while it plays)
+  const lifts = segments.filter((s, i) => !(i === 0 && /hook/i.test(s.label)));
+  if (!lifts.length) return null;
+  const cur = lifts.findIndex((s) => t >= s.from && t < s.to);
+  const appear = interpolate(frame, [0, 10], [0, 1], clamp);
+  const lineVis = hideLineAt.reduce((v, w) => v * interpolate(frame,
+    [w.from * fps - 4, w.from * fps, w.to * fps, w.to * fps + 4], [1, 0, 0, 1], clamp), 1);
+  // pulse: radius +30 % on each beat, decaying over 0.25 s
+  let pulse = 0;
+  if (beat && beat.period > 0) {
+    const since = ((t - beat.phase) % beat.period + beat.period) % beat.period;
+    pulse = Math.pow(Math.max(0, 1 - since / 0.25), 2);
+  }
+  const R = 14, GAP = 40;
+  return (
+    <div style={{ position: "absolute", top, left: 0, width, height: 28, opacity: appear * lineVis }}>
+      <Glow style={{ height: 28 }}>
+        <div style={{ position: "relative", width, height: 28 }}>
+          {lifts.map((_s, i) => {
+            const cx = width / 2 + (i - (lifts.length - 1) / 2) * (2 * R + GAP);
+            const done = cur === -1 ? t >= lifts[i].to : i < cur;
+            const isCur = i === cur;
+            const r = isCur ? R * (1 + 0.3 * pulse) : R;
+            return (
+              <div key={i} style={{ position: "absolute", left: cx - r, top: 14 - r, width: 2 * r, height: 2 * r,
+                borderRadius: "50%", boxSizing: "border-box",
+                backgroundColor: done || isCur ? "currentColor" : "transparent",
+                border: done || isCur ? "none" : "3px solid currentColor" }} />
+            );
+          })}
+        </div>
+      </Glow>
+    </div>
+  );
+};
+
+/* ------------------------------------------------------------------ */
 /* Word-by-word captions: each word pops in as it is said              */
 /* ------------------------------------------------------------------ */
 const Captions: React.FC<{ pages: CaptionPage[]; brand: Brand; y: number }> = ({
@@ -1044,8 +1088,12 @@ const OverlayWhite: React.FC<OverlayProps> = (p) => {
       ) : null}
      </AbsoluteFill>
       <Sequence from={0} durationInFrames={Math.max(1, fr(end))}>
-        <ProgressBar segments={p.progress} brand={p.brand} showLabel={p.progressLabels !== false && !textHidden} top={p.layout.progressY ?? 118}
-          hideLabelAt={p.progressLabelHide ?? []} hideLineAt={p.progressLineHide ?? []} />
+        {p.progressStyle === "dots" ? (
+          <ProgressDots segments={p.progress} beat={p.beat} hideLineAt={p.progressLineHide ?? []} />
+        ) : (
+          <ProgressBar segments={p.progress} brand={p.brand} showLabel={p.progressLabels !== false && !textHidden} top={p.layout.progressY ?? 118}
+            hideLabelAt={p.progressLabelHide ?? []} hideLineAt={p.progressLineHide ?? []} />
+        )}
       </Sequence>
       {p.endCard && p.endCard.style !== "logo_drip" ? (
         <Sequence {...seq(p.endCard.from, p.endCard.to)}>

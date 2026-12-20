@@ -303,3 +303,8 @@ higgsfield:
 openfilm:
   library_only: true
   allow_music: false
+
+# Alfonso 2026-12-19, Style Lab round 9 r9-2b KEPT: the progress indicator is one white dot per lift (done = filled,
+# current pulses +30 % on the song beat, hollow = to come), no label, in the A2 glow. "line" = the old thin segmented line.
+progress:
+  style: dots
