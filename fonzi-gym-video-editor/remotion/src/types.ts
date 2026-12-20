@@ -134,6 +134,9 @@ export type OverlayProps = {
   /** Alfonso 2026-12-19 (round 9, r9-2b): "dots" = one white dot per lift (done filled, current pulses on the beat), no label;
    *  absent / "line" = the thin white segmented line + label */
   progressStyle?: "line" | "dots";
+  /** Round 9 rep counter (kept 2026-12-19): style "number" (big number + REP) or "ticks" (row of ticks + number);
+   *  one window per lift, `ticks` = cut-time seconds of each rep; x / y hand-set clear of his face */
+  repCounter?: { style: "number" | "ticks"; windows: { from: number; to: number; total: number; ticks: number[]; x?: number; y?: number }[] };
   /** song beat grid in cut time (cut_map.json beat): period s, phase s; drives the dot pulse */
   beat?: { period: number; phase: number };
   /** pop-up cards: exercise bar, form tip, routine checklist (optional; absent = no pop-ups) */

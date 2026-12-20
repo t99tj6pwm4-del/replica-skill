@@ -75,7 +75,11 @@ Previews: `output/style_lab/r9/<id>/` (gitignored); builders: `style-lab/round9/
 - **Beat transition at a lift change:** KEEP r9-4a (whip pan, 6 frames, very heavy at its peak) and KEEP r9-4b (zoom blur, 6 frames). r9-4c (hard cut + text glow pulse) was NOT rated. One effect per cut.
 - No notes written on any card.
 - **DECISION 2026-12-19: ROTATE** the two kept options per video in every section that has two (title 1a/1c, rep counter 3a/3b, transition 4a/4b), the way the logo drips rotate. Progress has one keep (dots), so it is simply the default.
-- **WIRED (2026-12-19):** progress dots (config `progress.style: dots`, Remotion `ProgressDots` in Overlay.tsx, beat from cut_map.json, hide windows unchanged). Checked on real preview frames. **NOT WIRED YET:** title 1a/1c in the front_only path, rep counter 3a/3b, transitions 4a/4b.
+- **WIRED (2026-12-19/20), all behind config switches (`round9:` rotation | option | off, `progress:`):**
+  - progress dots: Remotion `ProgressDots`, beat from cut_map.json, hide windows unchanged. Checked on real preview frames.
+  - front-only titles 1a line (4 px, thicker than the preview) / 1c pop: `layered_title.py` (variant param), rotated by `scripts/round9_style.py`, recorded per video in posted/style_rotation.json under "round9". Checked on a synthetic layer only.
+  - rep counter 3a number / 3b ticks: `build_overlay_props.py build_rep_counter` + Remotion `RepCounter`; x / y hand-set clear of his face per window. NOT yet seen in a real render.
+  - transitions 4a whip / 4b zoom blur: `scripts/beat_transition.py`, called by render_final.py after the effects pass, lift changes only. Tested on a synthetic clip (6 frames changed, the rest untouched). NOT yet seen on real footage.
 
 ## Locked
 - **Cut out + punch in, original background flickering to black** (r4-c2, round 4): the shot freezes on its last

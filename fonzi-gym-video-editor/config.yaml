@@ -308,3 +308,10 @@ openfilm:
 # current pulses +30 % on the song beat, hollow = to come), no label, in the A2 glow. "line" = the old thin segmented line.
 progress:
   style: dots
+
+# Alfonso 2026-12-19, Style Lab round 9: his kept options alternate from video to video ("Rotate").
+# rotation = alternate (scripts/round9_style.py, recorded in posted/style_rotation.json), or force one, or off = old look.
+round9:
+  title: rotation        # front-only exercise titles: line (r9-1a) <-> pop (r9-1c)
+  rep: rotation          # rep counter pop-up: number (r9-3a) <-> ticks (r9-3b)   [not wired yet]
+  transition: rotation   # lift-change transition: whip (r9-4a) <-> zoom (r9-4b)   [not wired yet]

@@ -210,6 +210,17 @@ def main():
     if fx:
         print(f"effects: filter {fx['filter']}, " + ", ".join(f"{i['name']} {i['dur']}s @{i['from']:.2f}s" for i in fx["items"]))
         cut = fx_base
+    # Round 9 beat transition at lift changes (Alfonso 2026-12-19, kept whip pan / zoom blur, rotated per video; config
+    # round9.transition = rotation | whip | zoom | off). Picture only, 6 frames per join; written to beat_transitions.json for QA.
+    import beat_transition
+    bt_base = WORK / "beat_tr_base.mp4"
+    bt = beat_transition.apply(cut, bt_base)
+    if bt:
+        save_json(WORK / "beat_transitions.json", bt)
+        print(f"beat transitions: {bt['style']} at " + ", ".join(f"{j['at']:.2f}s" for j in bt["joins"]))
+        cut = bt_base
+    else:
+        (WORK / "beat_transitions.json").unlink(missing_ok=True)
     if fx and fx.get("title_animation") and props.get("title"):
         props["title"]["animation"] = fx["title_animation"]
         save_json(props_path, props)

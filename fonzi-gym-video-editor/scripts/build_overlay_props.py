@@ -67,6 +67,46 @@ def caption_pages(words: list, key_words: set, t_min: float, t_max: float) -> li
     return pages
 
 
+def build_rep_counter(sb: dict, progress: list, props: dict) -> dict | None:
+    """Round 9 rep counter (Alfonso 2026-12-19: kept r9-3a big number and r9-3b 12 ticks, rotated per video, config
+    round9.rep). One window per lift, after its title and before the lift ends; a tick on every rep = every 2nd song
+    beat (every beat when the song is slow, period >= 0.6 s). Reps = the "x N" of the title's intro line (sets x reps are
+    made up for song videos), else 12. x / y default to the left slot x56 y380: HAND-SET y (and x) per window from
+    output/visuals/face_map.json so it never sits on his face (face boxes, safe area y110-1500)."""
+    import round9_style
+    style = round9_style.pick("rep")
+    if not style:
+        return None
+    per_beat = ((load_json(WORK / "cut_map.json", default={}) or {}).get("beat") or {}).get("period")
+    if not per_beat:
+        return None
+    ph = float(((load_json(WORK / "cut_map.json", default={}) or {}).get("beat") or {}).get("phase", 0.0))
+    per = float(per_beat)
+    step = per if per >= 0.6 else 2 * per
+    titles = sb.get("exercise_titles") or []
+    windows = []
+    for seg in progress:
+        if re.search(r"hook", seg["label"], re.I):
+            continue
+        t0 = next((t for t in titles if seg["from"] - 0.5 <= float(t["at"]) <= seg["to"]), None)
+        if t0 is None and seg is progress[-1] and len(progress) > 2:
+            continue                                   # the outro: no lift, no counter
+        start = (float(t0["at"]) + float(t0.get("dur", 1.8)) + 0.3) if t0 else seg["from"] + 2.5
+        end = seg["to"] - 0.6
+        if end - start < 2 * step:
+            continue
+        m = re.search(r"x\s*(\d+)", (t0 or {}).get("intro_line", "") or "")
+        total = int(m.group(1)) if m else 12
+        n0 = int((start - ph) // step) + 1
+        ticks, tt = [], ph + n0 * step
+        while tt < end and len(ticks) < total:
+            ticks.append(round(tt, 3))
+            tt += step
+        if len(ticks) >= 2:
+            windows.append({"from": round(start, 3), "to": round(end, 3), "total": total, "ticks": ticks, "x": 56, "y": 380})
+    return {"style": style, "windows": windows} if windows else None
+
+
 def main():
     sb = load_json(OUT / "storyboard.json")
     cm = load_json(WORK / "cut_map.json")
@@ -157,6 +197,9 @@ def main():
     if pops:
         props["popups"] = pops
         props["brand"]["popupColor"] = b.get("popup_color", "#FFFFFF")
+    rc = build_rep_counter(sb, progress, props)
+    if rc:
+        props["repCounter"] = rc
     save_json(WORK / "overlay_props.json", props)
     n = sum(len(p["words"]) for p in props["captions"])
     print(f"captions   {n} words on {len(props['captions'])} pages, "

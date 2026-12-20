@@ -270,3 +270,10 @@ order you write, so everything stays consistent and coherent.
    piece's window. Send a fix order back to the one worker that must change; re-check.
 5. **Assemble:** only then run the normal render (`render_final.py`, which runs `finish_fx.py`) and hand
    `output/final_edit.mp4` to QA, with the style sheet, the orders and a one-line verdict per order.
+
+
+## Round 9 pieces (Alfonso 2026-12-19, kept in Style Lab, rotated per video; switches in config.yaml `round9:` and `progress:`)
+- **Progress dots** (config `progress.style: dots`): drawn by Remotion, one dot per lift, hide windows (`progressLineHide`) still apply near his head.
+- **Front-only exercise titles** get the video's rotating variant automatically (`scripts/round9_style.py`: "line" = thin white line between the words on beat 2, "pop" = words pop in on beats). Nothing to do except check the 3 stills: the line must not touch letters, words never on his face.
+- **Rep counter** (`props.repCounter`, built by build_overlay_props.py; "number" or "ticks", rotated): after `build_overlay_props.py` HAND-SET each window's `x` / `y` in overlay_props.json from `output/visuals/face_map.json` so it never sits on his face, a title, the dots or any card (default left slot x56 y380; safe area y110-1500; number style is about 230 px tall and 300 px wide, ticks style about 600 px wide). Drop a window (delete it) where no clear slot exists.
+- **Beat transition** (whip pan / zoom blur, rotated) is done by `scripts/beat_transition.py` inside render_final.py at lift changes only; nothing to build. Check the 6 frames around one join in a preview.

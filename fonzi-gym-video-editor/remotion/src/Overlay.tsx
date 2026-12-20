@@ -376,6 +376,60 @@ const ProgressDots: React.FC<{ segments: ProgressSegment[]; beat?: { period: num
 };
 
 /* ------------------------------------------------------------------ */
+/* Rep counter (Style Lab round 9 r9-3a number / r9-3b ticks, kept 2026-12-19)  */
+/* ------------------------------------------------------------------ */
+const backOut = (u: number, sOver: number) => {
+  const t = Math.min(1, Math.max(0, u)) - 1;
+  return t * t * ((sOver + 1) * t + sOver) + 1;
+};
+const RepCounter: React.FC<{ rc: NonNullable<OverlayProps["repCounter"]> }> = ({ rc }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = frame / fps;
+  const w = rc.windows.find((x) => t >= x.from && t < x.to);
+  if (!w) return null;
+  const n = w.ticks.filter((tt) => tt <= t).length;
+  if (n < 1) return null;
+  const since = t - w.ticks[n - 1];
+  const fade = interpolate(t, [w.to - 0.25, w.to], [1, 0], clamp);
+  const x = w.x ?? 56, y = w.y ?? 380;
+  if (rc.style === "number") {
+    const pr = backOut(since / 0.45, 2.6);
+    const sc = 0.55 + 0.45 * pr;
+    return (
+      <div style={{ position: "absolute", left: x, top: y, opacity: fade }}>
+        <Glow style={{ fontFamily: BODY, fontWeight: 800, fontSize: 40, letterSpacing: 6 }}>REP</Glow>
+        <Glow style={{ fontFamily: BODY, fontWeight: 900, fontSize: 230, lineHeight: "230px", transformOrigin: "left bottom",
+          transform: `scale(${sc})` }}>{n}</Glow>
+      </div>
+    );
+  }
+  const TW = 18, TH = 64, GAP = 9;
+  const pr = backOut(since / 0.4, 2);
+  const base = 90 + 90 * (n / w.total);
+  const nsc = 0.7 + 0.3 * pr;
+  return (
+    <div style={{ position: "absolute", left: x, top: y, opacity: fade }}>
+      <Glow style={{ display: "flex", alignItems: "center", height: 200 }}>
+        <div style={{ display: "flex", alignItems: "center", height: TH, gap: GAP }}>
+          {Array.from({ length: w.total }).map((_u, i) => {
+            const done = i < n;
+            const h = done ? TH * (i < n - 1 ? 1 : 0.5 + 0.5 * pr) : TH;
+            return (
+              <div key={i} style={{ width: TW, height: h, borderRadius: 5, boxSizing: "border-box",
+                backgroundColor: done ? "currentColor" : "transparent",
+                border: done ? "none" : "3px solid rgba(255,255,255,0.43)" }} />
+            );
+          })}
+        </div>
+        <div style={{ marginLeft: 18, fontFamily: BODY, fontWeight: 900, fontSize: base, transform: `scale(${nsc})`,
+          transformOrigin: "left center", lineHeight: 1 }}>{n}</div>
+      </Glow>
+    </div>
+  );
+};
+
+/* ------------------------------------------------------------------ */
 /* Word-by-word captions: each word pops in as it is said              */
 /* ------------------------------------------------------------------ */
 const Captions: React.FC<{ pages: CaptionPage[]; brand: Brand; y: number }> = ({
@@ -1095,6 +1149,7 @@ const OverlayWhite: React.FC<OverlayProps> = (p) => {
             hideLabelAt={p.progressLabelHide ?? []} hideLineAt={p.progressLineHide ?? []} />
         )}
       </Sequence>
+      {p.repCounter ? <RepCounter rc={p.repCounter} /> : null}
       {p.endCard && p.endCard.style !== "logo_drip" ? (
         <Sequence {...seq(p.endCard.from, p.endCard.to)}>
           <EndCard text={p.endCard.text} subtitle={p.endCard.subtitle} brand={p.brand} />

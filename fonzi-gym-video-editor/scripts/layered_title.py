@@ -203,9 +203,62 @@ def layout(mask: Image.Image) -> tuple[int, int, int]:
     return max(y1, int(0.16 * H)), min(y2, int(0.72 * H)), yi
 
 
+def _back_out(t: float, s: float = 2.2) -> float:
+    """GSAP back.out(s) at t in 0..1 (same closed form GSAP uses)."""
+    t = min(1.0, max(0.0, t)) - 1.0
+    return t * t * ((s + 1) * t + s) + 1.0
+
+
+def _pow3_out(t: float) -> float:
+    t = min(1.0, max(0.0, t))
+    return 1 - (1 - t) ** 3
+
+
+def _pop(lay: Image.Image, t_since: float, dur: float = 0.32) -> Image.Image:
+    """Round 9 r9-1c: a word pops in (scale 0.6 -> 1 with a back.out overshoot about its own centre, fade in)."""
+    if t_since < 0:
+        return Image.new("RGBA", lay.size, (0, 0, 0, 0))
+    bb = lay.getbbox()
+    if not bb:
+        return lay
+    u = min(1.0, t_since / dur)
+    sc = 0.6 + 0.4 * _back_out(u)
+    al = min(1.0, u * 2.5)
+    crop = lay.crop(bb)
+    w, h = max(1, round(crop.width * sc)), max(1, round(crop.height * sc))
+    crop = crop.resize((w, h), Image.BICUBIC)
+    if al < 1:
+        crop.putalpha(crop.getchannel("A").point(lambda v: int(v * al)))
+    out = Image.new("RGBA", lay.size, (0, 0, 0, 0))
+    cx, cy = (bb[0] + bb[2]) / 2, (bb[1] + bb[3]) / 2
+    out.paste(crop, (round(cx - w / 2), round(cy - h / 2)), crop)
+    return out
+
+
+def _accent_line(words_a: Image.Image, words_b: Image.Image, frac: float) -> Image.Image:
+    """Round 9 r9-1a: a thin white line (4 px, A2 glow) in the gap between the two words, drawn out from the centre.
+    words_a above words_b (full-canvas RGBA layers, as drawn). No room (gap < 14 px) = no line."""
+    L = Image.new("RGBA", words_a.size, (0, 0, 0, 0))
+    ba, bb = words_a.getchannel("A").point(lambda v: 255 if v > 40 else 0).getbbox(), \
+        words_b.getchannel("A").point(lambda v: 255 if v > 40 else 0).getbbox()
+    if not ba or not bb or frac <= 0:
+        return L
+    top, bot = ba[3], bb[1]
+    if bot - top < 14:
+        return L
+    cy = (top + bot) // 2
+    full = int(min(ba[2] - ba[0], bb[2] - bb[0]) * 0.85)
+    half = int(full * frac / 2)
+    if half < 1:
+        return L
+    d = ImageDraw.Draw(L)
+    d.rectangle((W // 2 - half, cy - 2, W // 2 + half, cy + 2), fill=(255, 255, 255, 255))
+    return TL.stack(L) if TL.enabled() else L
+
+
 def build(base: Path, out: Path, at: float, dur: float, first: str, last: str, intro: str,
           ys: dict | None = None, tag: str = "", hold_mask: bool = False, front_only: bool = False,
-          src: Path | None = None, width_frac: float | None = None) -> dict:
+          src: Path | None = None, width_frac: float | None = None, variant: str | None = None) -> dict:
     try:
         import rembg  # noqa: F401
     except ImportError:
@@ -256,6 +309,15 @@ def build(base: Path, out: Path, at: float, dur: float, first: str, last: str, i
     behind = text_layer(first.upper(), big1, y1)
     front = text_layer(last.upper(), big2, y2)
     line = text_layer(intro, small, yi) if intro.strip() else Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    bt1 = bt2 = 0.0
+    if front_only and variant:
+        import round9_style
+        step, ph = round9_style.beat_grid_cut()
+        n0 = int((at + 0.05 - ph) // step) + 1
+        bt1 = ph + n0 * step
+        bt2 = bt1 + step
+        if bt2 > at + dur * 0.6:                    # the song grid does not fit this title window: land on its start
+            bt1, bt2 = at + 0.02, at + 0.02 + min(step, dur * 0.3)
     covered = []
     masks = None if skip_cut else smooth_masks(raws, hold=hold_mask)
     n = max(1, len(frames) - 1)
@@ -274,6 +336,22 @@ def build(base: Path, out: Path, at: float, dur: float, first: str, last: str, i
             mask = drop_specks(masks[k], behind)
             person = img.copy()
             person.putalpha(mask)
+        if front_only and variant:   # round 9 (kept 2026-12-19): "pop" = words land on beats, "line" = accent line on beat 2
+            tc = at + k / FPS
+            if variant == "pop":
+                w1, w2 = _pop(behind_look, tc - bt1), _pop(front, tc - bt2)
+                ln = _pop(line, tc - bt2)
+                comp = Image.alpha_composite(img, w1)
+                comp = Image.alpha_composite(comp, w2)
+                comp = Image.alpha_composite(comp, ln)
+                comp.convert("RGB").save(tmp / "out" / f.name)
+                continue
+            comp = Image.alpha_composite(img, behind_look)
+            comp = Image.alpha_composite(comp, front)
+            comp = Image.alpha_composite(comp, line)
+            comp = Image.alpha_composite(comp, _accent_line(behind_look, front, _pow3_out((tc - bt2) / 0.4)))
+            comp.convert("RGB").save(tmp / "out" / f.name)
+            continue
         if front_only:   # no word behind him: the first word is drawn in front too, same look
             comp = Image.alpha_composite(img, behind_look)
         else:
@@ -316,6 +394,7 @@ def build(base: Path, out: Path, at: float, dur: float, first: str, last: str, i
             "text_look": TL.for_remotion() if TL.enabled() else None,
             "first_line_y": y1, "last_line_y": y2, "intro_y": yi,
             "first_name_covered_by_person": float(covered[0]) if covered else None, "front_only": front_only,
+            "round9_variant": variant if front_only else None,
             "cut_model": model, "parallax": on, "frame": rel(frame_png)}
     save_json(WORK / f"layered_title{tag}.json", info)
     return info
@@ -349,11 +428,13 @@ def build_exercise_titles(base: Path, out: Path) -> list[dict]:
         if a["at"] + a["dur"] > b["at"]:
             die(f"exercise titles overlap: {a['first']} {a['last']} and {b['first']} {b['last']}")
     infos, cur = [], base
+    import round9_style
+    r9 = round9_style.pick("title") if any(p.get("front_only") for p in plans) else None   # Alfonso 2026-12-19: rotate
     for n, p in enumerate(plans, 1):
         nxt = WORK / f"exercise_title_{n}.mp4"
         info = build(cur, nxt, p["at"], p["dur"], p["first"], p["last"], p["intro"], p["ys"], tag=f"_ex{n}",
                      hold_mask=p["hold_mask"], front_only=p.get("front_only", False), src=base,
-                     width_frac=p.get("width_frac"))
+                     width_frac=p.get("width_frac"), variant=r9)
         infos.append(info)
         if cur != base:
             cur.unlink(missing_ok=True)
