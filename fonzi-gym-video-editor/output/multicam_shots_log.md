@@ -1,0 +1,14 @@
+| Job 9 Cable Burn (generated) | #13 top-down cable front raise; #10 hands on grip; #28 left side profile; #53 through the rack | Kling via Higgsfield, 4 slots 18.0/41.5/58.0/79.0 | 2026-12-13 |
+| 2026-12-13 05:18 | input/icloud_06f6kTAE.mp4 | 18.00s: #13 Straight down from the ceiling (bird's eye), 41.50s: #10 Close-up of your hands on the grip, 58.00s: #28 Left side profile, 79.00s: #53 Through the rack or cables, with equipment in front |
+| Job 10 Iron Grind (generated) | #13 top-down RDL; #6 chest up lateral raise; #37 front low split squat; #83 calves | Kling via Higgsfield, slots 18/38/60/80 | 2026-12-13 |
+| 2026-12-13 16:20 | input/icloud_02brMemW.mov | 18.00s: #13 Straight down from the ceiling (bird's eye), 38.00s: #6 Chest up, 60.00s: #37 Front, low and angled from the left, 80.00s: #83 Calves |
+| Batch 2026-12-20 video 1 Heavy Day (generated) | #28 side profile RDL, #13 top-down EZ curl (required), #80 biceps preacher, #91 low hero press | Kling o3 image_reference, 4 clips |
+| 2026-12-20 14:46 | input/icloud_0f8CCKF4.mov | 17.50s: #28 Left side profile, 45.90s: #13 Straight down from the ceiling (bird's eye), 66.50s: #80 Biceps, 83.50s: #91 Low hero shot with the ceiling lights above you |
+| Batch 2026-12-20 video 2 Grind Day (generated) | #13 top-down leg press, #5 waist up lateral raise, #38 row, #91 low hero curl | Kling o3 image_reference |
+| 2026-12-21 00:10 | input/icloud_0f8CCKF4.mov | 28.10s: #13 Straight down from the ceiling (bird's eye), 46.97s: #5 Waist up, 61.87s: #38 Front, low and angled from the right, 80.50s: #91 Low hero shot with the ceiling lights above you |
+| Batch 2026-12-21 video 3 All In (generated) | #81 shoulders/traps curl, #99 low hero extension, #13 top-down rack pull (required), #39 high left incline curl | Kling o3 image_reference |
+| 2026-12-21 02:53 | input/icloud_0f8CCKF4_d3.mov | 10.00s: #81 Shoulders and traps, 29.00s: #99 Low hero shot from the front with lens flare, 56.43s: #13 Straight down from the ceiling (bird's eye), 83.00s: #39 High, angled from the left |
+| Batch 2026-12-21 video 4 Day Four (generated) | #44 blurred row, #95 low knee raise, #13 top-down incline press (required), #36 behind-high alt curl | Kling o3 image_reference |
+| 2026-12-21 12:41 | input/icloud_0f8CCKF4_d4.mov | 11.00s: #44 Background blurred, you sharp, 40.00s: #95 Very low, between your feet, looking up, 57.10s: #13 Straight down from the ceiling (bird's eye), 81.00s: #36 Behind you and high |
+| 2026-12-21 20:00 | input/icloud_0f8CCKF4_d5.mov | 11.90s: #60 Bench edge blurred in the foreground, 24.20s: #34 Over your right shoulder, 49.80s: #90 Lit from behind by the ceiling lights, 57.50s: #13 Straight down from the ceiling (bird's eye) |
+| 2026-12-21 20:03 | input/icloud_0f8CCKF4_d5.mov | 11.90s: #60 Bench edge blurred in the foreground, 24.20s: #34 Over your right shoulder, 49.80s: #90 Lit from behind by the ceiling lights, 57.50s: #13 Straight down from the ceiling (bird's eye) |
