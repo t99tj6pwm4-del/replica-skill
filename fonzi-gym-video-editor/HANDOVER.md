@@ -7,14 +7,15 @@
 - Current batch: 5 gym videos from ONE raw input/icloud_0f8CCKF4.mov (album 0f8CCKF45wneI55Ds_eSsqtPA), songs day1..day5 in songs/alfonso_music_<id>.mp3.
   - Video 1 "Heavy Day" SHIPPED (exports/2026-12-20_heavy-day.mp4/.txt).
   - Video 2 "Grind Day" SHIPPED (exports/2026-12-21_grind-day.mp4/.txt; QA PASS; titles all front_only pop, ticks, zoom, wet drips; dots hidden ~83% lateral and 100% curl, accepted).
+  - Video 3 "All In" SHIPPED (exports/2026-12-21_all-in.mp4/.txt; 100.2 s; QA PASS; titles 1,2,4,5 front_only line, title 3 layered; number counter; whip; slow drips).
 
 ## Left to do
-- Videos 3, 4, 5: songs 0c99MEd0 (day 3, 3:10), 05bom6f0 (day 4, 3:07), 088-7BOS (day 5, 3:37). One at a time, unused raw ranges only (see batch_0f8C_ranges.json).
+- Videos 4, 5: songs 05bom6f0 (day 4, 3:07), 088-7BOS (day 5, 3:37). One at a time, unused raw ranges only (see batch_0f8C_ranges.json).
 - Open question to Alfonso (unanswered): move progress dots to a corner/bottom when his head covers top-centre.
 - Optional: re-check older videos for raw sound under music.
 
 ## Next step
-Video 3 (day 3 song 0c99MEd0): symlink input/icloud_0f8CCKF4_d3.mov, job.py init, reuse_raw true, storyboard agent with used ranges (videos 1+2), then Cuts, Multicam (4 Kling), Text/Visuals (workers each ~10-25 min; titles usually end front_only), render, QA, export (one-line caption, no carousel), send. Round 9 rotation after video 2: title line, rep number, transition whip (round9_style.py prints it; pin in storyboard round9). Drips rotate after wet -> slow.
+Video 4 (day 4 song 05bom6f0): symlink input/icloud_0f8CCKF4_d4.mov, job.py init (brief), reuse_raw true, storyboard agent with used ranges (videos 1-3, see batch_0f8C_ranges.json; pool of fresh lifts is thin: shoulder press 700-748/765-775/1090-1119, lateral raise 430-470, 0-60 curls, 352-380 unknown machine). Round 9 rotation after video 3: title pop, rep ticks, transition zoom (pin in storyboard round9), drips rotate slow -> heavy. Intro title must not repeat past titles (Pump Day, Heavy Day, Grind Day, All In used). Workers each take 10-25 min; titles usually end front_only.
 
 ## Key files
 - output/storyboard.json, cut_map.json, multicam_version.mp4 (1080x1920 30fps), output/visuals/{style_sheet,work_orders,face_map}.json, output/job.json (key input/icloud_0f8CCKF4_d2.mov, reuse_raw true).

@@ -1,192 +1,205 @@
 {
- "videos": [
-  {
-   "video": "input/icloud_08bSldXW.mp4",
-   "intro": "strobe",
-   "intro_planned": "strobe",
-   "logo": "flat",
-   "drips": "wet",
-   "updated": "2026-11-23 03:58"
-  },
-  {
-   "video": "input/icloud_06aqEh5B.mov",
-   "intro": "video_text",
-   "intro_planned": "video_text",
-   "logo": null,
-   "drips": "slow",
-   "opener": {
-    "beats": 3,
-    "dur": 2.067,
-    "planned_beats": 3
-   },
-   "updated": "2026-11-24 11:49"
-  },
-  {
-   "video": "input/icloud_0f9TiGQq.mov",
-   "intro": "video_text",
-   "intro_planned": "video_text",
-   "logo": null,
-   "drips": "heavy",
-   "opener": {
-    "beats": 3,
-    "dur": 1.6,
-    "planned_beats": 3
-   },
-   "updated": "2026-11-28 10:23"
-  },
-  {
-   "video": "input/icloud_03dMtUtZ.mov",
-   "intro": "video_text",
-   "intro_planned": "video_text",
-   "logo": null,
-   "drips": "heavy",
-   "opener": {
-    "beats": 4,
-    "dur": 1.467,
-    "planned_beats": 4
-   },
-   "updated": "2026-12-02 08:39"
-  },
-  {
-   "video": "input/icloud_05cTkzsX.mov",
-   "intro": "video_text",
-   "intro_planned": "video_text",
-   "logo": null,
-   "drips": "wet",
-   "opener": {
-    "beats": 4,
-    "dur": 1.633,
-    "planned_beats": 4
-   },
-   "updated": "2026-12-03 22:41"
-  },
-  {
-   "video": "input/icloud_04eDNdcO.mov",
-   "intro": "video_text",
-   "intro_planned": "video_text",
-   "logo": null,
-   "drips": "heavy",
-   "opener": {
-    "beats": 3,
-    "dur": 1.6,
-    "planned_beats": 3
-   },
-   "updated": "2026-12-07 17:30"
-  },
-  {
-   "video": "input/icloud_001ZDVbC.mov",
-   "intro": "video_text",
-   "intro_planned": "video_text",
-   "logo": null,
-   "drips": "slow",
-   "opener": {
-    "beats": 3,
-    "dur": 1.4,
-    "planned_beats": 3
-   },
-   "updated": "2026-12-08 14:18"
-  },
-  {
-   "video": "input/icloud_0e5ci1fq.mov",
-   "intro": "video_text",
-   "intro_planned": "video_text",
-   "logo": null,
-   "drips": "wet",
-   "opener": {
-    "beats": 3,
-    "dur": 1.467,
-    "planned_beats": 3
-   },
-   "updated": "2026-12-11 15:57"
-  },
-  {
-   "video": "input/icloud_0f4ek4zg.mov",
-   "intro": "video_text",
-   "intro_planned": "video_text",
-   "logo": null,
-   "drips": "slow",
-   "opener": {
-    "beats": 5,
-    "dur": 1.7,
-    "planned_beats": 5
-   },
-   "updated": "2026-12-11 18:16"
-  },
-  {
-   "video": "input/icloud_013WQfCG.mov",
-   "intro": "video_text",
-   "intro_planned": "video_text",
-   "logo": null,
-   "drips": "heavy",
-   "opener": {
-    "beats": 4,
-    "dur": 1.8,
-    "planned_beats": 4
-   },
-   "updated": "2026-12-13 00:21"
-  },
-  {
-   "video": "input/icloud_06f6kTAE.mp4",
-   "intro": "video_text",
-   "intro_planned": "video_text",
-   "logo": null,
-   "drips": "wet",
-   "opener": {
-    "beats": 5,
-    "dur": 1.667,
-    "planned_beats": 5
-   },
-   "updated": "2026-12-13 06:24"
-  },
-  {
-   "video": "input/icloud_02brMemW.mov",
-   "intro": "video_text",
-   "intro_planned": "video_text",
-   "logo": null,
-   "drips": "slow",
-   "opener": {
-    "beats": 4,
-    "dur": 1.5,
-    "planned_beats": 4
-   },
-   "updated": "2026-12-13 17:40"
-  },
-  {
-   "video": "input/icloud_0f8CCKF4.mov",
-   "intro": "video_text",
-   "intro_planned": "video_text",
-   "logo": null,
-   "drips": "heavy",
-   "opener": {
-    "beats": 2,
-    "dur": 1.667,
-    "planned_beats": 2
-   },
-   "updated": "2026-12-20 17:51",
-   "round9": {
-    "title": "line",
-    "rep": "number",
-    "transition": "whip"
-   }
-  },
-  {
-   "video": "input/icloud_0f8CCKF4_d2.mov",
-   "intro": "video_text",
-   "intro_planned": "video_text",
-   "logo": null,
-   "drips": "wet",
-   "opener": {
-    "beats": 2,
-    "dur": 1.633,
-    "planned_beats": 2
-   },
-   "updated": "2026-12-21 02:22",
-   "round9": {
-    "title": "pop",
-    "rep": "ticks",
-    "transition": "zoom"
-   }
-  }
- ],
- "note": "Fonzi style rotation (finish_fx.py, Round 7): intro title strobe -> pulse -> glitch -> smash (intro = rendered, intro_planned = what the cycle asked for; an unfit glitch / smash renders pulse with fallback_reason), intro logo flat <-> 3d (no logo key = flat), logo drips slow -> heavy -> wet; one entry per video, in render order"
+  "videos": [
+    {
+      "video": "input/icloud_08bSldXW.mp4",
+      "intro": "strobe",
+      "intro_planned": "strobe",
+      "logo": "flat",
+      "drips": "wet",
+      "updated": "2026-11-23 03:58"
+    },
+    {
+      "video": "input/icloud_06aqEh5B.mov",
+      "intro": "video_text",
+      "intro_planned": "video_text",
+      "logo": null,
+      "drips": "slow",
+      "opener": {
+        "beats": 3,
+        "dur": 2.067,
+        "planned_beats": 3
+      },
+      "updated": "2026-11-24 11:49"
+    },
+    {
+      "video": "input/icloud_0f9TiGQq.mov",
+      "intro": "video_text",
+      "intro_planned": "video_text",
+      "logo": null,
+      "drips": "heavy",
+      "opener": {
+        "beats": 3,
+        "dur": 1.6,
+        "planned_beats": 3
+      },
+      "updated": "2026-11-28 10:23"
+    },
+    {
+      "video": "input/icloud_03dMtUtZ.mov",
+      "intro": "video_text",
+      "intro_planned": "video_text",
+      "logo": null,
+      "drips": "heavy",
+      "opener": {
+        "beats": 4,
+        "dur": 1.467,
+        "planned_beats": 4
+      },
+      "updated": "2026-12-02 08:39"
+    },
+    {
+      "video": "input/icloud_05cTkzsX.mov",
+      "intro": "video_text",
+      "intro_planned": "video_text",
+      "logo": null,
+      "drips": "wet",
+      "opener": {
+        "beats": 4,
+        "dur": 1.633,
+        "planned_beats": 4
+      },
+      "updated": "2026-12-03 22:41"
+    },
+    {
+      "video": "input/icloud_04eDNdcO.mov",
+      "intro": "video_text",
+      "intro_planned": "video_text",
+      "logo": null,
+      "drips": "heavy",
+      "opener": {
+        "beats": 3,
+        "dur": 1.6,
+        "planned_beats": 3
+      },
+      "updated": "2026-12-07 17:30"
+    },
+    {
+      "video": "input/icloud_001ZDVbC.mov",
+      "intro": "video_text",
+      "intro_planned": "video_text",
+      "logo": null,
+      "drips": "slow",
+      "opener": {
+        "beats": 3,
+        "dur": 1.4,
+        "planned_beats": 3
+      },
+      "updated": "2026-12-08 14:18"
+    },
+    {
+      "video": "input/icloud_0e5ci1fq.mov",
+      "intro": "video_text",
+      "intro_planned": "video_text",
+      "logo": null,
+      "drips": "wet",
+      "opener": {
+        "beats": 3,
+        "dur": 1.467,
+        "planned_beats": 3
+      },
+      "updated": "2026-12-11 15:57"
+    },
+    {
+      "video": "input/icloud_0f4ek4zg.mov",
+      "intro": "video_text",
+      "intro_planned": "video_text",
+      "logo": null,
+      "drips": "slow",
+      "opener": {
+        "beats": 5,
+        "dur": 1.7,
+        "planned_beats": 5
+      },
+      "updated": "2026-12-11 18:16"
+    },
+    {
+      "video": "input/icloud_013WQfCG.mov",
+      "intro": "video_text",
+      "intro_planned": "video_text",
+      "logo": null,
+      "drips": "heavy",
+      "opener": {
+        "beats": 4,
+        "dur": 1.8,
+        "planned_beats": 4
+      },
+      "updated": "2026-12-13 00:21"
+    },
+    {
+      "video": "input/icloud_06f6kTAE.mp4",
+      "intro": "video_text",
+      "intro_planned": "video_text",
+      "logo": null,
+      "drips": "wet",
+      "opener": {
+        "beats": 5,
+        "dur": 1.667,
+        "planned_beats": 5
+      },
+      "updated": "2026-12-13 06:24"
+    },
+    {
+      "video": "input/icloud_02brMemW.mov",
+      "intro": "video_text",
+      "intro_planned": "video_text",
+      "logo": null,
+      "drips": "slow",
+      "opener": {
+        "beats": 4,
+        "dur": 1.5,
+        "planned_beats": 4
+      },
+      "updated": "2026-12-13 17:40"
+    },
+    {
+      "video": "input/icloud_0f8CCKF4.mov",
+      "intro": "video_text",
+      "intro_planned": "video_text",
+      "logo": null,
+      "drips": "heavy",
+      "opener": {
+        "beats": 2,
+        "dur": 1.667,
+        "planned_beats": 2
+      },
+      "updated": "2026-12-20 17:51",
+      "round9": {
+        "title": "line",
+        "rep": "number",
+        "transition": "whip"
+      }
+    },
+    {
+      "video": "input/icloud_0f8CCKF4_d2.mov",
+      "intro": "video_text",
+      "intro_planned": "video_text",
+      "logo": null,
+      "drips": "wet",
+      "opener": {
+        "beats": 2,
+        "dur": 1.633,
+        "planned_beats": 2
+      },
+      "updated": "2026-12-21 02:22",
+      "round9": {
+        "title": "pop",
+        "rep": "ticks",
+        "transition": "zoom"
+      }
+    },
+    {
+      "video": "input/icloud_0f8CCKF4_d3.mov",
+      "intro": "video_text",
+      "intro_planned": "video_text",
+      "logo": null,
+      "drips": "slow",
+      "opener": {
+        "beats": 2,
+        "dur": 1.2,
+        "planned_beats": 2
+      },
+      "updated": "2026-12-21 05:19"
+    }
+  ],
+  "note": "Fonzi style rotation (finish_fx.py, Round 7): intro title strobe -> pulse -> glitch -> smash (intro = rendered, intro_planned = what the cycle asked for; an unfit glitch / smash renders pulse with fallback_reason), intro logo flat <-> 3d (no logo key = flat), logo drips slow -> heavy -> wet; one entry per video, in render order"
 }

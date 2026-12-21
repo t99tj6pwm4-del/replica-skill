@@ -597,6 +597,32 @@
       "posted_at": "2026-12-21 02:25:19",
       "reel": {},
       "handed_to_alfonso": "exports/2026-12-21_grind-day.mp4"
+    },
+    {
+      "sha256": "6054c027796e31be287b9a003bb64090d3d55a39c86d61016ab8a497a236651d",
+      "source_sha256": "e73499fd8e90495eb17e3705f0ed8ac6887f4bc1719504ac5f09e88a6331fe40",
+      "fingerprint": [
+        "00002a331f000000",
+        "cf3bb33371aabbc3",
+        "f9b9b37361b96969",
+        "83ec2c361325bcc0",
+        "97fc32345894b4a0",
+        "dcfc63765c96b6a2",
+        "8581e7676d656d4d",
+        "09b1f0705ecccc96",
+        "938ddee9616d4d4d",
+        "9993dfcae9c94d4d",
+        "212306869c3f32ff",
+        "24ad86065cbf327f",
+        "0fccdec7cfcbeecc",
+        "68592b33737203c9",
+        "0dcbcb67e6e2e3e9",
+        "08cbcf4eccccec64"
+      ],
+      "title": "All In",
+      "posted_at": "2026-12-21 05:21:16",
+      "reel": {},
+      "handed_to_alfonso": "exports/2026-12-21_all-in.mp4"
     }
   ]
 }
