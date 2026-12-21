@@ -6,16 +6,15 @@
 - GSAP 3.13.0 installed (remotion/src/gsapFrame.ts). Gemini NOT plugged in (needs his key; he has no computer, do not ask again unless he does).
 - Current batch: 5 gym videos from ONE raw input/icloud_0f8CCKF4.mov (album 0f8CCKF45wneI55Ds_eSsqtPA), songs day1..day5 in songs/alfonso_music_<id>.mp3.
   - Video 1 "Heavy Day" SHIPPED (exports/2026-12-20_heavy-day.mp4/.txt).
-  - Video 2 "Grind Day" (song 03aY4ZuV): Storyboard done, Cuts done (90.10 s, song-only 0.994), Multicam done (4 Kling angles cut in), Text/Visuals plan done (output/visuals/work_orders.json, 13 WOs), storyboard.json hand-fixed (title `at` 6.73/23.5/39.6/56.17/75.4), WO-01 face map DONE (output/visuals/face_map.json + face_map/b1..b6.jpg).
+  - Video 2 "Grind Day" SHIPPED (exports/2026-12-21_grind-day.mp4/.txt; QA PASS; titles all front_only pop, ticks, zoom, wet drips; dots hidden ~83% lateral and 100% curl, accepted).
 
 ## Left to do
-- Video 2: WO-02..WO-13 (one fonzi-vfx-worker at a time), then one render_final.py (background), QA, approve, export, ONE-line caption, delete _carousel, SendUserFile mp4+txt, job.py set approval/posted done, record ranges, commit, push.
-- Videos 3, 4, 5: songs 0c99MEd0 (day 3), 05bom6f0 (day 4), 088-7BOS (day 5). Same pipeline, one at a time, unused raw ranges only.
+- Videos 3, 4, 5: songs 0c99MEd0 (day 3, 3:10), 05bom6f0 (day 4, 3:07), 088-7BOS (day 5, 3:37). One at a time, unused raw ranges only (see batch_0f8C_ranges.json).
 - Open question to Alfonso (unanswered): move progress dots to a corner/bottom when his head covers top-centre.
-- Optional: re-check videos 1-4 of the earlier batch for raw sound under music; fix layered_title.py drop_specks thin-letter erasure.
+- Optional: re-check older videos for raw sound under music.
 
 ## Next step
-Dispatch WO-02/WO-03 (props, pop-ups, rep-counter windows, dots hide windows) to a fonzi-vfx-worker using face_map.json. Face-map facts: leg press (22.5-38.6) has no head visible; lateral (38.6-55.17) cap sits at the top edge so dots hide >60% there; curl (74.4-87.6) head high late, free only below y628; AI-1 (28.1-31.1 top-down) face at bottom [300,1340,740,1730]; AI-2 head [335,312,675,750]; AI-3 head [563,348,1019,730] on the right; AI-4 head [359,92,697,508]. Round 9 rotation for this video prints pop / ticks / zoom, drips wet.
+Video 3 (day 3 song 0c99MEd0): symlink input/icloud_0f8CCKF4_d3.mov, job.py init, reuse_raw true, storyboard agent with used ranges (videos 1+2), then Cuts, Multicam (4 Kling), Text/Visuals (workers each ~10-25 min; titles usually end front_only), render, QA, export (one-line caption, no carousel), send. Round 9 rotation after video 2: title line, rep number, transition whip (round9_style.py prints it; pin in storyboard round9). Drips rotate after wet -> slow.
 
 ## Key files
 - output/storyboard.json, cut_map.json, multicam_version.mp4 (1080x1920 30fps), output/visuals/{style_sheet,work_orders,face_map}.json, output/job.json (key input/icloud_0f8CCKF4_d2.mov, reuse_raw true).

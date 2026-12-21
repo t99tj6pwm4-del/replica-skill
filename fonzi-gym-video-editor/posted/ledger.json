@@ -571,6 +571,32 @@
       "posted_at": "2026-12-20 17:54:23",
       "reel": {},
       "handed_to_alfonso": "exports/2026-12-20_heavy-day.mp4"
+    },
+    {
+      "sha256": "ee167fae4f8b925fcb845e782adb92e8c667fe4fdb669cffe9d9152b34c63088",
+      "source_sha256": "e73499fd8e90495eb17e3705f0ed8ac6887f4bc1719504ac5f09e88a6331fe40",
+      "fingerprint": [
+        "0000003310000000",
+        "87ec1e341d1d3b94",
+        "dcfc1a3858d8d0b0",
+        "86fc2c347c6c9294",
+        "1c7038385ebc7800",
+        "33cdd4d670e8f016",
+        "1cf0307878b87000",
+        "6f646c327c6e8310",
+        "77494bd37b6b7161",
+        "27242c3a7c7c8310",
+        "c7c7ceb272e20372",
+        "3cb28a1e5fccc0c6",
+        "0e37f3c87060606c",
+        "3c19396861f0f8c6",
+        "4773b2e060cc8ecd",
+        "3a3931f8e060f8e6"
+      ],
+      "title": "Grind Day",
+      "posted_at": "2026-12-21 02:25:19",
+      "reel": {},
+      "handed_to_alfonso": "exports/2026-12-21_grind-day.mp4"
     }
   ]
 }
