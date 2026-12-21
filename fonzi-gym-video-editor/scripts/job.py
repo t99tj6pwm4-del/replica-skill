@@ -70,7 +70,8 @@ def main():
                 else:
                     shutil.move(str(p), dest / p.name)
             print(f"previous job archived to {rel(dest)}")
-        job = {"video": __import__("os").path.relpath(__import__("os").path.abspath(video), ROOT),   # abspath keeps a symlink (same raw, several videos) "brief": a.brief, "own_footage_confirmed": a.own_footage,
+        job = {"video": __import__("os").path.relpath(__import__("os").path.abspath(video), ROOT),   # abspath keeps a symlink (same raw, several videos)
+               "brief": a.brief, "own_footage_confirmed": a.own_footage,
                "caption": a.caption, "broll": a.broll,
                "created": time.strftime("%Y-%m-%d %H:%M:%S"),
                "steps": {s: {"status": "pending", "attempts": 0, "note": ""} for s in STEPS}}
