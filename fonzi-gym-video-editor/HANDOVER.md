@@ -31,3 +31,11 @@ Video 5 (day 5 song 088-7BOS): symlink input/icloud_0f8CCKF4_d5.mov, job.py init
 - Kling via Higgsfield is a standing yes (kling_o3_image_reference, std, 9:16, 3 s, sound off); never resubmit after a read error; at least one top-down angle.
 - render_final.py runs once, alone, in background (~25 min). overlay_props built once then hand-edited; never add_popups twice.
 - No secrets in files or chat. Commit/push every change to branch claude/blissful-hamilton-k7clws; run graphify update . after code changes.
+
+## UPDATE 2026-12-21 (batch video 5 "Day Five" SHIPPED; batch of 5 complete)
+- Sent exports/2026-12-21_day-five.mp4 + .txt (89.87 s, song 088-7BOS window 122.389-209.77 at 97.5 bpm, QA PASS on the second run). Alfonso posts it himself.
+- Titles 1-4 front_only 'line' (470/735/905; title 4 930/1195/1370), title 5 SEATED/DB CURL layered (225/876/989). Round 9 pinned: line / number / whip. Opener 3 beats (2.000 s), intro DAY FIVE 2.0-5.4.
+- First QA FAIL: press had no checklist (hard gate). Fixed with a compact press checklist at 70.3-76.0 y1100, then re-rendered.
+- AI shots #60, #34, #90, #13 (storyboard agent had picked video 4's four shots; replaced). All five lifts repeat earlier exercises from other raw ranges.
+- Dots hidden ~87% of the video. Open question to Alfonso (unanswered): move dots to a corner/bottom when his head covers top-centre?
+- Next step: none for the batch. Next round 9 rotation would be pop / ticks / zoom.

@@ -649,6 +649,32 @@
       "posted_at": "2026-12-21 15:15:59",
       "reel": {},
       "handed_to_alfonso": "exports/2026-12-21_day-four.mp4"
+    },
+    {
+      "sha256": "28cd8a2f236849729385ee9019e1e6739841a3a5a3fd63e6642d88d951a61516",
+      "source_sha256": "e73499fd8e90495eb17e3705f0ed8ac6887f4bc1719504ac5f09e88a6331fe40",
+      "fingerprint": [
+        "0000291b00000000",
+        "ece7995af179f1a2",
+        "075349cad9312326",
+        "cace0c22634f9080",
+        "63e383e7e6636961",
+        "e7e6251d793b8080",
+        "e7e7034e563bd888",
+        "e3e3131d171bc8c0",
+        "1f9ab13830de4c9c",
+        "cdcb5858786c9c84",
+        "272237b471c88c2a",
+        "8c7c6db03e317926",
+        "244ccc3214606020",
+        "2a4c6c1c14386020",
+        "393938f8e06e70b4",
+        "3c1939f8e060f8c6"
+      ],
+      "title": "Day Five",
+      "posted_at": "2026-12-21 22:46:02",
+      "reel": {},
+      "handed_to_alfonso": "exports/2026-12-21_day-five.mp4"
     }
   ]
 }

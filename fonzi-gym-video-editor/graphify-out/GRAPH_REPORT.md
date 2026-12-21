@@ -1,17 +1,17 @@
 # Graph Report - fonzi-gym-video-editor  (2026-12-21)
 
 ## Corpus Check
-- 104 files · ~143,542 words
+- 105 files · ~139,082 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 12 file(s) not represented in the graph (top: (none) 6, .ttf 4, .example 1)
 
 ## Summary
-- 1462 nodes · 3072 edges · 107 communities (95 shown, 12 thin omitted)
-- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 43 edges (avg confidence: 0.86)
+- 1446 nodes · 3052 edges · 110 communities (96 shown, 14 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 40 edges (avg confidence: 0.86)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `47f117d1`
+- Built from commit: `2e670032`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -22,12 +22,12 @@
 - hyperframes_setup.sh
 - multicam
 - die
-- rel
+- load_config
 - round5/build.py
 - round1/build.py
 - common.py
 - google-flow
-- grade_video.py
+- pil
 - compilerOptions
 - seedance-2.5
 - wan-free
@@ -55,7 +55,7 @@
 - intro_video_text.py
 - intro_glitch.py
 - Logo3D
-- HANDOVER
+- HANDOVER (refreshed 2026-12-21 after a compaction; older UPDATE sections are in git history)
 - die
 - load_json
 - finish_fx.py
@@ -71,13 +71,13 @@
 - title_whoosh
 - zoom_whoosh
 - effects.py
-- save_json
+- rel
 - intro_glitch_gold.py
 - Hook effects (Alfonso, 2026-11-21)
 - video_text
 - Tools and add-ons
 - r9_front_title_curves.js
-- shot_library.py
+- video_text
 - cutout_hit
 - cutout_pop
 - cutout_whoosh
@@ -113,14 +113,16 @@
 - SETUP_PROMPT.md
 - SOUND-LIBRARY.md
 - audio
-- storyboard_md.py
+- .__init__
 - config.yaml
 - card
 - Graph
 - round6/build.py
 - round9
+- assert_no_pad
 - HyperFrames (Alfonso, 2026-11-21)
 - look.tsx
+- head_box
 
 ## God Nodes (most connected - your core abstractions)
 1. `die()` - 71 edges
@@ -130,26 +132,26 @@
 5. `run()` - 44 edges
 6. `probe()` - 38 edges
 7. `load_config()` - 27 edges
-8. `HANDOVER` - 24 edges
-9. `main()` - 24 edges
-10. `finish()` - 23 edges
+8. `main()` - 24 edges
+9. `finish()` - 23 edges
+10. `build()` - 22 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Key decisions` --references--> `no_text_windows()`  [INFERRED]
-  HANDOVER.md → scripts/add_popups.py
 - `Production intro (Director, round 7 to production, 2026-11-22)` --references--> `intro()`  [INFERRED]
   docs/hyperframes.md → scripts/style_fx.py
 - `RULE ZERO-B: the video-inside-text intro (Alfonso, 2026-11-23, Director answer 25). PICKED: round 8b B5 (slower B1), DEFAULT for every gym video` --references--> `video_text()`  [INFERRED]
   style-lab/STYLE.md → scripts/style_fx.py
-- `Next step` --references--> `enabled()`  [INFERRED]
-  HANDOVER.md → scripts/text_look.py
-- `Next step` --references--> `opener_checks()`  [INFERRED]
-  HANDOVER.md → scripts/qa_check.py
+- `b_shared()` --calls--> `load_json()`  [INFERRED]
+  style-lab/round8/build.py → scripts/common.py
+- `remember()` --calls--> `save_json()`  [EXTRACTED]
+  scripts/post_to_meta.py → scripts/common.py
+- `main()` --calls--> `die()`  [EXTRACTED]
+  scripts/job.py → scripts/common.py
 
 ## Import Cycles
 - None detected.
 
-## Communities (107 total, 12 thin omitted)
+## Communities (110 total, 14 thin omitted)
 
 ### Community 0 - "roles"
 Cohesion: 0.50
@@ -172,12 +174,12 @@ Cohesion: 0.20
 Nodes (10): multicam, broll_seconds, flow_prompt, local_shot_seconds, max_shot_seconds, min_shot_seconds, require_top_down, shots (+2 more)
 
 ### Community 5 - "die"
-Cohesion: 0.22
-Nodes (9): boundaries(), main(), mid_word(), overlap(), parse_time(), rep_points(), retime(), scene_cuts() (+1 more)
+Cohesion: 0.20
+Nodes (11): die(), boundaries(), main(), mid_word(), overlap(), parse_time(), rep_points(), retime() (+3 more)
 
-### Community 6 - "rel"
-Cohesion: 0.26
-Nodes (9): audition(), card(), mont(), cfg(), listing(), loudest_rms(), main(), pcm() (+1 more)
+### Community 6 - "load_config"
+Cohesion: 0.07
+Nodes (28): load_config(), sfx_info(), audition(), card(), mont(), cfg(), listing(), loudest_rms() (+20 more)
 
 ### Community 7 - "round5/build.py"
 Cohesion: 0.13
@@ -188,16 +190,16 @@ Cohesion: 0.18
 Nodes (20): clip(), finish(), frames(), grade_cards(), leak_frame(), logo_bg(), logo_cards(), logo_layers() (+12 more)
 
 ### Community 9 - "common.py"
-Cohesion: 0.11
-Nodes (8): apply(), lift_joins(), whip(), zoom(), rel(), sfx_file(), sfx_info(), sfx_log_entry()
+Cohesion: 0.10
+Nodes (8): apply(), lift_joins(), whip(), zoom(), fingerprint_distance(), sfx_file(), pick(), _video()
 
 ### Community 10 - "google-flow"
 Cohesion: 0.13
 Nodes (15): api, aspect_ratio, broll_model, clip_seconds, daily_credits, if_blocked_at_peak, max_clip_seconds, min_clip_seconds (+7 more)
 
-### Community 11 - "grade_video.py"
-Cohesion: 0.23
-Nodes (10): band_weights(), build_lut(), _bump(), encode(), grade_rgb(), hsl_to_rgb(), rgb_to_hsl(), sha256() (+2 more)
+### Community 11 - "pil"
+Cohesion: 0.24
+Nodes (3): build(), zoom(), build()
 
 ### Community 12 - "compilerOptions"
 Cohesion: 0.17
@@ -260,12 +262,12 @@ Cohesion: 0.20
 Nodes (9): fonzi-gym-video-editor, Make it yours, Multicam angles: fully automatic, Notes, Posting to Meta, Run it, Safety rules (locked into the agents and the scripts), The team (+1 more)
 
 ### Community 29 - "load_json"
-Cohesion: 0.09
-Nodes (21): build_popups(), clip(), is_song_video(), main(), no_text_windows(), place(), popup_text_ok(), summary() (+13 more)
+Cohesion: 0.11
+Nodes (18): build_popups(), clip(), is_song_video(), main(), no_text_windows(), place(), summary(), walk_text() (+10 more)
 
 ### Community 30 - "Path"
-Cohesion: 0.20
-Nodes (13): assert_no_pad(), _black_frac(), crop_box(), cutout(), frames(), logo(), _logo_card(), opener() (+5 more)
+Cohesion: 0.19
+Nodes (14): crop_box(), cutout(), drip_layer(), drip_tips(), frames(), logo(), _logo_card(), opener() (+6 more)
 
 ### Community 31 - "layered_title.py"
 Cohesion: 0.12
@@ -276,7 +278,7 @@ Cohesion: 0.22
 Nodes (8): 1. Copy the repo to the new account's GitHub, 2. Connect GitHub in the new Claude account, 3. Make the cloud environment (claude.ai/code, Environments, New), 4. Start a session and paste this as the first message, Manual way, Moving the gym video editor to a NEW Claude account, The easy way (Claude sets itself up), What does NOT move (send again when needed)
 
 ### Community 33 - "subprocess"
-Cohesion: 0.07
+Cohesion: 0.06
 Nodes (45): a_child(), a_segments(), b_child(), b_shared(), env_for(), grab(), grid(), main() (+37 more)
 
 ### Community 34 - "intro_smash.py"
@@ -299,9 +301,9 @@ Nodes (12): _beat_index(), _edge_keep(), glitch_fits(), glitch_frames(), glitch_
 Cohesion: 0.15
 Nodes (6): ease_in_out(), fade(), Logo3D, _rot(), _selftest(), run()
 
-### Community 39 - "HANDOVER"
-Cohesion: 0.07
-Nodes (26): Done, HANDOVER, Key decisions, Key files, Left to do, Next step, UPDATE 2026-12-13, UPDATE 2026-12-13 (two new standing rules from Alfonso) (+18 more)
+### Community 39 - "HANDOVER (refreshed 2026-12-21 after a compaction; older UPDATE sections are in git history)"
+Cohesion: 0.25
+Nodes (7): Done, HANDOVER (refreshed 2026-12-21 after a compaction; older UPDATE sections are in git history), Key decisions, Key files, Left to do, Next step, UPDATE 2026-12-21 (batch video 5 "Day Five" SHIPPED; batch of 5 complete)
 
 ### Community 40 - "die"
 Cohesion: 0.12
@@ -309,11 +311,11 @@ Nodes (17): check_generator(), find_duplicate(), fingerprint(), probe(), resolve
 
 ### Community 41 - "load_json"
 Cohesion: 0.13
-Nodes (15): base_video(), run(), add_sfx(), browser_args(), check_text(), walk(), flag(), main() (+7 more)
+Nodes (16): popup_text_ok(), base_video(), save_json(), sfx_log_entry(), add_sfx(), browser_args(), check_text(), walk() (+8 more)
 
 ### Community 42 - "finish_fx.py"
-Cohesion: 0.15
-Nodes (15): beat_grid(), beats(), _box(), cfg(), _cycle(), finish(), intro_end(), intro_window() (+7 more)
+Cohesion: 0.14
+Nodes (16): beat_grid(), beats(), _box(), cfg(), _cycle(), finish(), intro_end(), intro_window() (+8 more)
 
 ### Community 43 - "Colour grade + transitions spec (from Alfonso, 2026-11-19, verbatim intent)"
 Cohesion: 0.25
@@ -363,9 +365,9 @@ Nodes (8): zoom_whoosh, dur, fade_out, id, match, name, original, start
 Cohesion: 0.18
 Nodes (10): apply(), combo_key(), in_library(), library_names(), log(), log_title_style(), previous_combo(), recipe() (+2 more)
 
-### Community 55 - "save_json"
-Cohesion: 0.22
-Nodes (10): fingerprint_distance(), save_json(), record(), main(), main(), show(), load_env(), main() (+2 more)
+### Community 55 - "rel"
+Cohesion: 0.25
+Nodes (9): rel(), build_lut(), encode(), main(), sha256(), vf_chain(), main(), show() (+1 more)
 
 ### Community 56 - "intro_glitch_gold.py"
 Cohesion: 0.13
@@ -387,9 +389,9 @@ Nodes (6): Built in (nothing to install beyond `scripts/setup.sh`), Claude Code 
 Cohesion: 0.06
 Nodes (25): A, B, C, { gsap }, out, p, path, { gsap } (+17 more)
 
-### Community 61 - "shot_library.py"
-Cohesion: 0.27
-Nodes (8): die(), description(), last_video_shots(), load(), log_shots(), pick(), _pick(), top_down_rule()
+### Community 61 - "video_text"
+Cohesion: 0.29
+Nodes (4): _intro_out(), IntroStyleUnfit, video_text(), RULE ZERO-B: the video-inside-text intro (Alfonso, 2026-11-23, Director answer 25). PICKED: round 8b B5 (slower B1), DEFAULT for every gym video
 
 ### Community 62 - "cutout_hit"
 Cohesion: 0.67
@@ -460,20 +462,20 @@ Cohesion: 0.09
 Nodes (32): MONTSERRAT, WEIGHT, CalloutMark(), Captions(), cardStyle, clamp, EndCard(), EventAccent() (+24 more)
 
 ### Community 79 - "analyze_video.py"
-Cohesion: 0.25
-Nodes (8): contact_sheets(), detect(), intersect(), main(), motion_curve(), ranges_where(), song_tempo(), transcribe()
+Cohesion: 0.23
+Nodes (10): contact_sheets(), detect(), intersect(), main(), motion_curve(), ranges_where(), song_tempo(), run() (+2 more)
 
 ### Community 80 - "numpy"
-Cohesion: 0.14
-Nodes (13): drip_layer(), drip_tips(), drip_layer(), drip_tips(), flicker(), logo_cards(), luma(), raw() (+5 more)
+Cohesion: 0.17
+Nodes (14): band_weights(), _bump(), grade_rgb(), hsl_to_rgb(), rgb_to_hsl(), _smooth(), drip_layer(), drip_tips() (+6 more)
 
 ### Community 81 - "style_fx.py"
-Cohesion: 0.11
-Nodes (18): beat_frames(), big_logo(), _extract(), head_box(), intro(), _intro_out(), IntroStyleUnfit, over() (+10 more)
+Cohesion: 0.17
+Nodes (13): beat_frames(), big_logo(), _extract(), intro(), over(), _pulse_window(), _scaled(), screen() (+5 more)
 
 ### Community 82 - "Fonzi style (Style Lab)"
-Cohesion: 0.17
-Nodes (11): Fonzi style (Style Lab), Locked, Maybe, Not chosen (round 1, unrated), Open questions, Rejected, ROUND 9 VERDICTS (Alfonso, 2026-12-19, via the Style Lab page). NOT YET IN PRODUCTION CODE, RULE ZERO-A: the white text look (Alfonso, 2026-11-23, Director answer 24). PICKED: round 8 A2 "softer glow" (2026-11-23) (+3 more)
+Cohesion: 0.18
+Nodes (10): Fonzi style (Style Lab), Locked, Maybe, Not chosen (round 1, unrated), Open questions, Rejected, ROUND 9 VERDICTS (Alfonso, 2026-12-19, via the Style Lab page). NOT YET IN PRODUCTION CODE, RULE ZERO-A: the white text look (Alfonso, 2026-11-23, Director answer 24). PICKED: round 8 A2 "softer glow" (2026-11-23) (+2 more)
 
 ### Community 83 - "Carousel.tsx"
 Cohesion: 0.19
@@ -488,8 +490,8 @@ Cohesion: 0.05
 Nodes (42): atempo(), build_pieces(), cut_list_intro(), _edge_speed(), _effect_span(), keep_ranges(), main(), plan_motion_cuts() (+34 more)
 
 ### Community 86 - "TitleSpec"
-Cohesion: 0.17
-Nodes (7): _fit(), _font(), _line(), _lines(), _overlap_x(), place_title(), TitleSpec
+Cohesion: 0.25
+Nodes (4): _line(), _overlap_x(), place_title(), TitleSpec
 
 ### Community 87 - "Style Lab round 8 (2026-11-23): white text look + video-inside-text intro"
 Cohesion: 0.40
@@ -503,9 +505,9 @@ Nodes (6): filter_chain(), grade(), grade_rgb(), make_lut(), _sig(), warm_weight
 Cohesion: 0.33
 Nodes (6): audio, allow_generated_music, mute_baked_music, original_audio_is_truth, silence_original_audio, songs_dir
 
-### Community 99 - "storyboard_md.py"
-Cohesion: 0.18
-Nodes (10): load_config(), beat_grid_cut(), pick(), _video(), english_only(), fmt(), main(), render() (+2 more)
+### Community 99 - ".__init__"
+Cohesion: 0.50
+Nodes (3): _fit(), _font(), _lines()
 
 ### Community 100 - "config.yaml"
 Cohesion: 0.18
@@ -514,6 +516,10 @@ Nodes (10): openfilm, allow_music, library_only, progress, style, video_length, 
 ### Community 101 - "card"
 Cohesion: 0.40
 Nodes (5): behind, color, opacity, radius, card
+
+### Community 102 - "Graph"
+Cohesion: 0.32
+Nodes (4): Graph, load_env(), main(), remember()
 
 ### Community 103 - "round6/build.py"
 Cohesion: 0.29
@@ -533,14 +539,14 @@ Nodes (5): DEFAULT_LOOK, LookCard, LookCtx, LookLayer, TextLook
 
 ## Knowledge Gaps
 - **2 isolated node(s):** `DO_NOT_TRACK`, `HYPERFRAMES_NO_TELEMETRY`
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 696 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **12 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 682 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **14 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `die()` connect `shot_library.py` to `layered_title.py`, `storyboard_md.py`, `die`, `rel`, `Graph`, `die`, `common.py`, `load_json`, `finish_fx.py`, `grade_video.py`, `analyze_video.py`, `motion_cuts.py`, `effects.py`, `save_json`, `load_json`?**
-  _High betweenness centrality (0.039) - this node is a cross-community bridge._
+- **Why does `die()` connect `die` to `layered_title.py`, `load_config`, `Graph`, `die`, `common.py`, `finish_fx.py`, `load_json`, `analyze_video.py`, `motion_cuts.py`, `effects.py`, `rel`, `load_json`?**
+  _High betweenness centrality (0.026) - this node is a cross-community bridge._
 - **What connects `DO_NOT_TRACK`, `HYPERFRAMES_NO_TELEMETRY` to the rest of the system?**
   _2 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `package.json` be split into smaller, more focused modules?**
@@ -549,7 +555,7 @@ _Questions this graph is uniquely positioned to answer:_
   _High betweenness centrality (0.021) - this node is a cross-community bridge._
 - **Should `layered_title.py` be split into smaller, more focused modules?**
   _Cohesion score 0.10756302521008404 - nodes in this community are weakly interconnected._
-- **Should `round5/build.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.13 - nodes in this community are weakly interconnected._
-- **Should `common.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.11229946524064172 - nodes in this community are weakly interconnected._
+- **Why does `video_text()` connect `video_text` to `numpy`, `style_fx.py`, `Path`, `subprocess`?**
+  _High betweenness centrality (0.020) - this node is a cross-community bridge._
+- **Should `load_config` be split into smaller, more focused modules?**
+  _Cohesion score 0.0663265306122449 - nodes in this community are weakly interconnected._
