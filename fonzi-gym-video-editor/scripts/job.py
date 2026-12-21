@@ -18,7 +18,7 @@ import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from common import LEDGER as LEDGER_FILE, OUT, die, load_json, rel, resolve, save_json  # noqa: E402
+from common import LEDGER as LEDGER_FILE, OUT, ROOT, die, load_json, rel, resolve, save_json  # noqa: E402
 
 STEPS = ["storyboard", "cuts", "multicam", "text_visuals", "qa", "approval", "posted"]
 NAMES = {"storyboard": "Storyboard", "cuts": "Cuts", "multicam": "Multicam/B-Roll", "text_visuals": "Text/Visuals", "qa": "Final Approval (QA)",
@@ -70,7 +70,7 @@ def main():
                 else:
                     shutil.move(str(p), dest / p.name)
             print(f"previous job archived to {rel(dest)}")
-        job = {"video": rel(video), "brief": a.brief, "own_footage_confirmed": a.own_footage,
+        job = {"video": __import__("os").path.relpath(__import__("os").path.abspath(video), ROOT),   # abspath keeps a symlink (same raw, several videos) "brief": a.brief, "own_footage_confirmed": a.own_footage,
                "caption": a.caption, "broll": a.broll,
                "created": time.strftime("%Y-%m-%d %H:%M:%S"),
                "steps": {s: {"status": "pending", "attempts": 0, "note": ""} for s in STEPS}}

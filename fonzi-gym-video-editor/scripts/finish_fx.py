@@ -146,9 +146,12 @@ def record(video: str, intro: str | None, drips: str | None, planned: str | None
                     "(intro = rendered, intro_planned = what the cycle asked for; an unfit glitch / smash renders "
                     "pulse with fallback_reason), intro logo flat <-> 3d (no logo key = flat), logo drips slow -> "
                     "heavy -> wet; one entry per video, in render order")
+    old = next((x for x in data["videos"] if x.get("video") == video), {})
     hist = [e for e in data["videos"] if e.get("video") != video]
     e = {"video": video, "intro": intro, "intro_planned": (planned or intro) if intro else None,
          "logo": logo if intro else None, "drips": drips}
+    if old.get("round9"):                      # round 9 picks (round9_style.py) must survive a re-record
+        e["round9"] = old["round9"]
     if intro and e["intro_planned"] != intro:
         e["fallback_reason"] = fallback_reason or f"{e['intro_planned']} unfit"
     if intro and opener is not None:                 # logo opener (2026-11-23): beats / seconds, or why not
