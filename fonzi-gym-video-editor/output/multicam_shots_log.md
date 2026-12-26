@@ -14,3 +14,4 @@
 | 2026-12-21 20:03 | input/icloud_0f8CCKF4_d5.mov | 11.90s: #60 Bench edge blurred in the foreground, 24.20s: #34 Over your right shoulder, 49.80s: #90 Lit from behind by the ceiling lights, 57.50s: #13 Straight down from the ceiling (bird's eye) |
 | 2026-12-26 15:23 | input/icloud_02brMemW_b1.mov | 13.40s: #13 Straight down from the ceiling (bird's eye), 39.50s: #82 Chest, 62.00s: #32 Directly behind you, 80.60s: #43 Long lens from across the room, background squeezed flat |
 | 2026-12-26 15:25 | input/icloud_02brMemW_b1.mov | 13.40s: #13 Straight down from the ceiling (bird's eye), 39.50s: #82 Chest, 62.00s: #32 Directly behind you, 80.60s: #43 Long lens from across the room |
+| 2026-12-26 17:32 | input/pull_mix_b2.mp4 | 22.00s: #26 Front, angled from the left, 41.93s: #13 Straight down from the ceiling (bird's eye), 68.87s: #10 Close-up of your hands on the grip, 80.50s: #89 Silhouette against bright light |
