@@ -39,3 +39,14 @@ Video 5 (day 5 song 088-7BOS): symlink input/icloud_0f8CCKF4_d5.mov, job.py init
 - AI shots #60, #34, #90, #13 (storyboard agent had picked video 4's four shots; replaced). All five lifts repeat earlier exercises from other raw ranges.
 - Dots hidden ~87% of the video. Open question to Alfonso (unanswered): move dots to a corner/bottom when his head covers top-centre?
 - Next step: none for the batch. Next round 9 rotation would be pop / ticks / zoom.
+
+## UPDATE 2026-12-26 (NEXT BATCH OF 5: planned, WAITING FOR ALFONSO'S MUSIC, nothing started)
+Raws on disk: P=input/icloud_02brMemW.mov (753 s), T=input/icloud_06f6kTAE.mp4 (226 s), G=input/icloud_0f8CCKF4.mov (1379 s). Sheets sampled every 4-8 s; lift names are guesses. Raw seconds:
+- V1 Push: P 3-32 DB press (sweater), P 190-214 shoulder press, P 238-262 side-view press, P 376-396 cable pushdown
+- V2 Pull: P 46-66 rope pull, T 20-44 rope face pull, T 140-168 bent-over hinge, G 1195.5-1209 seated cable row, G 633-647 barbell hold/shrug (back view)
+- V3 Legs: P 704-727 leg press, P 568-586 split squat, P 344-369 seated calf raise, T 45-73 deadlift
+- V4 Arms: P 632-654 seated DB curl, P 492-528 incline curl (no face), G 1-33 standing curl (dark), P 398-418 pushdown, T 170-200 bar pushdown
+- V5 Full body: P 727-750 leg press, P 72-92 rope pull, P 588-608 split squat, P 424-444 pushdown, P 614-630 curl close-up
+Used already in P by Iron Grind: 158-179, 304-326.5, 546-568, 660-682.75. In T by Cable Burn: 1.5-16.3, 76-104, 110.6-116, 119-139, 204-223. Ranges used by Pump Day (P) and Turn Up (T) are lost, so overlap with those is possible.
+One video may mix raws: join the needed ranges into one source file first (pipeline takes one raw).
+Dots: Alfonso said "whatever you think is better"; decision = move them off top-centre. NOT done yet (was interrupted); do it before rendering the next batch.
