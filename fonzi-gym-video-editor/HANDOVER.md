@@ -66,3 +66,7 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - Raw G has stretches of doubled 30 fps frames (stutter in 0.5x slow-mo): check unique frames before planning slow-mo.
 - Pull: multicam + WO-01..03 done (titles layered, synced; UPRIGHT dur 1.63 to avoid a mask miss; form tip 12.6-17.0). WO-04 checks running, then render (background), QA, ship. Songs for days 3-5 not received.
 - Video 2 "Pull Day" SHIPPED (90.43 s; QA PASS first run; titles layered; number; whip; heavy drips). Next: video 3 Legs when the day 3 song arrives (P 704-727 leg press, P 568-586 split squat, P 344-369 seated calf raise, T 45-73 deadlift). Next round9 pins: pop / ticks / zoom, drips wet.
+
+## UPDATE 2026-12-26 (video 3 "Leg Day" STARTED)
+- Song songs/alfonso_music_095grCzi.mp3 (day 3, album 095grCzikjgkHHHT6hxy6oq0g, 162.7 s). Source input/legs_mix_b3.mp4 (100.8 s) = P 701.5-727.5 @0 | P 568.2-590 @26 | P 343.5-369.5 @47.8 | T 48-75 @73.8. Storyboard agent running. Round 9: pop / ticks / zoom, drips wet.
+- V5 Full body must now avoid P 701.5-727.5 and P 568.2-590 (its split squat becomes P 590-608).
