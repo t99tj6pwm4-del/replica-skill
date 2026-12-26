@@ -49,4 +49,8 @@ Raws on disk: P=input/icloud_02brMemW.mov (753 s), T=input/icloud_06f6kTAE.mp4 (
 - V5 Full body: P 727-750 leg press, P 72-92 rope pull, P 588-608 split squat, P 424-444 pushdown, P 614-630 curl close-up
 Used already in P by Iron Grind: 158-179, 304-326.5, 546-568, 660-682.75. In T by Cable Burn: 1.5-16.3, 76-104, 110.6-116, 119-139, 204-223. Ranges used by Pump Day (P) and Turn Up (T) are lost, so overlap with those is possible.
 One video may mix raws: join the needed ranges into one source file first (pipeline takes one raw).
-Dots: Alfonso said "whatever you think is better"; decision = move them off top-centre. NOT done yet (was interrupted); do it before rendering the next batch.
+Dots: DONE. config progress.position=left: vertical column at the left edge (x 21-46, centred y 800). Hide windows now only for hook, end card, or his face / very bright picture at x 10-60, y 660-940.
+
+## UPDATE 2026-12-26 (video 1 "Push" STARTED)
+Song songs/alfonso_music_0d6gogju.mp3 (day 1, album 0d6gogjuMdkk_V8TBt4Ao3btA). Raw symlink input/icloud_02brMemW_b1.mov, job.json reuse_raw true. Storyboard agent running. Round 9: pop / ticks / zoom, drips slow. Songs for videos 2-5 not received yet.
+Remotion still tests: pass textLook AND endCard in the props, or the demo defaults (end card at 9.5 s, legacy look) hide things.
