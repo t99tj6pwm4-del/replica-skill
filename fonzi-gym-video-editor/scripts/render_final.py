@@ -173,6 +173,7 @@ def main():
     # Alfonso 2026-12-19 (round 9 r9-2b KEPT): progress = one dot per lift, pulsing on the song beat (config progress.style)
     pstyle = str((__import__("common").load_config().get("progress") or {}).get("style", "line"))
     props["progressStyle"] = pstyle
+    props["progressPosition"] = str((__import__("common").load_config().get("progress") or {}).get("position", "top"))
     bt = (load_json(WORK / "cut_map.json", default={}) or {}).get("beat") or {}
     if bt.get("period"):
         props["beat"] = {"period": float(bt["period"]), "phase": float(bt.get("phase", 0.0))}

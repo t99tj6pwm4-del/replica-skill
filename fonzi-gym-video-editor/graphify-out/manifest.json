@@ -7,9 +7,9 @@
     "ast_empty": true
   },
   "config.yaml": {
-    "mtime": 1797777399.6295798,
-    "seen": 1797777585.0989368,
-    "ast_hash": "42164dce7ca8d40a5c1e83265f09b85c",
+    "mtime": 1798297606.0025325,
+    "seen": 1798297634.046026,
+    "ast_hash": "194927f198ed117daff0b1131ecd815d",
     "semantic_hash": ""
   },
   "config/brand.json": {
@@ -37,9 +37,9 @@
     "semantic_hash": ""
   },
   "remotion/src/Overlay.tsx": {
-    "mtime": 1797777441.8554258,
-    "seen": 1797777585.0989559,
-    "ast_hash": "2e02da1393bdb04bf0dd3e84b1464eb5",
+    "mtime": 1798297606.0011473,
+    "seen": 1798297634.0460467,
+    "ast_hash": "f2cf53e95b5c294fe37a5479db7b0213",
     "semantic_hash": ""
   },
   "remotion/src/Root.tsx": {
@@ -61,9 +61,9 @@
     "semantic_hash": "c96add9e4c09d452ec267482e9d4629c"
   },
   "remotion/src/types.ts": {
-    "mtime": 1797777441.8538418,
-    "seen": 1797777585.0989647,
-    "ast_hash": "e25cf8023385caee38cdbef89f8bd5ff",
+    "mtime": 1798297606.001576,
+    "seen": 1798297634.0460567,
+    "ast_hash": "d5bbcbd1065a148f21e11c793b642959",
     "semantic_hash": ""
   },
   "remotion/tsconfig.json": {
@@ -175,9 +175,9 @@
     "semantic_hash": "c973d8d30c0fab05785a8c7ccb10bc6d"
   },
   "scripts/render_final.py": {
-    "mtime": 1797777567.89729,
-    "seen": 1797777585.099007,
-    "ast_hash": "4a11df56f503c977c5973b38b039f363",
+    "mtime": 1798297606.0020576,
+    "seen": 1798297634.0461037,
+    "ast_hash": "4274110cca6c9053c19e6237a732926c",
     "semantic_hash": ""
   },
   "scripts/setup.sh": {
@@ -211,9 +211,9 @@
     "semantic_hash": ""
   },
   "HANDOVER.md": {
-    "mtime": 1797893178.7434893,
-    "seen": 1797893181.4997017,
-    "ast_hash": "fd53e661cf3ce1111585283cf87e43c2",
+    "mtime": 1798295725.2638416,
+    "seen": 1798297634.0461464,
+    "ast_hash": "61f4b758563d16ac64706c4239f22391",
     "semantic_hash": ""
   },
   "README.md": {

@@ -308,6 +308,7 @@ openfilm:
 # current pulses +30 % on the song beat, hollow = to come), no label, in the A2 glow. "line" = the old thin segmented line.
 progress:
   style: dots
+  position: left   # left = vertical column, x 21-46, centred on y 800 (his head hid the old top row ~87 % of a video); top = old row
 
 # Alfonso 2026-12-19, Style Lab round 9: his kept options alternate from video to video ("Rotate").
 # rotation = alternate (scripts/round9_style.py, recorded in posted/style_rotation.json), or force one, or off = old look.

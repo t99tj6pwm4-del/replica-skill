@@ -334,8 +334,11 @@ const ProgressBar: React.FC<{ segments: ProgressSegment[]; brand: Brand; showLab
 /* ------------------------------------------------------------------ */
 /* Progress dots (Style Lab round 9 r9-2b, kept 2026-12-19): one dot per lift */
 /* ------------------------------------------------------------------ */
+// position "left" (Alfonso 2026-12-22, my pick): a vertical column at the left edge, outside every card (x 54+) and title,
+// so his head at the top of the frame no longer hides it. "top" = the old row at the top centre.
 const ProgressDots: React.FC<{ segments: ProgressSegment[]; beat?: { period: number; phase: number }; top?: number;
-  hideLineAt?: { from: number; to: number }[] }> = ({ segments, beat, top = 138, hideLineAt = [] }) => {
+  position?: "top" | "left"; hideLineAt?: { from: number; to: number }[] }> = ({ segments, beat, top = 138,
+  position = "top", hideLineAt = [] }) => {
   const frame = useCurrentFrame();
   const { fps, width } = useVideoConfig();
   const t = frame / fps;
@@ -352,7 +355,29 @@ const ProgressDots: React.FC<{ segments: ProgressSegment[]; beat?: { period: num
     const since = ((t - beat.phase) % beat.period + beat.period) % beat.period;
     pulse = Math.pow(Math.max(0, 1 - since / 0.25), 2);
   }
-  const R = 14, GAP = 40;
+  const R = position === "left" ? 11 : 14, GAP = position === "left" ? 30 : 40;
+  if (position === "left") {
+    const H = lifts.length * 2 * R + (lifts.length - 1) * GAP;
+    return (
+      <div style={{ position: "absolute", top: 800 - H / 2, left: 0, width: 60, height: H, opacity: appear * lineVis }}>
+        <Glow style={{ height: H }}>
+          <div style={{ position: "relative", width: 60, height: H }}>
+            {lifts.map((_s, i) => {
+              const done = cur === -1 ? t >= lifts[i].to : i < cur;
+              const isCur = i === cur;
+              const r = isCur ? R * (1 + 0.3 * pulse) : R;
+              return (
+                <div key={i} style={{ position: "absolute", left: 32 - r, top: R + i * (2 * R + GAP) - r, width: 2 * r,
+                  height: 2 * r, borderRadius: "50%", boxSizing: "border-box",
+                  backgroundColor: done || isCur ? "currentColor" : "transparent",
+                  border: done || isCur ? "none" : "3px solid currentColor" }} />
+              );
+            })}
+          </div>
+        </Glow>
+      </div>
+    );
+  }
   return (
     <div style={{ position: "absolute", top, left: 0, width, height: 28, opacity: appear * lineVis }}>
       <Glow style={{ height: 28 }}>
@@ -1143,7 +1168,7 @@ const OverlayWhite: React.FC<OverlayProps> = (p) => {
      </AbsoluteFill>
       <Sequence from={0} durationInFrames={Math.max(1, fr(end))}>
         {p.progressStyle === "dots" ? (
-          <ProgressDots segments={p.progress} beat={p.beat} hideLineAt={p.progressLineHide ?? []} />
+          <ProgressDots segments={p.progress} beat={p.beat} position={p.progressPosition} hideLineAt={p.progressLineHide ?? []} />
         ) : (
           <ProgressBar segments={p.progress} brand={p.brand} showLabel={p.progressLabels !== false && !textHidden} top={p.layout.progressY ?? 118}
             hideLabelAt={p.progressLabelHide ?? []} hideLineAt={p.progressLineHide ?? []} />
