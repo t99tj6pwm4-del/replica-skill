@@ -74,3 +74,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - Leg storyboard done (89.4 s: Split Squat, DB RDL, Leg Press, Seated Calf Raise); being revised for uneven slow-mo on the RDL and cuts on still frames, then re-cut. Kling clips for #13 #29 #77 approved (/tmp/kc/L1-3.mp4); #63 calf raise being retried.
 - Leg cuts done (89.43 s; lifts 5.7/22.433/51.833/67.767/86.933; split squat deflickered 3 passes), Kling #13 #29 #77 #63 being built in at 17.27/38.13/61.47/79.5. KLING TIP: seated calf raises come back as leg extensions; ask for "feet planted on a block, only the heels rise" from behind. Text plan running.
 - Leg multicam done and checked. Blocks around 71 s in the calf raise are in the original raw (2-3 frames), accepted; standing calf AI shot accepted. WO-01..04 written; running WO-01.
+- Leg WO-01, WO-02 done and checked; WO-03 titles running (READ ONLY props). Then WO-04, sync titles to storyboard, render, QA.
