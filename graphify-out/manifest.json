@@ -1,0 +1,1394 @@
+{
+  ".claude-plugin/marketplace.json": {
+    "mtime": 1797138055.2066796,
+    "seen": 1798321666.616853,
+    "ast_hash": "01cd459ee99a8942ad7b9c71055545b7",
+    "semantic_hash": ""
+  },
+  ".claude-plugin/plugin.json": {
+    "mtime": 1797138055.2132406,
+    "seen": 1798321666.6168642,
+    "ast_hash": "1ea4e9a10061303864e9d44103e787b3",
+    "semantic_hash": ""
+  },
+  ".claude/settings.json": {
+    "mtime": 1797138059.3187094,
+    "seen": 1798321666.6168692,
+    "ast_hash": "7d359091ad9499b489ad32abcb16a4d6",
+    "semantic_hash": ""
+  },
+  ".claude/skills/reanimate/scripts/capture.ts": {
+    "mtime": 1797647111.9790018,
+    "seen": 1798321666.6168716,
+    "ast_hash": "9b32db2f8177f67934ceb1837a03b2f7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/reanimate/scripts/compare.ts": {
+    "mtime": 1797647111.9790497,
+    "seen": 1798321666.616874,
+    "ast_hash": "afe10186cb6fa3636b385c9bd0b427df",
+    "semantic_hash": ""
+  },
+  ".claude/skills/reanimate/scripts/easing.ts": {
+    "mtime": 1797647111.9790623,
+    "seen": 1798321666.6168764,
+    "ast_hash": "0a9424c5162d093bb47eb3dd76f1bb6a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/reanimate/scripts/frames.ts": {
+    "mtime": 1797647111.9790745,
+    "seen": 1798321666.6168785,
+    "ast_hash": "bdd84fef6efabc3bd46a7fa933511fd0",
+    "semantic_hash": ""
+  },
+  ".claude/skills/reanimate/scripts/gl.ts": {
+    "mtime": 1797647111.9790843,
+    "seen": 1798321666.6168804,
+    "ast_hash": "4f1849def32d817834d978c4ecda4ae1",
+    "semantic_hash": ""
+  },
+  ".claude/skills/reanimate/scripts/inpage/clock.js": {
+    "mtime": 1797647111.97912,
+    "seen": 1798321666.616882,
+    "ast_hash": "c7ecf8d75aa4eb14e6f215b7d509e405",
+    "semantic_hash": ""
+  },
+  ".claude/skills/reanimate/scripts/inpage/gl-hooks.js": {
+    "mtime": 1797647111.979135,
+    "seen": 1798321666.6168845,
+    "ast_hash": "80e89cdb8c31e327fb56f1f85ac47197",
+    "semantic_hash": ""
+  },
+  ".claude/skills/reanimate/scripts/lib.ts": {
+    "mtime": 1797647111.9791567,
+    "seen": 1798321666.6168869,
+    "ast_hash": "b537c9c4d1c05f23f746bc968e08fd67",
+    "semantic_hash": ""
+  },
+  ".claude/skills/reanimate/scripts/package.json": {
+    "mtime": 1797647111.9791653,
+    "seen": 1798321666.616889,
+    "ast_hash": "029543395e023f3cb9c38db3360c1f64",
+    "semantic_hash": ""
+  },
+  ".claude/skills/reanimate/scripts/setup.sh": {
+    "mtime": 1797647111.9791741,
+    "seen": 1798321666.6168911,
+    "ast_hash": "089202e2b77993185ec2d01e1129488a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/reanimate/scripts/sheet.ts": {
+    "mtime": 1797647111.979184,
+    "seen": 1798321666.6168928,
+    "ast_hash": "fcb2ee9c61ef4c9ab9e3d5ef4ebe10c2",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/.claude/settings.json": {
+    "mtime": 1797138059.3199384,
+    "seen": 1798321666.6168947,
+    "ast_hash": "8eafe95f2f857d090df6c04324b234d1",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/config.yaml": {
+    "mtime": 1798297606.0025325,
+    "seen": 1798321666.6168966,
+    "ast_hash": "194927f198ed117daff0b1131ecd815d",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/config/alfonso_grade.json": {
+    "mtime": 1797138059.3346798,
+    "seen": 1798321666.6168983,
+    "ast_hash": "dc9f2e9f35e1890bc78f17bb7babcbf2",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/config/brand.json": {
+    "mtime": 1797138059.3346798,
+    "seen": 1798321666.6169007,
+    "ast_hash": "13350fc153d7055f2f8db44a1ab1951a",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/m4.json": {
+    "mtime": 1797138059.3403206,
+    "seen": 1798321666.6169024,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/posted/batch_0f8C_ranges.json": {
+    "mtime": 1797893178.7426739,
+    "seen": 1798321666.6169045,
+    "ast_hash": "78b6b08a3f56414aba335e43b48502c1",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/posted/batch_2026-12-26_ranges.json": {
+    "mtime": 1798311290.8471403,
+    "seen": 1798321666.6169062,
+    "ast_hash": "7a673de8938f4f161707367c0bf3478e",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/posted/ledger.json": {
+    "mtime": 1798311290.7288227,
+    "seen": 1798321666.616908,
+    "ast_hash": "e17bda5d70d062563ca199676fbb5783",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/posted/style_rotation.json": {
+    "mtime": 1798320749.4342034,
+    "seen": 1798321666.6169102,
+    "ast_hash": "92354d7d3c1439014b93d137327be5d5",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/remotion/package.json": {
+    "mtime": 1797647373.22774,
+    "seen": 1798321666.6169121,
+    "ast_hash": "2a4cca174d92d500809c2685947f24e0",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/remotion/src/Carousel.tsx": {
+    "mtime": 1797138059.58668,
+    "seen": 1798321666.616914,
+    "ast_hash": "21fd1eb538d606afe62ea410e0559402",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/remotion/src/CarouselLegacy.tsx": {
+    "mtime": 1797138059.5906527,
+    "seen": 1798321666.6169157,
+    "ast_hash": "019a679f82befac08559c594cd97234b",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/remotion/src/Overlay.tsx": {
+    "mtime": 1798297606.0011473,
+    "seen": 1798321666.6169178,
+    "ast_hash": "f2cf53e95b5c294fe37a5479db7b0213",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/remotion/src/OverlayLegacy.tsx": {
+    "mtime": 1797138059.5906527,
+    "seen": 1798321666.6169198,
+    "ast_hash": "ccf868f7372268aa32a0c2eb374233ca",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/remotion/src/Root.tsx": {
+    "mtime": 1797138059.5906527,
+    "seen": 1798321666.616922,
+    "ast_hash": "48d31b4613f18be6c0de906d3e9b9227",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/remotion/src/fonts.ts": {
+    "mtime": 1797138059.5906527,
+    "seen": 1798321666.6169236,
+    "ast_hash": "a93d40acd50092ac36a5280d82025a86",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/remotion/src/gsapFrame.ts": {
+    "mtime": 1797647381.8237407,
+    "seen": 1798321666.6169255,
+    "ast_hash": "c2c393cdb1ba3f64a2ce0351777b9834",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/remotion/src/index.ts": {
+    "mtime": 1797138059.5906527,
+    "seen": 1798321666.6169271,
+    "ast_hash": "c96add9e4c09d452ec267482e9d4629c",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/remotion/src/look.tsx": {
+    "mtime": 1797138059.5906527,
+    "seen": 1798321666.616929,
+    "ast_hash": "abc4e9d901728f28c72ecab8f00315d3",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/remotion/src/types.ts": {
+    "mtime": 1798297606.001576,
+    "seen": 1798321666.6169307,
+    "ast_hash": "d5bbcbd1065a148f21e11c793b642959",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/remotion/tsconfig.json": {
+    "mtime": 1797138059.5906527,
+    "seen": 1798321666.616933,
+    "ast_hash": "7142e7cafca74326be5a8df56f31f16c",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/add_popups.py": {
+    "mtime": 1797138059.5906527,
+    "seen": 1798321666.6169353,
+    "ast_hash": "b2ce0c533b95b08f31a03249e13e5b03",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/analyze_video.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6169367,
+    "ast_hash": "69712fcb12c329834caf230347365764",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/approve.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6169386,
+    "ast_hash": "845c833c6da4676b891e92028e11f860",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/beat_transition.py": {
+    "mtime": 1797787869.2619061,
+    "seen": 1798321666.6169403,
+    "ast_hash": "d0b5580dc03c9c917b6d518ba69717be",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/build_overlay_props.py": {
+    "mtime": 1797777449.6450932,
+    "seen": 1798321666.6169424,
+    "ast_hash": "9024cfc46f921686c3851251a4cf5405",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/common.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6169443,
+    "ast_hash": "26c274811e816c50c685092f1d53bbfb",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/cut_video.py": {
+    "mtime": 1797178622.3969674,
+    "seen": 1798321666.616946,
+    "ast_hash": "f9bde3b9cf78a3031c2f5498d0cc60c4",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/deflicker.py": {
+    "mtime": 1798314791.9151852,
+    "seen": 1798321666.6169477,
+    "ast_hash": "21020a4614182a8c5a617f077f327b8c",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/effects.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6169536,
+    "ast_hash": "0451aff4d4f04b00d1b4e7aa910e3577",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/export_final.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.616956,
+    "ast_hash": "646d494901135e153a9987fda7879fe2",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/extend_footage.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6169577,
+    "ast_hash": "2ecc697336f95c446ed488b3998394b1",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/film_grade.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6169596,
+    "ast_hash": "9ba2e1cbdcfac9f744bab469a587c223",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/finish_fx.py": {
+    "mtime": 1797812030.6184611,
+    "seen": 1798321666.616961,
+    "ast_hash": "a4260d2ccb3222b7273f11ee16cab900",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/grab_frames.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.616963,
+    "ast_hash": "13e488ac5c5e09560dc732b4b7d17b64",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/grade_video.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6169648,
+    "ast_hash": "44edffbc8297d3ff3cc319848245ede0",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/hook_speed.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6169665,
+    "ast_hash": "bc7053294bcc75d4a4afb314ccc7ccea",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/hyperframes_setup.sh": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6169682,
+    "ast_hash": "4081cfe2a74b186d1a3f3ebe3a49c734",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/install_extras.sh": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.61697,
+    "ast_hash": "db6505ab1c8c1b9708a860a3808719ab",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/intro_glitch.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6169717,
+    "ast_hash": "9daf3ef7a72733a534a76d2e84945046",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/intro_glitch_gold.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6169739,
+    "ast_hash": "dcb6741ae688d1b7d2e9bf8c6beee29b",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/intro_logo3d.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6169755,
+    "ast_hash": "4877c2412b2c67eaa7c58b2c99eeb6ac",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/intro_smash.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6169777,
+    "ast_hash": "b55beffdfd1c2e72b62484df279de343",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/intro_video_text.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6169794,
+    "ast_hash": "28335630254e3671df724f2bbe0dcd85",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/job.py": {
+    "mtime": 1797819960.0685236,
+    "seen": 1798321666.6169813,
+    "ast_hash": "38157bbefc88b405be84d7011af1a005",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/layered_title.py": {
+    "mtime": 1798320949.0694027,
+    "seen": 1798321666.616983,
+    "ast_hash": "e5a6426a2a216cfbf52151bccbcdfd91",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/library_sfx.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6169848,
+    "ast_hash": "ce58d3cbe9daa5d2e0a1451a75233133",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/make_sfx.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6169865,
+    "ast_hash": "a533d007f5d972ef7b6539d809605689",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/motion_cuts.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6169884,
+    "ast_hash": "fc75116bf1ad7b8e6cd5cde5c5846650",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/multicam_generate.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6169899,
+    "ast_hash": "00a4714ae5fdafec8de00eb7cb7c6e33",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/multicam_prompt.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6169918,
+    "ast_hash": "1346827a1f1272b136517b37f25fcd8b",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/openfilm_library.sh": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.616994,
+    "ast_hash": "985c0ec682d37279f1953f038f878001",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/post_to_meta.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6169956,
+    "ast_hash": "90980883d9c12ebcdea6637dcf20d52c",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/qa_check.py": {
+    "mtime": 1797690414.6082501,
+    "seen": 1798321666.6169975,
+    "ast_hash": "a4adb034e277aa94714074ab2856c19f",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/qa_verdict.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6169991,
+    "ast_hash": "c973d8d30c0fab05785a8c7ccb10bc6d",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/render_final.py": {
+    "mtime": 1798297606.0020576,
+    "seen": 1798321666.617001,
+    "ast_hash": "4274110cca6c9053c19e6237a732926c",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/round9_style.py": {
+    "mtime": 1797777381.9671805,
+    "seen": 1798321666.6170027,
+    "ast_hash": "1495a0519697cdffa87413e945c514d9",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/setup.sh": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6170049,
+    "ast_hash": "e1d9d627df192ab47766482f025dcf3c",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/shot_library.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.617007,
+    "ast_hash": "c32962a0d7a2700e024280bb76f0c55d",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/storyboard_md.py": {
+    "mtime": 1797690414.608492,
+    "seen": 1798321666.617009,
+    "ast_hash": "9afde16f35472004faf5bf2c2386d0fd",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/style_fx.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6170106,
+    "ast_hash": "49534a3f601ba8731ed6a48ffed10cf4",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/text_look.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6170125,
+    "ast_hash": "c1cd50e40a352a35269432f7320fbf22",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/scripts/transcribe.py": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6170146,
+    "ast_hash": "179cd6721cf82db61c94252256bfdccb",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round1/build.py": {
+    "mtime": 1797138059.608946,
+    "seen": 1798321666.6170163,
+    "ast_hash": "ff5d85be13ad75cb4be0892e04ebaf98",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round2/build.py": {
+    "mtime": 1797138059.608946,
+    "seen": 1798321666.6170182,
+    "ast_hash": "bae6c2e3b904f37e2a30be66042acf06",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round3/build.py": {
+    "mtime": 1797138059.608946,
+    "seen": 1798321666.6170206,
+    "ast_hash": "9394f356cf1765f8a75a2f4257971ee8",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round4/build.py": {
+    "mtime": 1797138059.608946,
+    "seen": 1798321666.6170225,
+    "ast_hash": "dc09b409d8792e3e21348318640cf041",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round5/build.py": {
+    "mtime": 1797138059.608946,
+    "seen": 1798321666.6170242,
+    "ast_hash": "358f606985b4d887bff60d6b3a8d4d69",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round6/build.py": {
+    "mtime": 1797138059.608946,
+    "seen": 1798321666.6170263,
+    "ast_hash": "421c839b1193da2c42f73bc28a6da197",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round7/style_sheet.json": {
+    "mtime": 1797138059.6095827,
+    "seen": 1798321666.6170282,
+    "ast_hash": "e1a1b0ac719544d2d573cfaee64b0e2a",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round7/work_orders.json": {
+    "mtime": 1797138059.6095827,
+    "seen": 1798321666.6170304,
+    "ast_hash": "ca2c94cb0e7b9c0993cefbef60c150c8",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round8/build.py": {
+    "mtime": 1797138059.6098552,
+    "seen": 1798321666.6170323,
+    "ast_hash": "2444764954caed688c058f7ba142a994",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round8/cards.json": {
+    "mtime": 1797138059.6098552,
+    "seen": 1798321666.6170352,
+    "ast_hash": "00eaca995ae9bf940bd043bc5f48f257",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round8/style_sheet.json": {
+    "mtime": 1797138059.6098552,
+    "seen": 1798321666.6170373,
+    "ast_hash": "6da0341e56ab44a6ec31f2d6b9cc65c7",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round8/work_orders.json": {
+    "mtime": 1797138059.6098552,
+    "seen": 1798321666.6170392,
+    "ast_hash": "c4c95b02b95a1ba12fcb282979666b96",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round8b/build.py": {
+    "mtime": 1797138059.6098552,
+    "seen": 1798321666.617041,
+    "ast_hash": "556cb236027672044df00d8b35668eef",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round8b/cards.json": {
+    "mtime": 1797138059.6101084,
+    "seen": 1798321666.617043,
+    "ast_hash": "f45bead9ffc45c2689c473517b3583eb",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round9/r9_front_title.py": {
+    "mtime": 1797690597.791596,
+    "seen": 1798321666.617045,
+    "ast_hash": "f4ea119fa676edc813821e7dd6889dc9",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round9/r9_front_title_curves.js": {
+    "mtime": 1797690602.8954215,
+    "seen": 1798321666.6170468,
+    "ast_hash": "8ba271aa9330301809ed0a44b547cb12",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round9/r9_progress.py": {
+    "mtime": 1797691253.956441,
+    "seen": 1798321666.6170487,
+    "ast_hash": "47cdb8d6ad0641eaa9de37ec1979baf0",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round9/r9_progress_curves.js": {
+    "mtime": 1797691014.9634373,
+    "seen": 1798321666.6170506,
+    "ast_hash": "c813e7310db46658ec608dcd5b1134b9",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round9/r9_rep_counter.py": {
+    "mtime": 1797691849.8349354,
+    "seen": 1798321666.6170523,
+    "ast_hash": "6fca164f102c30f02e47a821bdab5cfa",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round9/r9_rep_curves.js": {
+    "mtime": 1797691570.4775572,
+    "seen": 1798321666.6170542,
+    "ast_hash": "6808c19b6b7f4903f13b573653e4224b",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round9/r9_transition.py": {
+    "mtime": 1797692202.2260995,
+    "seen": 1798321666.617056,
+    "ast_hash": "b3a1a7697c27e0ea3e1e15135e28ee9c",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round9/r9_transition_curves.js": {
+    "mtime": 1797692202.0704756,
+    "seen": 1798321666.6170578,
+    "ast_hash": "f75ee7d9abc7a0b051ad11fedc6f2e30",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round9/style_sheet.json": {
+    "mtime": 1797690511.1648488,
+    "seen": 1798321666.6170595,
+    "ast_hash": "9650db0c24c6e43bb325cff665047e64",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round9/work_orders.json": {
+    "mtime": 1797690511.1650355,
+    "seen": 1798321666.6170616,
+    "ast_hash": "1b97f8857989ce832f7c62983870deb2",
+    "semantic_hash": ""
+  },
+  "replica-brand/sweep.py": {
+    "mtime": 1797138055.2137914,
+    "seen": 1798321666.6170635,
+    "ast_hash": "6e72239d135e70b85f5eb029560645e7",
+    "semantic_hash": ""
+  },
+  "replica-design/contrast.py": {
+    "mtime": 1797138055.2141464,
+    "seen": 1798321666.6170654,
+    "ast_hash": "be1cc9f80abcff530e3047e43cc7418b",
+    "semantic_hash": ""
+  },
+  "replica-diff/imgdiff.py": {
+    "mtime": 1797138055.2143273,
+    "seen": 1798321666.6170673,
+    "ast_hash": "89423d275a22901d45d1dded2bbf0a89",
+    "semantic_hash": ""
+  },
+  "replica-diff/parity.py": {
+    "mtime": 1797138055.2143273,
+    "seen": 1798321666.617069,
+    "ast_hash": "b038abcd7358f9267f243cf25e337f79",
+    "semantic_hash": ""
+  },
+  "replica-entrepreneur/reviews.py": {
+    "mtime": 1797138055.2146063,
+    "seen": 1798321666.6170712,
+    "ast_hash": "30484811d165ea8e8f26ea27b468e258",
+    "semantic_hash": ""
+  },
+  "replica-entrepreneur/themes.json": {
+    "mtime": 1797138055.2146063,
+    "seen": 1798321666.6170728,
+    "ast_hash": "2f131b47a08b6f829a3a7b9b310c0d89",
+    "semantic_hash": ""
+  },
+  "replica-launch/listing.example.json": {
+    "mtime": 1797138055.2148244,
+    "seen": 1798321666.617075,
+    "ast_hash": "7f333f8243827641e47a0afaebf858dc",
+    "semantic_hash": ""
+  },
+  "replica-launch/listing.py": {
+    "mtime": 1797138055.2148244,
+    "seen": 1798321666.6170769,
+    "ast_hash": "af4d4a7b06701afb767de7ef763ddda8",
+    "semantic_hash": ""
+  },
+  "replica-test/e2e.example.spec.ts": {
+    "mtime": 1797138055.2151608,
+    "seen": 1798321666.6170785,
+    "ast_hash": "1a6d12fef3cbe97dfa1b0dc42c3a8881",
+    "semantic_hash": ""
+  },
+  "tests/_load.py": {
+    "mtime": 1797138055.2151608,
+    "seen": 1798321666.6170807,
+    "ast_hash": "97693be9810df262088b6071a72c9322",
+    "semantic_hash": ""
+  },
+  "tests/test_contrast_listing.py": {
+    "mtime": 1797138055.2153077,
+    "seen": 1798321666.6170824,
+    "ast_hash": "38cc7a28898dbf7985c9151a435da44f",
+    "semantic_hash": ""
+  },
+  "tests/test_imgdiff.py": {
+    "mtime": 1797138055.2153077,
+    "seen": 1798321666.6170847,
+    "ast_hash": "5ad84ff547635d5810227a248f41a69e",
+    "semantic_hash": ""
+  },
+  "tests/test_parity.py": {
+    "mtime": 1797138055.2153077,
+    "seen": 1798321666.6170866,
+    "ast_hash": "59c9d79f2f9d70b0e5dd562d0e0abf27",
+    "semantic_hash": ""
+  },
+  "tests/test_repo.py": {
+    "mtime": 1797138055.2153077,
+    "seen": 1798321666.6170883,
+    "ast_hash": "1148786482301273544e1da548b988ed",
+    "semantic_hash": ""
+  },
+  "tests/test_reviews.py": {
+    "mtime": 1797138055.2153077,
+    "seen": 1798321666.61709,
+    "ast_hash": "11adcf8a76783063cd6b7e0a3505c408",
+    "semantic_hash": ""
+  },
+  "tests/test_sweep.py": {
+    "mtime": 1797138055.2153077,
+    "seen": 1798321666.6170921,
+    "ast_hash": "e72e89d6fef056fe03efaa30ec2f9c7f",
+    "semantic_hash": ""
+  },
+  ".claude/agents/fonzi-cuts.md": {
+    "mtime": 1797175241.7292826,
+    "seen": 1798321666.6170938,
+    "ast_hash": "7f446653b71c2a2008cf85b6fcfff33f",
+    "semantic_hash": ""
+  },
+  ".claude/agents/fonzi-director.md": {
+    "mtime": 1797690414.608693,
+    "seen": 1798321666.6170957,
+    "ast_hash": "2da160ae6ec9290213db7e52d79876b7",
+    "semantic_hash": ""
+  },
+  ".claude/agents/fonzi-multicam.md": {
+    "mtime": 1797138059.3187094,
+    "seen": 1798321666.6170974,
+    "ast_hash": "ede4ef5089072c453e6db889f4b4951d",
+    "semantic_hash": ""
+  },
+  ".claude/agents/fonzi-qa.md": {
+    "mtime": 1797175241.730175,
+    "seen": 1798321666.6170993,
+    "ast_hash": "674fcc975e2fb7ddd844dd28d1803e28",
+    "semantic_hash": ""
+  },
+  ".claude/agents/fonzi-storyboard.md": {
+    "mtime": 1797138059.3187094,
+    "seen": 1798321666.617101,
+    "ast_hash": "1c646fdf4e95f0152610c901f6f54817",
+    "semantic_hash": ""
+  },
+  ".claude/agents/fonzi-text-visuals.md": {
+    "mtime": 1797777583.011151,
+    "seen": 1798321666.617103,
+    "ast_hash": "7bbb2bb650251a5f0a99b0bb1e3809c7",
+    "semantic_hash": ""
+  },
+  ".claude/agents/fonzi-vfx-worker.md": {
+    "mtime": 1797138059.3187094,
+    "seen": 1798321666.617105,
+    "ast_hash": "0f2b4c6fc1cd24e5a6abc8edba6648a9",
+    "semantic_hash": ""
+  },
+  ".claude/agents/higgsfield-prompt.md": {
+    "mtime": 1798296643.8082335,
+    "seen": 1798321666.6171064,
+    "ast_hash": "ffb831c218c23152b2bc0954bbaa9a90",
+    "semantic_hash": ""
+  },
+  ".claude/skills/fonzi-edit/SKILL.md": {
+    "mtime": 1797138059.319863,
+    "seen": 1798321666.617108,
+    "ast_hash": "9f419b67b74a113dfb2f2004c36ffa36",
+    "semantic_hash": ""
+  },
+  ".claude/skills/reanimate/SKILL.md": {
+    "mtime": 1797647111.9788115,
+    "seen": 1798321666.61711,
+    "ast_hash": "35a448a8466c7d2e0cfcf651603645b6",
+    "semantic_hash": ""
+  },
+  ".claude/skills/reanimate/references/analysis.md": {
+    "mtime": 1797647111.9788842,
+    "seen": 1798321666.6171122,
+    "ast_hash": "a8767a7b15da7b07b25adf16533676ab",
+    "semantic_hash": ""
+  },
+  ".claude/skills/reanimate/references/capture.md": {
+    "mtime": 1797647111.9789035,
+    "seen": 1798321666.6171138,
+    "ast_hash": "0817e991fa83800a26868bb8e249885e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/reanimate/references/implementation.md": {
+    "mtime": 1797647111.9789178,
+    "seen": 1798321666.6171157,
+    "ast_hash": "0bc72df4917bef5b53320502ba0fc6b5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/reanimate/references/verify.md": {
+    "mtime": 1797647111.9789305,
+    "seen": 1798321666.6171174,
+    "ast_hash": "6c1065d0cf0c8ce250555be82247c42f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/reanimate/references/webgl.md": {
+    "mtime": 1797647111.9789414,
+    "seen": 1798321666.617119,
+    "ast_hash": "3ad8152c27fdcf6c81214afa52010868",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1797138055.2132406,
+    "seen": 1798321666.6171207,
+    "ast_hash": "e5d9717b117b89f96daeddf5d02157c9",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/CLAUDE.md": {
+    "mtime": 1797138059.3199384,
+    "seen": 1798321666.6171227,
+    "ast_hash": "dfe5fa7939121e96d61b54077cc9ab84",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/HANDOVER.md": {
+    "mtime": 1798321661.7638884,
+    "seen": 1798321666.6171248,
+    "ast_hash": "88cbc8749b358250bb1a2d6770f3062d",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/MOVE_TO_NEW_ACCOUNT.md": {
+    "mtime": 1797138059.3199384,
+    "seen": 1798321666.617127,
+    "ast_hash": "dfc11e73ca1b0f7a3a7d7ae411499a2a",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/README.md": {
+    "mtime": 1797138059.3199384,
+    "seen": 1798321666.6171284,
+    "ast_hash": "23f5abfd7df3d8ebb6b049970d0228ab",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/brand/fonts/RubikDirt-OFL.txt": {
+    "mtime": 1797138059.3203688,
+    "seen": 1798321666.6171303,
+    "ast_hash": "f9b99845cdeecf00d4b0ec579a7dce5e",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/docs/TOOLS.md": {
+    "mtime": 1797138059.3346798,
+    "seen": 1798321666.617132,
+    "ast_hash": "96f9c14e2da267c5ad51347ed5d45439",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/docs/capcut_effects_library.md": {
+    "mtime": 1797138059.3393846,
+    "seen": 1798321666.6171339,
+    "ast_hash": "a32c1e0c10d35e647607345314641cb3",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/docs/effects/flash_cut.md": {
+    "mtime": 1797138059.3393846,
+    "seen": 1798321666.6171355,
+    "ast_hash": "27c8c5e02c0317feaca32707842934dc",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/docs/effects/hook_effects.md": {
+    "mtime": 1797138059.3396084,
+    "seen": 1798321666.6171377,
+    "ast_hash": "8ca915fbeac8430fd6a1a88101283499",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/docs/effects/relight.md": {
+    "mtime": 1797138059.3396084,
+    "seen": 1798321666.6171389,
+    "ast_hash": "b7f5ff13447b6499695fd7f5f86a4134",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/docs/effects/xray_hit.md": {
+    "mtime": 1797138059.3396084,
+    "seen": 1798321666.6171408,
+    "ast_hash": "85bfdd813ed41f95ce7fdcbf15951273",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/docs/hyperframes.md": {
+    "mtime": 1797138059.3396084,
+    "seen": 1798321666.6171427,
+    "ast_hash": "f0402d5d3630b2cdc3da20433d769a4b",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/docs/multicam_shot_library.md": {
+    "mtime": 1797138059.3396084,
+    "seen": 1798321666.6171448,
+    "ast_hash": "9b17b5b6b8b1fcf9e57d341235f897f5",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/err_m4.txt": {
+    "mtime": 1797138059.3396084,
+    "seen": 1798321666.6171467,
+    "ast_hash": "2dcb50fe94ac93ea897b7a52e79998b0",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/output/multicam_shots_log.md": {
+    "mtime": 1798315843.7711873,
+    "seen": 1798321666.6171486,
+    "ast_hash": "c26f7481affe363bea951ddb80cce696",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/remotion/public/fonts/OFL-AbrilFatface.txt": {
+    "mtime": 1797138059.58668,
+    "seen": 1798321666.6171508,
+    "ast_hash": "01a6a3e5cdb1764f26e8b5b80e326f2a",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/remotion/public/fonts/OFL-Anton.txt": {
+    "mtime": 1797138059.58668,
+    "seen": 1798321666.6171527,
+    "ast_hash": "59b951ad0c99321d6229fb3cb1c3c89d",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/remotion/public/fonts/OFL-Montserrat.txt": {
+    "mtime": 1797138059.58668,
+    "seen": 1798321666.6171546,
+    "ast_hash": "2fdec60339ef243dcaca42a0c7bce717",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/requirements.txt": {
+    "mtime": 1797138059.5906527,
+    "seen": 1798321666.6171565,
+    "ast_hash": "b847ca713a580e77cac0dc8aa95d9f05",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/songs/README.md": {
+    "mtime": 1797138059.608873,
+    "seen": 1798321666.6171587,
+    "ast_hash": "d1ced29e8c2f5bcddf719190b6e2a188",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/GRADE_AND_TRANSITIONS.md": {
+    "mtime": 1797138059.608873,
+    "seen": 1798321666.6171608,
+    "ast_hash": "7b11ca906a8893b337e097801544678c",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/SETUP_PROMPT.md": {
+    "mtime": 1797138059.608946,
+    "seen": 1798321666.6171625,
+    "ast_hash": "bf7e38a70df2c8145ba115629e7c8e63",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/SOUND-LIBRARY.md": {
+    "mtime": 1797138059.608946,
+    "seen": 1798321666.6171646,
+    "ast_hash": "89a55728593ddc3af374ff1d7b7c3afe",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/STYLE.md": {
+    "mtime": 1797777583.0249689,
+    "seen": 1798321666.6171665,
+    "ast_hash": "f7c296d1d308bc309115414bfb12b118",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round7/README.md": {
+    "mtime": 1797138059.608946,
+    "seen": 1798321666.6171687,
+    "ast_hash": "0896f9a1866327324e1ae935511adb84",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/round8/README.md": {
+    "mtime": 1797138059.6095827,
+    "seen": 1798321666.6171706,
+    "ast_hash": "a2a75edc798968219e22e1c2fa5675fc",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/style-lab/style-lab.html": {
+    "mtime": 1797138059.6101084,
+    "seen": 1798321666.6171727,
+    "ast_hash": "dee1b6f38c3f662c34ce35d3de490c61",
+    "semantic_hash": ""
+  },
+  "replica-architect/SKILL.md": {
+    "mtime": 1797138055.2132406,
+    "seen": 1798321666.6171746,
+    "ast_hash": "68b9b40ecc837f79cd8a1f9f55bb69e9",
+    "semantic_hash": ""
+  },
+  "replica-architect/architecture.md": {
+    "mtime": 1797138055.2135613,
+    "seen": 1798321666.6171765,
+    "ast_hash": "0da9e8d3bb2bcfaaca00da1d7652b3f8",
+    "semantic_hash": ""
+  },
+  "replica-backend/SKILL.md": {
+    "mtime": 1797138055.2135613,
+    "seen": 1798321666.6171787,
+    "ast_hash": "6cf582652afdfa7a4d93be9c0b678acc",
+    "semantic_hash": ""
+  },
+  "replica-brand/SKILL.md": {
+    "mtime": 1797138055.2135613,
+    "seen": 1798321666.6171806,
+    "ast_hash": "52f8859b2bd72803f0f22f6504ceb5d2",
+    "semantic_hash": ""
+  },
+  "replica-build/SKILL.md": {
+    "mtime": 1797138055.2137914,
+    "seen": 1798321666.6171827,
+    "ast_hash": "5ff1211352611a1b0ca4261bbf802914",
+    "semantic_hash": ""
+  },
+  "replica-deploy/SKILL.md": {
+    "mtime": 1797138055.2137914,
+    "seen": 1798321666.6171844,
+    "ast_hash": "68ca163f75008916d771db003e9e9d2f",
+    "semantic_hash": ""
+  },
+  "replica-deploy/preflight.md": {
+    "mtime": 1797138055.214,
+    "seen": 1798321666.6171865,
+    "ast_hash": "e08376a3e4b2137083d9cac67e5213d8",
+    "semantic_hash": ""
+  },
+  "replica-design/SKILL.md": {
+    "mtime": 1797138055.214,
+    "seen": 1798321666.6171887,
+    "ast_hash": "6cb2089c8fef9f8ff7cfdb437beb4335",
+    "semantic_hash": ""
+  },
+  "replica-diff/SKILL.md": {
+    "mtime": 1797138055.2141464,
+    "seen": 1798321666.6171904,
+    "ast_hash": "4388136945068abb2403b78f646f1ff4",
+    "semantic_hash": ""
+  },
+  "replica-entrepreneur/SKILL.md": {
+    "mtime": 1797138055.2143273,
+    "seen": 1798321666.6171925,
+    "ast_hash": "f8991e2948128c6b7747c5a54984c763",
+    "semantic_hash": ""
+  },
+  "replica-launch/SKILL.md": {
+    "mtime": 1797138055.2146063,
+    "seen": 1798321666.6171944,
+    "ast_hash": "45df2bb5bc5cea98a442026a8ff9f948",
+    "semantic_hash": ""
+  },
+  "replica-recon/SKILL.md": {
+    "mtime": 1797138055.2148244,
+    "seen": 1798321666.617199,
+    "ast_hash": "6d9392e82e61935f37ac1bb95ef909c5",
+    "semantic_hash": ""
+  },
+  "replica-recon/recon-map.md": {
+    "mtime": 1797138055.215,
+    "seen": 1798321666.617201,
+    "ast_hash": "d23e672474a29ec1ea49ec43ddfff8b5",
+    "semantic_hash": ""
+  },
+  "replica-test/SKILL.md": {
+    "mtime": 1797138055.215,
+    "seen": 1798321666.617203,
+    "ast_hash": "c9a62a0d332c47e75f43f0b30a4a8af1",
+    "semantic_hash": ""
+  },
+  "replica-test/bug-report.md": {
+    "mtime": 1797138055.2151608,
+    "seen": 1798321666.6172078,
+    "ast_hash": "96a2f82bee687b61cdcab4cae30f3b74",
+    "semantic_hash": ""
+  },
+  "replica-test/test-plan.md": {
+    "mtime": 1797138055.2151608,
+    "seen": 1798321666.6172097,
+    "ast_hash": "63d7dea8bd03011a3cd8b62c78e0c762",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/brand/fonzi_logo.png": {
+    "mtime": 1797138059.33068,
+    "seen": 1798321666.6172116,
+    "ast_hash": "f40d72240edf643f63f030b70901c39b",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/character_sheet_01.png": {
+    "mtime": 1797138059.3546798,
+    "seen": 1798321666.617214,
+    "ast_hash": "3000311b7c363d1053bdca55e08a2046",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/character_sheet_02.png": {
+    "mtime": 1797138059.3706799,
+    "seen": 1798321666.617216,
+    "ast_hash": "b98020892e81be3289a592bd859359e7",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/character_sheet_03.png": {
+    "mtime": 1797138059.37468,
+    "seen": 1798321666.6172178,
+    "ast_hash": "e8028349dbbe8c30a75196730754f4ae",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/character_sheet_04.png": {
+    "mtime": 1797138059.38668,
+    "seen": 1798321666.6172197,
+    "ast_hash": "02d5e309191e76e327e75f970ec979b5",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/character_sheet_05.png": {
+    "mtime": 1797138059.40268,
+    "seen": 1798321666.6172214,
+    "ast_hash": "790b9f4c5c41b01aafc00b2be8b422f8",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/character_sheet_06.png": {
+    "mtime": 1797138059.41868,
+    "seen": 1798321666.6172235,
+    "ast_hash": "8d5bb56d8ea499982e811eead7886fee",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/character_sheet_07.png": {
+    "mtime": 1797138059.4266798,
+    "seen": 1798321666.6172254,
+    "ast_hash": "1b6756176c6ce45bc1e8ee91aceca6dc",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/character_sheet_08.png": {
+    "mtime": 1797138059.43868,
+    "seen": 1798321666.6172273,
+    "ast_hash": "f155521706ceb17eee26e1170244ae15",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/character_sheet_09.png": {
+    "mtime": 1797138059.45468,
+    "seen": 1798321666.617229,
+    "ast_hash": "58cb5fabfba85222da56bdfca4188ed5",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/expressions_01.png": {
+    "mtime": 1797138059.4626799,
+    "seen": 1798321666.617231,
+    "ast_hash": "dabe35893f5320dbc01b1124e14c07db",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/expressions_02.png": {
+    "mtime": 1797138059.46668,
+    "seen": 1798321666.6172326,
+    "ast_hash": "559e28fd8a47af51fdbd64389e26c410",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/expressions_03.png": {
+    "mtime": 1797138059.47068,
+    "seen": 1798321666.617235,
+    "ast_hash": "ad398c21c425667d7d688a1da85e7781",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/expressions_04.png": {
+    "mtime": 1797138059.47068,
+    "seen": 1798321666.6172369,
+    "ast_hash": "87b630011fa902715590cbef54feccf6",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/pose_sheet_01.png": {
+    "mtime": 1797138059.48668,
+    "seen": 1798321666.6172385,
+    "ast_hash": "024d48f7484951455e8c0987c6fb0333",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/pose_sheet_02.png": {
+    "mtime": 1797138059.49068,
+    "seen": 1798321666.6172404,
+    "ast_hash": "50ad1827568b10dc1d9c89887f2a2eb4",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/pose_sheet_03.png": {
+    "mtime": 1797138059.5026798,
+    "seen": 1798321666.6172423,
+    "ast_hash": "1ca2099fb56fb45c833fc097b9690fe6",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/pose_sheet_04.png": {
+    "mtime": 1797138059.51068,
+    "seen": 1798321666.6172447,
+    "ast_hash": "d34d35475af789b0d56dc28c3b81666c",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/pose_sheet_05.png": {
+    "mtime": 1797138059.5186799,
+    "seen": 1798321666.6172464,
+    "ast_hash": "ae2170d3fe4589833e475fcdb35c9434",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/pose_sheet_06.png": {
+    "mtime": 1797138059.52668,
+    "seen": 1798321666.6172483,
+    "ast_hash": "d3c70db5339cded965d80d4535cea806",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/pose_sheet_07.png": {
+    "mtime": 1797138059.5386798,
+    "seen": 1798321666.61725,
+    "ast_hash": "f8820c861a172875b77422273645e751",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/pose_sheet_08.png": {
+    "mtime": 1797138059.54668,
+    "seen": 1798321666.6172526,
+    "ast_hash": "ceffa529737d54b24c42fca1eeaccd22",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/pose_sheet_09.png": {
+    "mtime": 1797138059.55068,
+    "seen": 1798321666.6172547,
+    "ast_hash": "80fb20b27f2bd301641f92626d04ec8d",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/pose_sheet_10.png": {
+    "mtime": 1797138059.55868,
+    "seen": 1798321666.6172564,
+    "ast_hash": "8cc7a9ccf44effea39d65b5d9f98754c",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/pose_sheet_11.png": {
+    "mtime": 1797138059.56268,
+    "seen": 1798321666.617258,
+    "ast_hash": "c61cc3d91b82b44ff57537913e491322",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/tattoo_left_arm_angles.png": {
+    "mtime": 1797138059.56668,
+    "seen": 1798321666.6172597,
+    "ast_hash": "236b254c0697f6ed931daf78e12d3ba5",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/tattoo_left_arm_forearm_wrist.png": {
+    "mtime": 1797138059.57068,
+    "seen": 1798321666.6172616,
+    "ast_hash": "d3491c8c4069fcdd0215f9b30714a00c",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/tattoo_left_arm_high_low.png": {
+    "mtime": 1797138059.57068,
+    "seen": 1798321666.6172636,
+    "ast_hash": "9314573a08faf63bc6457a74d42863eb",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/tattoo_left_arm_master.jpg": {
+    "mtime": 1797138059.5746799,
+    "seen": 1798321666.6172655,
+    "ast_hash": "cb998e722c67145d50a745108cbce3d8",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/tattoo_left_arm_shoulder_elbow.png": {
+    "mtime": 1797138059.57868,
+    "seen": 1798321666.6172671,
+    "ast_hash": "880cb7076047090045fb76765a93f1d9",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/references/tattoo_left_arm_sleeve.jpg": {
+    "mtime": 1797138059.57868,
+    "seen": 1798321666.617269,
+    "ast_hash": "cb998e722c67145d50a745108cbce3d8",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/sfx/click.wav": {
+    "mtime": 1797138059.5911882,
+    "seen": 1798321666.6172707,
+    "ast_hash": "5f6d8a8aaaa9a0d2a250e2be83e20e76",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/sfx/crackle.wav": {
+    "mtime": 1797138059.5952532,
+    "seen": 1798321666.6172726,
+    "ast_hash": "b00dcdfd94082a53f06747db24fc84c2",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/sfx/impact.wav": {
+    "mtime": 1797138059.5952532,
+    "seen": 1798321666.6172743,
+    "ast_hash": "57f2ff10333d41b444424c0517b62deb",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/sfx/library/cinematic-impact-boom-87a019.mp3": {
+    "mtime": 1797138059.5952532,
+    "seen": 1798321666.6172764,
+    "ast_hash": "c86154b0b59f65ccbc1c45aa512c7ef5",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/sfx/library/clean-rising-whoosh-cfcadc.mp3": {
+    "mtime": 1797138059.5971394,
+    "seen": 1798321666.6172786,
+    "ast_hash": "b330d9f2a916345584b39140e03fb8bf",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/sfx/library/crisp-bubble-pop-bfc161.mp3": {
+    "mtime": 1797138059.5971394,
+    "seen": 1798321666.6172802,
+    "ast_hash": "676e2f73c724be43452e4105c340e0e3",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/sfx/library/deep-stamp-slam-871f62.mp3": {
+    "mtime": 1797138059.5971394,
+    "seen": 1798321666.6172817,
+    "ast_hash": "dade774e33fbef91da1b8eec382852c1",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/sfx/library/fast-cinematic-whoosh-2f2139.mp3": {
+    "mtime": 1797138059.5971394,
+    "seen": 1798321666.6172838,
+    "ast_hash": "e21205db52516e5d71f913b3848a8d30",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/sfx/library/fast-zoom-whoosh-663019.mp3": {
+    "mtime": 1797138059.5971394,
+    "seen": 1798321666.6172857,
+    "ast_hash": "43edcee564491cd19f53b52f6861fe4a",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/sfx/library/fonzi/cutout_hit.wav": {
+    "mtime": 1797138059.5971394,
+    "seen": 1798321666.6172874,
+    "ast_hash": "3d33de85ea8f4175a6c2fcd2bf967a05",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/sfx/library/fonzi/intro_impact.wav": {
+    "mtime": 1797138059.5991027,
+    "seen": 1798321666.6172895,
+    "ast_hash": "a69fc6c4a50a6b33adfc10fa9386b17d",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/sfx/library/fonzi/intro_whoosh.wav": {
+    "mtime": 1797138059.5991027,
+    "seen": 1798321666.6172912,
+    "ast_hash": "08e3c8a329b7a81dec131e69b1dbbff1",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/sfx/library/fonzi/logo_click.wav": {
+    "mtime": 1797138059.5991027,
+    "seen": 1798321666.6172931,
+    "ast_hash": "29223987467f3a0296e84ed2358c01d5",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/sfx/library/fonzi/logo_crackle.wav": {
+    "mtime": 1797138059.5991027,
+    "seen": 1798321666.617295,
+    "ast_hash": "8cb3edb432a2d094fb980caf857cdae1",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/sfx/library/fonzi/popup_pop.wav": {
+    "mtime": 1797138059.5991027,
+    "seen": 1798321666.6172967,
+    "ast_hash": "d80046e422aa4d058eb52547fa263e28",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/sfx/library/fonzi/riser.wav": {
+    "mtime": 1797138059.5991027,
+    "seen": 1798321666.6172988,
+    "ast_hash": "fd901373d69526c7ddaebca0a40114d2",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/sfx/library/fonzi/title_whoosh.wav": {
+    "mtime": 1797138059.5991027,
+    "seen": 1798321666.6173007,
+    "ast_hash": "311231918ffa0933ac282a3c4ec0cb9c",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/sfx/library/fonzi/zoom_whoosh.wav": {
+    "mtime": 1797138059.60268,
+    "seen": 1798321666.6173024,
+    "ast_hash": "825461e24393fd6e931aedb18d5432f5",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/sfx/library/rising-tension-riser-d69608.mp3": {
+    "mtime": 1797138059.60268,
+    "seen": 1798321666.6173046,
+    "ast_hash": "3ef43a71035829acefe0bd8e54cf4680",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/sfx/library/single-dry-tick-388dbc.mp3": {
+    "mtime": 1797138059.60268,
+    "seen": 1798321666.6173067,
+    "ast_hash": "a872e77b3865462a580a214a6b2e3257",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/sfx/library/vinyl-crackle-room-tone-e9bacc.mp3": {
+    "mtime": 1797138059.60268,
+    "seen": 1798321666.6173084,
+    "ast_hash": "011d8be8c5dd40ddaa2323278f28e2f9",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/sfx/pop.wav": {
+    "mtime": 1797138059.60268,
+    "seen": 1798321666.6173103,
+    "ast_hash": "036e320941cea1640f3d76dc564edd09",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/sfx/riser.wav": {
+    "mtime": 1797138059.60268,
+    "seen": 1798321666.617312,
+    "ast_hash": "2311be5ff15f575924bb6d6912ed5f55",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/sfx/whoosh.wav": {
+    "mtime": 1797138059.60268,
+    "seen": 1798321666.6173139,
+    "ast_hash": "2494dadab7f3bf500d97a14d34c9a2cc",
+    "semantic_hash": ""
+  },
+  "fonzi-gym-video-editor/remotion/package-lock.json": {
+    "mtime": 1797647373.2557402,
+    "seen": 1798321666.6173155,
+    "ast_hash": "1478f3abfbb5f7c0432c45fa15280f82",
+    "semantic_hash": ""
+  }
+}
