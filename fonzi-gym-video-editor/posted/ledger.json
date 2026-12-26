@@ -675,6 +675,32 @@
       "posted_at": "2026-12-21 22:46:02",
       "reel": {},
       "handed_to_alfonso": "exports/2026-12-21_day-five.mp4"
+    },
+    {
+      "sha256": "1b9fdecc2b40b6b37b750c9d03b3d73be9c5ac23e58d64051a43d7b9d2ce6390",
+      "source_sha256": "80d13e991e9b4095700b2926c61f227dbf0345ebf653a51e51c7c08253d9e454",
+      "fingerprint": [
+        "0000014100000000",
+        "35f56e66622b606e",
+        "cc55aacc69e96a33",
+        "36556e666271706e",
+        "35d56a666271786e",
+        "36b4c3c66a73706e",
+        "36b09951b8ea7039",
+        "36343961c0e0f01d",
+        "66b4a161c0e0703d",
+        "1eb5f5c1e9e80066",
+        "5d1572f8f16b0066",
+        "aca4e0c0e1e10020",
+        "aef460c1f9600066",
+        "034e4263460e282e",
+        "034e4e4f660c282e",
+        "03464e4f460c282e"
+      ],
+      "title": "Push Day",
+      "posted_at": "2026-12-26 17:07:18",
+      "reel": {},
+      "handed_to_alfonso": "exports/2026-12-26_push-day.mp4"
     }
   ]
 }
