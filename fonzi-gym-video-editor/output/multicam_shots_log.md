@@ -15,4 +15,4 @@
 | 2026-12-26 15:23 | input/icloud_02brMemW_b1.mov | 13.40s: #13 Straight down from the ceiling (bird's eye), 39.50s: #82 Chest, 62.00s: #32 Directly behind you, 80.60s: #43 Long lens from across the room, background squeezed flat |
 | 2026-12-26 15:25 | input/icloud_02brMemW_b1.mov | 13.40s: #13 Straight down from the ceiling (bird's eye), 39.50s: #82 Chest, 62.00s: #32 Directly behind you, 80.60s: #43 Long lens from across the room |
 | 2026-12-26 17:31 | input/pull_mix_b2.mp4 | 22.00s: #26 Front, angled from the left, 41.93s: #13 Straight down from the ceiling (bird's eye), 68.87s: #10 Close-up of your hands on the grip, 80.50s: #89 Silhouette against bright light |
-| 2026-12-26 20:15 | input/legs_mix_b3.mp4 | 17.27s: #13 Straight down from the ceiling (bird's eye), 38.13s: #29 Right side profile, 61.47s: #77 Quads, 79.50s: #63 Floor level next to the plates |
+| 2026-12-26 20:10 | input/legs_mix_b3.mp4 | 17.27s: #13 Straight down from the ceiling (bird's eye), 38.13s: #29 Right side profile, 61.47s: #77 Quads, 79.50s: #63 Floor level next to the plates |
