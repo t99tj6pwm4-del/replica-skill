@@ -70,3 +70,5 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 ## UPDATE 2026-12-26 (video 3 "Leg Day" STARTED)
 - Song songs/alfonso_music_095grCzi.mp3 (day 3, album 095grCzikjgkHHHT6hxy6oq0g, 162.7 s). Source input/legs_mix_b3.mp4 (100.8 s) = P 701.5-727.5 @0 | P 568.2-590 @26 | P 343.5-369.5 @47.8 | T 48-75 @73.8. Storyboard agent running. Round 9: pop / ticks / zoom, drips wet.
 - V5 Full body must now avoid P 701.5-727.5 and P 568.2-590 (its split squat becomes P 590-608).
+- Leg raw had 60 fps light strobing (split squat, a bit on the RDL). New scripts/deflicker.py (local [1 2 1] time average, not a colour grade); input/legs_mix_b3.mp4 is now the deflickered file (`deflicker.py in out 26.0-47.8 73.8-100.8`, ~90 s). Check flicker on any slow-mo of these raws.
+- Leg storyboard done (89.4 s: Split Squat, DB RDL, Leg Press, Seated Calf Raise); being revised for uneven slow-mo on the RDL and cuts on still frames, then re-cut. Kling clips for #13 #29 #77 approved (/tmp/kc/L1-3.mp4); #63 calf raise being retried.
