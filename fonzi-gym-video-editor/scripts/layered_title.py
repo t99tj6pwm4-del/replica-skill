@@ -104,25 +104,37 @@ def smooth_masks(masks: list, radius: int = 3, hold: bool = False) -> list:
     return out
 
 
-def drop_specks(mask: Image.Image, behind: Image.Image, min_px: int = 2500) -> Image.Image:
+def drop_specks(masks: list, behinds: list, min_px: int = 2500) -> list:
     """Bits of the back word that peek out in small fragments (mask edge noise around a fast fist / arm) are
-    hidden: a letter shows cleanly or not at all, no stray letter specks."""
+    hidden: a letter shows cleanly or not at all, no stray letter specks. Decided once per piece for the whole
+    title (pieces are followed through time): a piece that is ever min_px big stays wherever it is visible, one that
+    never is stays hidden. Deciding frame by frame made letters blink (QA fail, Leg Day 2026-12-26)."""
     try:
         from scipy import ndimage
     except ImportError:
-        return mask
-    m = np.array(mask)
-    vis = (np.array(behind)[:, :, 3] > 0) & (m < 128)
-    lab, n = ndimage.label(vis)
+        return masks
+    alpha = [np.array(b)[:, :, 3] > 0 for b in behinds]
+    ys, xs = np.where(np.logical_or.reduce(alpha))
+    if not len(ys):
+        return masks
+    box = np.s_[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
+    ms = [np.array(m) for m in masks]
+    lab, n = ndimage.label(np.stack([a[box] & (m[box] < 128) for a, m in zip(alpha, ms)]), np.ones((3, 3, 3)))
     if not n:
-        return mask
-    sizes = np.bincount(lab.ravel())
-    small = np.isin(lab, [i for i in range(1, n + 1) if sizes[i] < min_px])
-    if not small.any():
-        return mask
-    small = ndimage.binary_dilation(small, iterations=3) & (np.array(behind)[:, :, 3] > 0)   # no thin letter rim left
-    m = np.where(small, 255, m).astype(np.uint8)
-    return Image.fromarray(m, "L")
+        return masks
+    big = np.zeros(n + 1, bool)
+    for f in lab:
+        big |= np.bincount(f.ravel(), minlength=n + 1) >= min_px
+    big[0] = True
+    out = []
+    for f, a, m in zip(lab, alpha, ms):
+        small = ~big[f]
+        if small.any():
+            small = ndimage.binary_dilation(small, iterations=3) & a[box] & (f == 0) | small   # no thin letter rim left
+            m = m.copy()
+            m[box] = np.where(small, 255, m[box])
+        out.append(Image.fromarray(m.astype(np.uint8), "L"))
+    return out
 
 
 def title_cfg() -> dict:
@@ -325,6 +337,8 @@ def build(base: Path, out: Path, at: float, dur: float, first: str, last: str, i
     # the text_look once per word (shadow + 2 white glows + sharp white), then moved with the virtual camera
     look = TL.stack if TL.enabled() else (lambda l: l)            # gold look: flat letters, as shipped
     behind_l, front_l, line_l = look(behind0), look(front0), look(line0)
+    if not skip_cut:
+        masks = drop_specks(masks, [depth_move(behind0, y1, k / n, back_push, -drift) for k in range(len(frames))])
     for k, f in enumerate(frames):
         img = Image.open(f).convert("RGBA")
         t = k / n
@@ -333,7 +347,7 @@ def build(base: Path, out: Path, at: float, dur: float, first: str, last: str, i
         front = depth_move(front_l, y2, t, front_push, drift)         # front words drift down, grow more
         line = depth_move(line_l, yi, t, front_push, drift)
         if not skip_cut:
-            mask = drop_specks(masks[k], behind)
+            mask = masks[k]
             person = img.copy()
             person.putalpha(mask)
         if front_only and variant:   # round 9 (kept 2026-12-19): "pop" = words land on beats, "line" = accent line on beat 2

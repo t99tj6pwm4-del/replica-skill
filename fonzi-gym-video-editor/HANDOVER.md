@@ -76,3 +76,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - Leg multicam done and checked. Blocks around 71 s in the calf raise are in the original raw (2-3 frames), accepted; standing calf AI shot accepted. WO-01..04 written; running WO-01.
 - Leg WO-01, WO-02 done and checked; WO-03 titles running (READ ONLY props). Then WO-04, sync titles to storyboard, render, QA.
 - Leg WO-03 (all layered) + WO-04 done, titles synced, final render started (log /tmp/kc/render_leg.log). Next: QA, ship, then video 4 Arms when the day 4 song arrives.
+- Leg QA FAIL (first render): blinking letter pieces in SPLIT and ROMANIAN; drop_specks in layered_title.py now decides once per piece over the whole title (test running, /tmp/kc/tt.log). Then re-render, QA again.
