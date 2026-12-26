@@ -52,5 +52,5 @@ One video may mix raws: join the needed ranges into one source file first (pipel
 Dots: DONE. config progress.position=left: vertical column at the left edge (x 21-46, centred y 800). Hide windows now only for hook, end card, or his face / very bright picture at x 10-60, y 660-940.
 
 ## UPDATE 2026-12-26 (video 1 "Push" STARTED)
-Song songs/alfonso_music_0d6gogju.mp3 (day 1, album 0d6gogjuMdkk_V8TBt4Ao3btA). Raw symlink input/icloud_02brMemW_b1.mov, job.json reuse_raw true. Storyboard agent running. Round 9: pop / ticks / zoom, drips slow. Songs for videos 2-5 not received yet.
+Song songs/alfonso_music_0d6gogju.mp3 (day 1, album 0d6gogjuMdkk_V8TBt4Ao3btA). Raw symlink input/icloud_02brMemW_b1.mov, job.json reuse_raw true. Storyboard agent running. Round 9: pop / ticks / zoom, drips slow. Day 2 song (video 2 Pull): songs/alfonso_music_051bK-RO.mp3 (album 051bK-ROVBV-A43UxgdFL605w). Songs for videos 3-5 not received yet. P 376-486 is a rope CABLE UPRIGHT ROW, not a pushdown: Push uses 417.5-434.8; the rest is free for videos 4-5. Used ranges: posted/batch_2026-12-26_ranges.json.
 Remotion still tests: pass textLook AND endCard in the props, or the demo defaults (end card at 9.5 s, legacy look) hide things.

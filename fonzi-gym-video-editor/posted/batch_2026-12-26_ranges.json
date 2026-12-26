@@ -1,0 +1,33 @@
+{
+ "raw": "input/icloud_02brMemW.mov (P), input/icloud_06f6kTAE.mp4 (T), input/icloud_0f8CCKF4.mov (G)",
+ "videos": [
+  {
+   "day": 1,
+   "title": "Push Day",
+   "raw": "P",
+   "ranges": [
+    [
+     190.3,
+     195.932
+    ],
+    [
+     3.35,
+     31.45
+    ],
+    [
+     238.9,
+     261.428
+    ],
+    [
+     195.932,
+     213.9
+    ],
+    [
+     417.5,
+     434.8
+    ]
+   ],
+   "status": "in progress"
+  }
+ ]
+}
