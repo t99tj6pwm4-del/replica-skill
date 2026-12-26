@@ -78,3 +78,5 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - Leg WO-03 (all layered) + WO-04 done, titles synced, final render started (log /tmp/kc/render_leg.log). Next: QA, ship, then video 4 Arms when the day 4 song arrives.
 - Leg QA FAIL (first render): blinking letter pieces in SPLIT and ROMANIAN; drop_specks in layered_title.py now decides once per piece over the whole title (test running, /tmp/kc/tt.log). Then re-render, QA again.
 - Title blink fix verified on all 54 frames of SPLIT and ROMANIAN. Second Leg render running (log /tmp/kc/render_leg2.log), then QA again, then ship. Quick title test without full re-encode: /tmp/kc/seg_test.py <n>.
+- Leg QA FAIL no. 2: ROMANIAN N blinked 25.267-25.567 (black arm on black, mask flips) and SPLIT P/L broken 5.86-6.1. Fixed by trimming: SPLIT at 6.122 dur 1.542, ROMANIAN dur 1.4 (every frame viewed zoomed). Third render running (/tmp/kc/render_leg3.log), then QA, ship.
+- Lesson for WO-03: view every title frame ZOOMED on the visible letter parts (small sheets hide blinks); trim the title window to the clean part.
