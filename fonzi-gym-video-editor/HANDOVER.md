@@ -91,3 +91,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - P 491-530 is a seated DB shoulder press (only his shirt visible), not a curl: not used. Round 9: line / number / whip, drips slow.
 - Arm Day storyboard + cuts done (90.13 s; lifts 5.633/31.4/60.933/78.733/87.633; re-cut only with --no-motion). Kling batch sent for #91 @13.59, #13 @37.02, #80 @53.889, #27 @73.571 (do NOT resubmit; list with show_generations). Next: multicam, WO-01..04 (view titles ZOOMED), render, QA, ship.
 - Arm Day: four Kling angles approved (/tmp/kc/k/1b,2,3b,4.mp4, also output/flow_pack/returned), multicam build running, text plan running. Next: WO-01..04 one at a time.
+- Arm Day multicam done (/tmp/kc/mc.md5), text plan done. Decisions: keep AI clips; Outside Curl counter 1 per beat; SEATED may be front_only line if 3 positions fail. WO-01 running.
