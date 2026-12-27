@@ -105,3 +105,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 ## UPDATE 2026-12-27 (video 5 "Full Body" STARTED, last of the batch)
 - Song songs/alfonso_music_06c4m3dm.mp3 (day 5, album 06c4m3dmNwWyErmU-Ba8dft8A, 185.2 s). Source input/body_mix_b5.mp4 (105.15 s, 60 fps, silent) = P 72-98 @0 (rope face pull) | P 589.75-608.9 @26 (split squat) | P 465.3-486.6 @45.15 (rope upright row) | P 726.9-746.4 @66.45 (leg press, plates only) | P 43.5-55.8 @85.95 (face pull, spare/hook) | P 647.5-654.4 @98.25 (seated curl, spare); deflickered 0-26, 26-45 twice, 86-105. Unfiltered: /tmp/kc/body_mix_orig.mp4.
 - Pull Day used P 56.55-62.36. Next: storyboard. Round 9 pop / ticks / zoom, drips heavy.
+- Full Body storyboard done (91.06 s; Rope Upright Row, Leg Press, Rope Face Pull, Bulgarian Split Squat, Seated Curl; 136.18 bpm). Cuts running, then Kling #53 #39 #13 #88.
