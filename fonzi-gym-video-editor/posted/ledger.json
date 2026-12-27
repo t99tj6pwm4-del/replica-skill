@@ -753,6 +753,32 @@
       "posted_at": "2026-12-26 22:38:48",
       "reel": {},
       "handed_to_alfonso": "exports/2026-12-26_leg-day.mp4"
+    },
+    {
+      "sha256": "c48183d0a9337e825fb0090806bb6750f17a78c1322bff8203d751034dfd579a",
+      "source_sha256": "041efd4dcd05373a901c54bd175cf32fdab72985be8f2ca1fe15b1456334f35e",
+      "fingerprint": [
+        "00002d2900000000",
+        "1f0be6367079c8c0",
+        "6b4c4d6979796969",
+        "1f0fe73878d8c240",
+        "1f6ff32460b03060",
+        "1f06f36860b03060",
+        "9fb989c5b17978c0",
+        "8f9c8585f1f660c0",
+        "3331dcd82506304e",
+        "1cb9d85da400384e",
+        "3131bc5c9930380e",
+        "fd6b6b5ab0687838",
+        "ff7c78daece47060",
+        "002e26de96530b21",
+        "ff6b6b13702818d8",
+        "fb76768420b0f060"
+      ],
+      "title": "Arm Day",
+      "posted_at": "2026-12-27 04:41:40",
+      "reel": {},
+      "handed_to_alfonso": "exports/2026-12-27_arm-day.mp4"
     }
   ]
 }

@@ -96,3 +96,8 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - Arm Day WO-03 done: SEATED/STANDING/OUTSIDE layered, BAR PUSHDOWN front_only line (255/485/605) because of a ragged cable clip; synced to storyboard. WO-04 running, then render.
 - Arm Day WO-04 done; ARM DAY letters were unreadable over his black shirt, so the hook (0-5.633) was swapped by hand: arm close-up raw 6.92-9.74 at 0.5x, zoom 1.55 easing out (script /tmp/kc/hk/hook.py), spliced by stream copy at the 5.633 keyframe; tail frame-identical. Do NOT re-cut. force_gain 1.3. Raw 32.62-38.24 of the mix (P 648.1-653.7) is unused again. Final render running (/tmp/kc/render_arm.log), then QA, ship.
 - Arm render killed twice by OUT OF MEMORY (cut-out model ~13 GB of 16 GB + title frames). layered_title.py now frees the model before the frame work; test running (/tmp/kc/seg4.log, prints peak GB), then render again, QA, ship. rc=137 in a render = OOM.
+
+## UPDATE 2026-12-27 (Arm Day SHIPPED, video 4 of 5)
+- exports/*_arm-day.mp4 + .txt, QA PASS first run, sent to Alfonso.
+- Next step: WAIT for the day 5 song, then video 5 Full Body: P 727.5-750 leg press, P 72-92 rope pull, P 590-608 split squat, P 448-486 rope upright row, spare P 647.5-654 seated curl front. The curl close-up P 614-630 is now used. Round 9 next: pop / ticks / zoom, drips heavy. Look at the clips closely before naming lifts.
+- Before the intro: check letters are not over black clothes (Arm Day hook had to be swapped).
