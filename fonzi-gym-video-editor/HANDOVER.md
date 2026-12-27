@@ -93,3 +93,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - Arm Day: four Kling angles approved (/tmp/kc/k/1b,2,3b,4.mp4, also output/flow_pack/returned), multicam build running, text plan running. Next: WO-01..04 one at a time.
 - Arm Day multicam done (/tmp/kc/mc.md5), text plan done. Decisions: keep AI clips; Outside Curl counter 1 per beat; SEATED may be front_only line if 3 positions fail. WO-01 running.
 - Arm Day WO-01, WO-02 done and viewed (good). WO-03 titles running (must view every frame zoomed). Then sync titles to storyboard, WO-04, render, QA, ship.
+- Arm Day WO-03 done: SEATED/STANDING/OUTSIDE layered, BAR PUSHDOWN front_only line (255/485/605) because of a ragged cable clip; synced to storyboard. WO-04 running, then render.
