@@ -85,3 +85,7 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - exports/2026-12-26_leg-day.mp4 + .txt, QA PASS on the third render, sent to Alfonso. Ranges saved in posted/batch_2026-12-26_ranges.json.
 - Next step: WAIT for the day 4 song, then video 4 Arms (round9 line / number / whip, drips slow; clip plan above), then day 5 Full Body.
 - Push and Pull were rendered with the old frame-by-frame drop_specks: not checked frame by frame for blinking letters.
+
+## UPDATE 2026-12-27 (video 4 "Arm Day" STARTED)
+- Song songs/alfonso_music_0931SqX3.mp3 (day 4, album 0931SqX3oybPk5VqwkEUQoe0g, 182.8 s). Source input/arms_mix_b4.mp4 (97.6 s, 60 fps, silent) = P 615.5-654.5 @0 | T 173.2-199.8 @39 | G 1.0-33.0 @65.6, being deflickered (0-65.55 once, 0-39 twice); unfiltered copy /tmp/kc/arms_mix_orig.mp4.
+- P 491-530 is a seated DB shoulder press (only his shirt visible), not a curl: not used. Round 9: line / number / whip, drips slow.
