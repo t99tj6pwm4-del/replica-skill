@@ -117,3 +117,9 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - Full Body QA 1: only fail = missing output/cut_list.md (written by hand now with real reasons; 3 cuts really still: 19.833, 24.233, 26.433). QA re-deciding. If PASS: ship. Next batches: --no-motion skips cut_list.md, write it at the cuts step.
 - Full Body QA 2: FAIL only on cut 19.833; fixed in storyboard (row_b src_out 63.724, row_c src_in 64.95 -> cut at 20.233). Re-running cut + multicam (/tmp/kc/fix5.sh), then compare lift times, render_final.py, QA, ship. First render kept at /tmp/kc/final_v1.mp4.
 - Full Body cut moved to 20.233, multicam rebuilt, SECOND RENDER running (/tmp/kc/render_body2.log); then QA (cut 20.233 + whole-file sanity), ship.
+
+## UPDATE 2026-12-27 (Full Body SHIPPED, BATCH OF 5 COMPLETE)
+- exports/*_full-body.mp4 + .txt, QA PASS on the second render, sent to Alfonso. Push, Pull, Leg, Arm, Full Body all shipped.
+- Next step: nothing running. Wait for Alfonso. Raws on disk are nearly used up (see posted/batch_2026-12-26_ranges.json and batch_0f8C_ranges.json): a new batch needs new raw footage.
+- Lessons: --no-motion skips output/cut_list.md (QA fails without it: write it at the cuts step, with real reasons); motion comes before beat (rule 6). Kling cannot do an upright row reliably. The #13 clip came out as a back view, not a real top-down.
+- Round 9 next: line / number / whip, drips wet.

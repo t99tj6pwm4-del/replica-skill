@@ -779,6 +779,32 @@
       "posted_at": "2026-12-27 04:41:40",
       "reel": {},
       "handed_to_alfonso": "exports/2026-12-27_arm-day.mp4"
+    },
+    {
+      "sha256": "57296dd924b2afa6f953a9086e9f754b4f576cb215d2b9616d26b607f042410a",
+      "source_sha256": "fe7b3dba0f7884bf499ea67a918cdfc74d8cf55d26fd878f74ba6f1d6ecfd7c9",
+      "fingerprint": [
+        "0000000b70000000",
+        "0386c7cf4e0c2e2e",
+        "86b2968e8e9696aa",
+        "0386ce4f0e0c282e",
+        "261ab83175f5910b",
+        "136f67c2f48889c6",
+        "9550340c1c705352",
+        "955434140e0e5978",
+        "95541c1e870e5270",
+        "9554340616605372",
+        "28a8ca8e0e1e18b8",
+        "c243696907af8699",
+        "42e26030742c0cf1",
+        "c1e1636947e78689",
+        "39b96c7c551d0830",
+        "3939ac6c9b1a0822"
+      ],
+      "title": "Full Body",
+      "posted_at": "2026-12-27 18:38:20",
+      "reel": {},
+      "handed_to_alfonso": "exports/2026-12-27_full-body.mp4"
     }
   ]
 }
