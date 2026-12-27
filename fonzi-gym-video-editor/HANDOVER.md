@@ -89,3 +89,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 ## UPDATE 2026-12-27 (video 4 "Arm Day" STARTED)
 - Song songs/alfonso_music_0931SqX3.mp3 (day 4, album 0931SqX3oybPk5VqwkEUQoe0g, 182.8 s). Source input/arms_mix_b4.mp4 (97.6 s, 60 fps, silent) = P 615.5-654.5 @0 | T 173.2-199.8 @39 | G 1.0-33.0 @65.6, being deflickered (0-65.55 once, 0-39 twice); unfiltered copy /tmp/kc/arms_mix_orig.mp4.
 - P 491-530 is a seated DB shoulder press (only his shirt visible), not a curl: not used. Round 9: line / number / whip, drips slow.
+- Arm Day storyboard + cuts done (90.13 s; lifts 5.633/31.4/60.933/78.733/87.633; re-cut only with --no-motion). Kling batch sent for #91 @13.59, #13 @37.02, #80 @53.889, #27 @73.571 (do NOT resubmit; list with show_generations). Next: multicam, WO-01..04 (view titles ZOOMED), render, QA, ship.
