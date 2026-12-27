@@ -114,3 +114,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - Full Body WO-03 DONE and synced to storyboard (all layered, SPLIT SQUAT hold_mask). WO-04 checks running, then: nohup python3 scripts/render_final.py > /tmp/kc/render_body.log, QA, ship.
 - Full Body WO-04 PASS; final render RUNNING (/tmp/kc/render_body.log). Then text_visuals done, QA agent, ship.
 - Full Body RENDERED OK (output/final_edit.mp4 91.067 s). QA agent running, then ship.
+- Full Body QA 1: only fail = missing output/cut_list.md (written by hand now with real reasons; 3 cuts really still: 19.833, 24.233, 26.433). QA re-deciding. If PASS: ship. Next batches: --no-motion skips cut_list.md, write it at the cuts step.
