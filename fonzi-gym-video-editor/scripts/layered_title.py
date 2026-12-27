@@ -25,6 +25,7 @@ Picture only: the audio is copied untouched.
 """
 from __future__ import annotations
 
+import gc
 import json
 import shutil
 import sys
@@ -104,16 +105,16 @@ def smooth_masks(masks: list, radius: int = 3, hold: bool = False) -> list:
     return out
 
 
-def drop_specks(masks: list, behinds: list, min_px: int = 2500) -> list:
+def drop_specks(masks: list, alpha: list, min_px: int = 2500) -> list:
     """Bits of the back word that peek out in small fragments (mask edge noise around a fast fist / arm) are
     hidden: a letter shows cleanly or not at all, no stray letter specks. Decided once per piece for the whole
     title (pieces are followed through time): a piece that is ever min_px big stays wherever it is visible, one that
-    never is stays hidden. Deciding frame by frame made letters blink (QA fail, Leg Day 2026-12-26)."""
+    never is stays hidden. Deciding frame by frame made letters blink (QA fail, Leg Day 2026-12-26).
+    alpha = the back word per frame as bool arrays."""
     try:
         from scipy import ndimage
     except ImportError:
         return masks
-    alpha = [np.array(b)[:, :, 3] > 0 for b in behinds]
     ys, xs = np.where(np.logical_or.reduce(alpha))
     if not len(ys):
         return masks
@@ -307,6 +308,8 @@ def build(base: Path, out: Path, at: float, dur: float, first: str, last: str, i
     back_push, front_push = (float(par.get("back_push", 0.03)), float(par.get("front_push", 0.05))) if on else (0, 0)
     drift = float(par.get("drift_px", 12)) if on else 0.0
     raws = None if skip_cut else raw_masks(session, model, frames)
+    session = None        # the cut-out model holds ~13 GB: free it before the frame work (OOM kill 2026-12-27)
+    gc.collect()
     y1, y2, yi = (0, 0, 0) if skip_cut else layout(raws[0])
     ys = ys or {}   # optional fixed line positions (pixels from the top), e.g. for a chest-up shot
     y1, yi, y2 = int(ys.get("first_y") or y1), int(ys.get("intro_y") or yi), int(ys.get("last_y") or y2)
@@ -332,13 +335,15 @@ def build(base: Path, out: Path, at: float, dur: float, first: str, last: str, i
             bt1, bt2 = at + 0.02, at + 0.02 + min(step, dur * 0.3)
     covered = []
     masks = None if skip_cut else smooth_masks(raws, hold=hold_mask)
+    raws = None
     n = max(1, len(frames) - 1)
     behind0, front0, line0 = behind, front, line
     # the text_look once per word (shadow + 2 white glows + sharp white), then moved with the virtual camera
     look = TL.stack if TL.enabled() else (lambda l: l)            # gold look: flat letters, as shipped
     behind_l, front_l, line_l = look(behind0), look(front0), look(line0)
     if not skip_cut:
-        masks = drop_specks(masks, [depth_move(behind0, y1, k / n, back_push, -drift) for k in range(len(frames))])
+        masks = drop_specks(masks, [np.array(depth_move(behind0, y1, k / n, back_push, -drift).getchannel("A")) > 0
+                                    for k in range(len(frames))])
     for k, f in enumerate(frames):
         img = Image.open(f).convert("RGBA")
         t = k / n

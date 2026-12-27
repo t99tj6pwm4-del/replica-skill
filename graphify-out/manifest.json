@@ -120,21 +120,21 @@
     "semantic_hash": ""
   },
   "fonzi-gym-video-editor/posted/batch_2026-12-26_ranges.json": {
-    "mtime": 1798311290.8471403,
-    "seen": 1798321666.6169062,
-    "ast_hash": "7a673de8938f4f161707367c0bf3478e",
+    "mtime": 1798324737.9881485,
+    "seen": 1798344695.545847,
+    "ast_hash": "ee63c455e94dae65ebfc7201e77ecdd3",
     "semantic_hash": ""
   },
   "fonzi-gym-video-editor/posted/ledger.json": {
-    "mtime": 1798311290.7288227,
-    "seen": 1798321666.616908,
-    "ast_hash": "e17bda5d70d062563ca199676fbb5783",
+    "mtime": 1798324728.578334,
+    "seen": 1798344695.5458488,
+    "ast_hash": "f8fd9b135a229591a1101556a8334948",
     "semantic_hash": ""
   },
   "fonzi-gym-video-editor/posted/style_rotation.json": {
-    "mtime": 1798320749.4342034,
-    "seen": 1798321666.6169102,
-    "ast_hash": "92354d7d3c1439014b93d137327be5d5",
+    "mtime": 1798324615.5978172,
+    "seen": 1798344695.5458505,
+    "ast_hash": "c934e3d3dc43b3a59bf4f91899f680a0",
     "semantic_hash": ""
   },
   "fonzi-gym-video-editor/remotion/package.json": {
@@ -354,9 +354,9 @@
     "semantic_hash": ""
   },
   "fonzi-gym-video-editor/scripts/layered_title.py": {
-    "mtime": 1798320949.0694027,
-    "seen": 1798321666.616983,
-    "ast_hash": "e5a6426a2a216cfbf52151bccbcdfd91",
+    "mtime": 1798344687.8001268,
+    "seen": 1798344695.5458946,
+    "ast_hash": "874876572bab1fd97f2d673a3c23123f",
     "semantic_hash": ""
   },
   "fonzi-gym-video-editor/scripts/library_sfx.py": {
@@ -804,9 +804,9 @@
     "semantic_hash": ""
   },
   "fonzi-gym-video-editor/HANDOVER.md": {
-    "mtime": 1798321661.7638884,
-    "seen": 1798321666.6171248,
-    "ast_hash": "88cbc8749b358250bb1a2d6770f3062d",
+    "mtime": 1798344692.3918993,
+    "seen": 1798344695.545986,
+    "ast_hash": "0c4c6cd54ae85baa349b4a1c3fcc6f1b",
     "semantic_hash": ""
   },
   "fonzi-gym-video-editor/MOVE_TO_NEW_ACCOUNT.md": {
@@ -882,9 +882,9 @@
     "semantic_hash": ""
   },
   "fonzi-gym-video-editor/output/multicam_shots_log.md": {
-    "mtime": 1798315843.7711873,
-    "seen": 1798321666.6171486,
-    "ast_hash": "c26f7481affe363bea951ddb80cce696",
+    "mtime": 1798340152.7469597,
+    "seen": 1798344695.546002,
+    "ast_hash": "ba298acf2e5b33a24c37cdcf4c0df6bb",
     "semantic_hash": ""
   },
   "fonzi-gym-video-editor/remotion/public/fonts/OFL-AbrilFatface.txt": {
