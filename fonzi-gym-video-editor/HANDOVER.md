@@ -111,3 +111,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - Full Body angles FINAL: angle_1 = /tmp/kc/k5/1d.mp4 (first take up to chest, slowed 2.1x, up then reversed; two redos rejected, no more credits on it), 2-4 as is. multicam_generate running (/tmp/kc/mc5.log); text plan agent running. Next: WO-01..04 one at a time, then render.
 - Full Body multicam DONE; text plan DONE (output/visuals/). WO-01 (face map) running, then WO-02 props, WO-03 titles, WO-04 checks, then render_final.py alone.
 - Full Body WO-01/02 DONE (props backup /tmp/kc/props_b5_good.json; do not rebuild). WO-03 titles running; curl title must end by 83.713. Then sync titles.json into storyboard exercise_titles, WO-04, render.
+- Full Body WO-03 DONE and synced to storyboard (all layered, SPLIT SQUAT hold_mask). WO-04 checks running, then: nohup python3 scripts/render_final.py > /tmp/kc/render_body.log, QA, ship.
