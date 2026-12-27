@@ -101,3 +101,7 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - exports/*_arm-day.mp4 + .txt, QA PASS first run, sent to Alfonso.
 - Next step: WAIT for the day 5 song, then video 5 Full Body: P 727.5-750 leg press, P 72-92 rope pull, P 590-608 split squat, P 448-486 rope upright row, spare P 647.5-654 seated curl front. The curl close-up P 614-630 is now used. Round 9 next: pop / ticks / zoom, drips heavy. Look at the clips closely before naming lifts.
 - Before the intro: check letters are not over black clothes (Arm Day hook had to be swapped).
+
+## UPDATE 2026-12-27 (video 5 "Full Body" STARTED, last of the batch)
+- Song songs/alfonso_music_06c4m3dm.mp3 (day 5, album 06c4m3dmNwWyErmU-Ba8dft8A, 185.2 s). Source input/body_mix_b5.mp4 (105.15 s, 60 fps, silent) = P 72-98 @0 (rope face pull) | P 589.75-608.9 @26 (split squat) | P 465.3-486.6 @45.15 (rope upright row) | P 726.9-746.4 @66.45 (leg press, plates only) | P 43.5-55.8 @85.95 (face pull, spare/hook) | P 647.5-654.4 @98.25 (seated curl, spare); deflickered 0-26, 26-45 twice, 86-105. Unfiltered: /tmp/kc/body_mix_orig.mp4.
+- Pull Day used P 56.55-62.36. Next: storyboard. Round 9 pop / ticks / zoom, drips heavy.
