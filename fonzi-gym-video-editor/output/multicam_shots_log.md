@@ -18,3 +18,4 @@
 | 2026-12-26 20:10 | input/legs_mix_b3.mp4 | 17.27s: #13 Straight down from the ceiling (bird's eye), 38.13s: #29 Right side profile, 61.47s: #77 Quads, 79.50s: #63 Floor level next to the plates |
 | 2026-12-27 02:55 | input/arms_mix_b4.mp4 | 13.60s: #91 Low hero shot with the ceiling lights above you, 37.03s: #13 Straight down from the ceiling (bird's eye), 53.90s: #80 Biceps, 73.57s: #27 Front, angled from the right |
 | 2026-12-27 16:33 | input/body_mix_b5.mp4 | 12.33s: #53 Through the rack or cables, with equipment in front, 28.63s: #39 High, angled from the left, 48.90s: #13 Straight down from the ceiling (bird's eye), 68.73s: #88 Knees at the bottom of the squat |
+| 2027-01-01 05:47 | input/c1_back.mp4 | 15.63s: #13 Straight down from the ceiling (bird's eye), 32.53s: #79 Back and lats, from behind, 52.53s: #28 Left side profile, 65.83s: #5 Waist up |
