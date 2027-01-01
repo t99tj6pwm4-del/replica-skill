@@ -1,1 +1,41 @@
-{"raw": "input/icloud_07bVJ3q2.mov (G7)", "send": "all 5 together at the end", "videos": []}
+{
+ "raw": "input/icloud_07bVJ3q2.mov (G7)",
+ "send": "all 5 together at the end",
+ "videos": [
+  {
+   "day": 1,
+   "title": "Back Day",
+   "ranges_G7": [
+    [
+     89.01,
+     102.6
+    ],
+    [
+     104.42,
+     121.89
+    ],
+    [
+     241.07,
+     248.74
+    ],
+    [
+     306.82,
+     322.9
+    ],
+    [
+     327.03,
+     336.64
+    ],
+    [
+     340.42,
+     345.1
+    ],
+    [
+     388.97,
+     392.7
+    ]
+   ],
+   "status": "QA passed, exported, not sent yet"
+  }
+ ]
+}

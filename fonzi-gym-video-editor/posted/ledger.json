@@ -805,6 +805,32 @@
       "posted_at": "2026-12-27 18:38:20",
       "reel": {},
       "handed_to_alfonso": "exports/2026-12-27_full-body.mp4"
+    },
+    {
+      "sha256": "decd2ec56f4ed6b6a11f17ac2eb9ff5796bfa1d755501426807b0f6e69c1bb4f",
+      "source_sha256": "05e11968a5a50979cd7a08a20b2c5ff3ccbfe563671a0b7c0b2bffc5cecd56f6",
+      "fingerprint": [
+        "0000447520000000",
+        "1edf1b18d9d53674",
+        "1e5f1f9b5bd59474",
+        "1e1f1d9b52d594f4",
+        "1e1f1f1e99f53474",
+        "2c6570f2b4feec72",
+        "3571f060f4fee072",
+        "3279f963f4dee872",
+        "3169dbe0e47eec72",
+        "393d59c15171313e",
+        "3779d9e3646ee472",
+        "0fcbcf5cb8badad0",
+        "07869ecee3e1e0e8",
+        "034d4913726cce8b",
+        "03454d8972f3c898",
+        "071919127268ce9a"
+      ],
+      "title": "Back Day",
+      "posted_at": "2027-01-01 07:37:48",
+      "reel": {},
+      "handed_to_alfonso": "exports/2027-01-01_back-day.mp4"
     }
   ]
 }
