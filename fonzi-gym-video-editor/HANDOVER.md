@@ -230,3 +230,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - V4 FULL SEND: QA PASS, exported. HOLD.
 - V5 WO-03 DONE, titles + force_gain 2.0 in storyboard; masks backup /tmp/kc/v5/mask_bak. V2 render running, then fr.sh 5 (queued).
 - V2 FINAL RENDER DONE; QA running. V5 render running.
+- V2 LEG BURN: QA PASS, exported. HOLD. Note for user: AI angles are 24 fps clips in a 30 fps video (slight judder, all videos). Left: V5 render -> QA -> ship -> send all five.
