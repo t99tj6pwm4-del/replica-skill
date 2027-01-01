@@ -207,3 +207,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - V3 WO-01/02 DONE. Next V3 WO-03 after V1 WO-03 (one cut-out at a time).
 - RepCounter ticks bug fixed in Overlay.tsx (flex inside Glow); V4 WO-01/02 DONE, ticks retimed by hand. V2 worker running.
 - V2 WO-01/02 DONE. Waiting: V1 WO-03 titles, then V1 render / V3 V4 V2 titles / V5 cuts.
+- V1 WO-03/04 DONE, titles copied into storyboard; FINAL RENDER running (/tmp/kc/render1.log, props backup /tmp/kc/v1/props_ok.json). No cut-out runs during a render.
