@@ -199,3 +199,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - V5 storyboard DONE (89.3 s; cross-body curl, lat pulldown, machine row, DB shoulder press, machine squat). V5 cuts running; Kling to order. Locks: /tmp/kc/CUTOUT_BUSY = no heavy jobs.
 - V5 Kling jobs 1-4: 0d8e09e7-7bdd-4688-852b-cef0967c94b8 16433e62-ab64-40f9-b6a0-e80accf6b4d6 9eb235fc-7c2f-422f-9325-2443844b6d04 c76adc03-42c7-4564-b525-cb36d72daaac -> /tmp/kc/v5; shots 13@10.9 30@30.7 48@54.4 77@82.3
 - V4 multicam DONE, text plan running. V5 angles 2-4 approved, 1 (overhead curl) being redone (fallback /tmp/kc/v5/1.mp4 cropped in).
+- V3 text plan DONE; WO-01/02 worker running.
