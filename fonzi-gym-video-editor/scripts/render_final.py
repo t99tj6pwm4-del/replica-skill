@@ -214,7 +214,7 @@ def main():
     # Round 9 beat transition at lift changes (Alfonso 2026-12-19, kept whip pan / zoom blur, rotated per video; config
     # round9.transition = rotation | whip | zoom | off). Picture only, 6 frames per join; written to beat_transitions.json for QA.
     import beat_transition
-    bt_base = WORK / "beat_tr_base.mp4"
+    bt_base, before_bt = WORK / "beat_tr_base.mp4", cut
     bt = beat_transition.apply(cut, bt_base)
     if bt:
         save_json(WORK / "beat_transitions.json", bt)
@@ -276,7 +276,7 @@ def main():
     import layered_title as _lt
     if _lt.exercise_plans():
         ex_base = WORK / "exercise_base.mp4"
-        infos = _lt.build_exercise_titles(cut, ex_base)
+        infos = _lt.build_exercise_titles(cut, ex_base, clean=before_bt, touched=[j["frames"] for j in bt["joins"]] if bt else [])
         for i in infos:
             where = "in front, no word behind" if i.get("front_only") else "behind"
             print(f"exercise title: {i['first']} ({where}) / {i['last']} (in front) at {i['at']:.2f}s for {i['dur']:.2f}s")

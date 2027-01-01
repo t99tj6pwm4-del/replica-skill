@@ -1,7 +1,7 @@
 # Graph Report - replica-skill  (2027-01-01)
 
 ## Corpus Check
-- 171 files · ~215,435 words
+- 171 files · ~215,668 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 18 file(s) not represented in the graph (top: (none) 10, .ttf 4, .lock 1)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `81dac61d`
+- Built from commit: `018deaac`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -808,16 +808,16 @@ Nodes (7): Cut on motion (Alfonso, 2026-11-23, Director standing answer 26), eve
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `video_text()` connect `style_fx.py` to `Fonzi style (Style Lab)`, `fonzi-vfx-worker.md`, `numpy`, `fonzi-qa.md`, `subprocess`, `fonzi-storyboard.md`, `fonzi-text-visuals.md`?**
-  _High betweenness centrality (0.023) - this node is a cross-community bridge._
+  _High betweenness centrality (0.022) - this node is a cross-community bridge._
 - **What connects `DO_NOT_TRACK`, `HYPERFRAMES_NO_TELEMETRY` to the rest of the system?**
   _2 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `motion_cuts.py` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
-- **Why does `die()` connect `die` to `effects.py`, `common.py`, `load_json`, `motion_cuts.py`, `re`, `analyze_video.py`, `layered_title.py`, `grade_video.py`, `multicam_prompt.py`, `shutil`, `save_json`, `save_json`, `shot_library.py`, `cut_video.py`?**
-  _High betweenness centrality (0.013) - this node is a cross-community bridge._
+- **Why does `load_json()` connect `load_json` to `effects.py`, `common.py`, `motion_cuts.py`, `re`, `layered_title.py`, `grade_video.py`, `die`, `multicam_prompt.py`, `shutil`, `save_json`, `json`, `save_json`, `cut_video.py`?**
+  _High betweenness centrality (0.020) - this node is a cross-community bridge._
 - **Should `text_look.py` be split into smaller, more focused modules?**
   _Cohesion score 0.06334841628959276 - nodes in this community are weakly interconnected._
-- **Why does `load_json()` connect `load_json` to `effects.py`, `common.py`, `motion_cuts.py`, `re`, `layered_title.py`, `grade_video.py`, `die`, `multicam_prompt.py`, `shutil`, `save_json`, `json`, `save_json`, `cut_video.py`?**
-  _High betweenness centrality (0.012) - this node is a cross-community bridge._
+- **Why does `die()` connect `die` to `effects.py`, `common.py`, `load_json`, `motion_cuts.py`, `re`, `analyze_video.py`, `layered_title.py`, `grade_video.py`, `multicam_prompt.py`, `shutil`, `save_json`, `save_json`, `shot_library.py`, `cut_video.py`?**
+  _High betweenness centrality (0.010) - this node is a cross-community bridge._
 - **Should `re` be split into smaller, more focused modules?**
   _Cohesion score 0.07676767676767676 - nodes in this community are weakly interconnected._

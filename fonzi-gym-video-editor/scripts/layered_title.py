@@ -438,8 +438,11 @@ def exercise_plans() -> list[dict]:
     return sorted(out, key=lambda x: x["at"])
 
 
-def build_exercise_titles(base: Path, out: Path) -> list[dict]:
-    """Bake every per-exercise layered title into the picture, one after the other. Audio untouched."""
+def build_exercise_titles(base: Path, out: Path, clean: Path | None = None, touched: list | None = None) -> list[dict]:
+    """Bake every per-exercise layered title into the picture, one after the other. Audio untouched.
+    clean (optional): the same picture before the beat transitions, touched = their [first, last] frames. A title whose
+    window holds no touched frame reads its frames from `clean`, so cut-outs made earlier on that file are found in
+    mask_cache again (the transition pass re-encodes the video, which changed every frame's bytes: 4 min per title)."""
     plans = exercise_plans()
     if not plans:
         return []
@@ -451,8 +454,10 @@ def build_exercise_titles(base: Path, out: Path) -> list[dict]:
     r9 = round9_style.pick("title") if any(p.get("front_only") for p in plans) else None   # Alfonso 2026-12-19: rotate
     for n, p in enumerate(plans, 1):
         nxt = WORK / f"exercise_title_{n}.mp4"
+        k0, k1 = int(round(p["at"] * FPS)), int(round((p["at"] + p["dur"]) * FPS))
+        free = clean is not None and not any(a <= k1 and b >= k0 for a, b in touched or [])
         info = build(cur, nxt, p["at"], p["dur"], p["first"], p["last"], p["intro"], p["ys"], tag=f"_ex{n}",
-                     hold_mask=p["hold_mask"], front_only=p.get("front_only", False), src=base,
+                     hold_mask=p["hold_mask"], front_only=p.get("front_only", False), src=clean if free else base,
                      width_frac=p.get("width_frac"), variant=r9)
         infos.append(info)
         if cur != base:

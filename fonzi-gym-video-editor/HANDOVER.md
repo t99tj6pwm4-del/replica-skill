@@ -210,3 +210,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - V1 WO-03/04 DONE, titles copied into storyboard; FINAL RENDER running (/tmp/kc/render1.log, props backup /tmp/kc/v1/props_ok.json). No cut-out runs during a render.
 - V5 cuts DONE+approved (89.3 s; 6/10 by tool, others measured moving, see cut_list.md; never rerun cut_video.py). multicam 5 running.
 - V5 multicam starts by itself once the V1 render is past its title stage (render may rebuild a cut-out: ~13 GB, so nothing heavy beside it before that).
+- V5 multicam DONE, V5 text plan running. render_final.py now reuses title cut-outs (reads title frames from the picture before the beat transition): saves ~4 min per title.
