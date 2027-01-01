@@ -226,3 +226,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - V4 QA FAIL (only: slow-mo corner shading hit the 0.5 dark limit at 20.0 s). Fixed in Overlay.tsx (0.5 -> 0.45); V4 RE-RENDER queued (fr.sh 4) after V2 titles. V5 WO-03 titles worker queued behind. Then fr.sh 2, fr.sh 5, QA again for V4. Accepted: AI-3 in V4 only shows hands holding the bar.
 - V2 WO-03 DONE, titles + force_gain 1.7 in storyboard; masks backup /tmp/kc/v2/mask_bak. V4 re-render running; then V5 titles; then fr.sh 2.
 - V2 render queued: starts when output_v5/visuals/titles.json exists and locks are free.
+- V4 RE-RENDER DONE (no-box check ok); QA re-check running. V5 titles worker next.
