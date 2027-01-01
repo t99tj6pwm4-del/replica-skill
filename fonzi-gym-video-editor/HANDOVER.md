@@ -123,3 +123,9 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - Next step: nothing running. Wait for Alfonso. Raws on disk are nearly used up (see posted/batch_2026-12-26_ranges.json and batch_0f8C_ranges.json): a new batch needs new raw footage.
 - Lessons: --no-motion skips output/cut_list.md (QA fails without it: write it at the cuts step, with real reasons); motion comes before beat (rule 6). Kling cannot do an upright row reliably. The #13 clip came out as a back view, not a real top-down.
 - Round 9 next: line / number / whip, drips wet.
+
+## UPDATE 2027-01-01 (NEW BATCH OF 5 STARTED)
+- Alfonso: one raw + five songs, "just give all the finished vids when they are all done" = send all 5 TOGETHER at the end, not one by one.
+- Raw album 07bVJ3q2Kw7AgfBA_2pKT0caA -> input/icloud_07bVJ3q2.mov (978200274 bytes, 720x1280).
+- Songs in order, songs/alfonso_music_<id>.mp3: 1 0eb1TL3Q, 2 01dewrpy, 3 0bepWp2n, 4 01eRX3yf, 5 07cp4l2l (via /tmp/kc/getsong.sh).
+- Next: contact sheets of the raw, clip map, five plans with no shared ranges -> posted/batch_2027-01-01_ranges.json, then videos 1-5 one after another. Round 9 starts line / number / whip, drips wet.
