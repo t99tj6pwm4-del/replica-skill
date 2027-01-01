@@ -214,3 +214,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - V5 text plan DONE; WO-01/02 worker running.
 - V1 FINAL RENDER DONE; QA running. V3 WO-03 titles worker running.
 - V1 BACK DAY: QA PASS, exported to exports/2027-01-01_back-day.mp4/.txt. HOLD: send all 5 together. Helpers: /tmp/kc/ctitles.py <out>, /tmp/kc/ship.sh <v> "<caption>", /tmp/kc/ranges.py <v> "<title>".
+- V5 WO-01/02 DONE. All graphics done; titles queue: V3 (running), V4, V2, V5.
