@@ -1,43 +1,43 @@
 #!/usr/bin/env python3
-"""Even out single frames that flash darker / brighter than both neighbours (30 fps cut version). Not a colour grade:
-only flagged frames change, each area is pulled to the average brightness of the same area one frame before and after.
-  python3 scripts/fix_flash.py in.mp4 out.mp4 5.6-25.9 70.3-86.7     # ranges in seconds; audio is copied
+"""Hold the room light steady in a locked-off shot whose exposure pumps (short brighter / darker stretches, 30 fps cut).
+Not a colour grade: the still background corners are measured in every frame and short jumps away from their own running
+median (1.5 s) are taken out; slow changes and the clip's own look stay. Only the given ranges change, audio is copied.
+  python3 scripts/fix_flash.py in.mp4 out.mp4 5.6-25.9 70.3-86.7     # one range per shot, never across a cut
 """
 import subprocess, sys
 import numpy as np
 
-W, H, FPS, GX, GY = 1080, 1920, 30, 9, 16
-LIMIT = 1.8   # % brightness off the neighbours' average
+W, H, FPS, WIN = 1080, 1920, 30, 45
+CORNERS = [(0, .16, 0, .33), (0, .16, .67, 1), (.34, .47, 0, .14)]   # y0 y1 x0 x1, places he does not reach
 
 
-def up(n, g):
-    x = np.clip((np.arange(n) + .5) * g / n - .5, 0, g - 1); lo = np.minimum(x.astype(int), g - 2); t = x - lo
-    m = np.zeros((n, g), np.float32); r = np.arange(n); m[r, lo] = 1 - t; m[r, lo + 1] += t
-    return m
+def levels(src):
+    r = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", src, "-an", "-vf", "scale=72:128:flags=area", "-pix_fmt", "yuv420p",
+                        "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
+    y = np.frombuffer(r, np.uint8).reshape(-1, 72 * 128 * 3 // 2)[:, :72 * 128].reshape(-1, 128, 72).astype(float)
+    return np.stack([y[:, int(a * 128):int(b * 128), int(c * 72):int(d * 72)].mean((1, 2)) for a, b, c, d in CORNERS], 1)
 
 
 def main(src, dst, ranges):
-    rng = [tuple(round(float(x) * FPS) for x in r.split("-")) for r in ranges]
+    L = levels(src); D = np.zeros(len(L))
+    for r in ranges:
+        a, b = (round(float(x) * FPS) for x in r.split("-")); b = min(b, len(L))
+        for i in range(a, b):
+            k = L[max(a, i - WIN // 2):min(b, i + WIN // 2 + 1)]
+            D[i] = np.median(np.median(k, 0) - L[i])
+        print(f"{r}: largest correction {np.abs(D[a:b]).max():.1f} of 255, {int((np.abs(D[a:b]) > 1).sum())} of {b - a} frames over 1")
     rd = subprocess.Popen(["ffmpeg", "-nostdin", "-v", "error", "-i", src, "-an", "-f", "rawvideo", "-pix_fmt", "yuv420p", "-"], stdout=subprocess.PIPE)
     wr = subprocess.Popen(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "yuv420p", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                           "-i", src, "-map", "0:v", "-map", "1:a?", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-c:a", "copy",
+                           "-i", src, "-map", "0:v", "-map", "1:a?", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-g", "30", "-c:a", "copy",
                            "-movflags", "+faststart", dst], stdin=subprocess.PIPE)
-    size = W * H * 3 // 2; uy, ux = up(H, GY), up(W, GX)
-    read = lambda: (lambda b: np.frombuffer(b, np.uint8) if len(b) == size else None)(rd.stdout.read(size))
-    grid = lambda f: f[:W * H].reshape(H, W).reshape(GY, H // GY, GX, W // GX).mean((1, 3)) if f is not None else None
-    prev, cur, gp, gc, i, n = None, read(), None, None, 0, 0
-    gc = grid(cur)
-    while cur is not None:
-        nxt = read(); gn = grid(nxt); out = cur.tobytes()
-        if gp is not None and gn is not None and any(a < i < b - 1 for a, b in rng):
-            t = (gp + gn) / 2; off = (gc.mean() - t.mean()) / t.mean() * 100
-            # a flash returns to the old level: the neighbours agree with each other better than with this frame
-            if abs(off) > LIMIT and abs(gp.mean() - gn.mean()) < abs(gc.mean() - t.mean()):
-                gain = uy @ np.clip((t + 2) / (gc + 2), .8, 1.25).astype(np.float32) @ ux.T
-                y = np.clip(cur[:W * H].reshape(H, W) * gain + .5, 0, 255).astype(np.uint8)
-                out = y.tobytes() + cur[W * H:].tobytes(); n += 1; print(f"{i / FPS:.2f}s {off:+.1f}%")
-        wr.stdin.write(out); prev, cur, gp, gc = cur, nxt, gc, gn; i += 1
-    wr.stdin.close(); wr.wait(); print(f"fix_flash: {n} of {i} frames evened -> {dst}")
+    v = np.arange(256, dtype=float); size = W * H * 3 // 2
+    w = np.clip((v - 16) / 16, 0, 1) * np.clip((235 - v) / 120, 0, 1)   # leave pure black and the lamps alone
+    for i in range(len(L)):
+        f = rd.stdout.read(size)
+        if abs(D[i]) > .25:
+            lut = np.clip(v + D[i] * w + .5, 0, 255).astype(np.uint8); f = lut[np.frombuffer(f[:W * H], np.uint8)].tobytes() + f[W * H:]
+        wr.stdin.write(f)
+    wr.stdin.close(); wr.wait(); print(f"fix_flash: {len(L)} frames -> {dst}")
 
 
 if __name__ == "__main__":
