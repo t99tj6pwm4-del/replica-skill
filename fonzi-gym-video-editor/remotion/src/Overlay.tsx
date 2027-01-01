@@ -953,7 +953,7 @@ const FormTipCard: React.FC<{ item: FormTipPopup; brand: Brand; frames: number }
     <div
       style={{
         position: "absolute",
-        left: 108,
+        left: item.x ?? 108,
         right: 108,
         top: item.y + 36,
         transformOrigin: "50% 0%",

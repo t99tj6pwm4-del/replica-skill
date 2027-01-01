@@ -84,6 +84,7 @@ export type FormTipPopup = {
   cueEs: string; // Spanish line
   strongEs?: boolean; // opt-in: bold + dark shadow on the Spanish line (absent = unchanged)
   y: number;
+  x?: number; // opt-in left edge in px, to step off a bright area (absent = 108, unchanged)
 };
 
 export type ChecklistPopup = {
