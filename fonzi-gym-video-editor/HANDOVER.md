@@ -191,3 +191,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - V5: storyboard max only 75.8 s -> adding unused raw (candidates G7 122-131, 256-288, 572-590, 439-443). V4: pulldown slow-mo windows moved to unique frames, recut running (agent a2150672058566b12).
 - V5: input/c5_night.mp4 strobe fix was STILL RUNNING when first checked; /tmp/kc/join5.sh waits for it, builds input/c5_extra.mp4 (raw 122.15-131 machine shrug, 439.5-443 seated DB press, 881.3-887.7 side leg press) and joins both into input/c5_night2.mp4 (extras start at 93.6, 102.45, 105.95). Then revise the V5 storyboard to >= 89 s with source c5_night2.mp4.
 - V3 cuts DONE (90.8 s, 8/8 on motion); multicam_generate running for V3 (log /tmp/kc/v3/mc.log).
+- V1 WO-01/02 DONE (curl counter removed by hand); WO-03 titles worker running (agent a7cf35859e19b8bf7).
