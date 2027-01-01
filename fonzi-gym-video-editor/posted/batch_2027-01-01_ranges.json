@@ -79,6 +79,41 @@
     ]
    ],
    "status": "QA passed, exported, not sent yet"
+  },
+  {
+   "day": 4,
+   "title": "Full Send",
+   "ranges_G7": [
+    [
+     82.85,
+     87.25
+    ],
+    [
+     511.8,
+     535.4
+    ],
+    [
+     542.85,
+     551.45
+    ],
+    [
+     552.5,
+     558.6
+    ],
+    [
+     559.88,
+     564.1
+    ],
+    [
+     816.62,
+     833.42
+    ],
+    [
+     948.4,
+     955.6
+    ]
+   ],
+   "status": "QA passed, exported, not sent yet"
   }
  ]
 }

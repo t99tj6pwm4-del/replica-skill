@@ -227,3 +227,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - V2 WO-03 DONE, titles + force_gain 1.7 in storyboard; masks backup /tmp/kc/v2/mask_bak. V4 re-render running; then V5 titles; then fr.sh 2.
 - V2 render queued: starts when output_v5/visuals/titles.json exists and locks are free.
 - V4 RE-RENDER DONE (no-box check ok); QA re-check running. V5 titles worker next.
+- V4 FULL SEND: QA PASS, exported. HOLD.
