@@ -212,3 +212,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - V5 multicam starts by itself once the V1 render is past its title stage (render may rebuild a cut-out: ~13 GB, so nothing heavy beside it before that).
 - V5 multicam DONE, V5 text plan running. render_final.py now reuses title cut-outs (reads title frames from the picture before the beat transition): saves ~4 min per title.
 - V5 text plan DONE; WO-01/02 worker running.
+- V1 FINAL RENDER DONE; QA running. V3 WO-03 titles worker running.
