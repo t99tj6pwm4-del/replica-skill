@@ -435,7 +435,9 @@ const RepCounter: React.FC<{ rc: NonNullable<OverlayProps["repCounter"]> }> = ({
   const nsc = 0.7 + 0.3 * pr;
   return (
     <div style={{ position: "absolute", left: x, top: y, opacity: fade }}>
-      <Glow style={{ display: "flex", alignItems: "center", height: 200 }}>
+      {/* the flex row sits INSIDE Glow: Glow stacks a second copy for the glow, flex on Glow itself pushed it out of line */}
+      <Glow>
+        <div style={{ display: "flex", alignItems: "center", height: 200 }}>
         <div style={{ display: "flex", alignItems: "center", height: TH, gap: GAP }}>
           {Array.from({ length: w.total }).map((_u, i) => {
             const done = i < n;
@@ -449,6 +451,7 @@ const RepCounter: React.FC<{ rc: NonNullable<OverlayProps["repCounter"]> }> = ({
         </div>
         <div style={{ marginLeft: 18, fontFamily: BODY, fontWeight: 900, fontSize: base, transform: `scale(${nsc})`,
           transformOrigin: "left center", lineHeight: 1 }}>{n}</div>
+        </div>
       </Glow>
     </div>
   );
