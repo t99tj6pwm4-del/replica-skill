@@ -126,15 +126,15 @@
     "semantic_hash": ""
   },
   "fonzi-gym-video-editor/posted/ledger.json": {
-    "mtime": 1798396700.6541622,
-    "seen": 1798785058.9754982,
-    "ast_hash": "62de34348e55034aad9a4e58b026d248",
+    "mtime": 1798830686.640812,
+    "seen": 1798832568.5174987,
+    "ast_hash": "799f7b92e0ef8040a7ac285afafc8279",
     "semantic_hash": ""
   },
   "fonzi-gym-video-editor/posted/style_rotation.json": {
-    "mtime": 1798396518.0603964,
-    "seen": 1798785058.9755008,
-    "ast_hash": "91dc8e1be70acf6403da05907408eb25",
+    "mtime": 1798832087.4156997,
+    "seen": 1798832568.5175,
+    "ast_hash": "e9065ab555fdc1fbefb88a4cb511aacd",
     "semantic_hash": ""
   },
   "fonzi-gym-video-editor/remotion/package.json": {
@@ -156,9 +156,9 @@
     "semantic_hash": ""
   },
   "fonzi-gym-video-editor/remotion/src/Overlay.tsx": {
-    "mtime": 1798785704.6617327,
-    "seen": 1798785729.128666,
-    "ast_hash": "08aab6472967e4b4eb692aa1e1499057",
+    "mtime": 1798832562.113916,
+    "seen": 1798832568.5175052,
+    "ast_hash": "75dd55fa0e1e248f2c517dd06d0f3571",
     "semantic_hash": ""
   },
   "fonzi-gym-video-editor/remotion/src/OverlayLegacy.tsx": {
@@ -804,9 +804,9 @@
     "semantic_hash": ""
   },
   "fonzi-gym-video-editor/HANDOVER.md": {
-    "mtime": 1798788483.7857974,
-    "seen": 1798788485.9464812,
-    "ast_hash": "6fea5069d46de6cfbd51b74fe5b784c4",
+    "mtime": 1798832565.0825155,
+    "seen": 1798832568.5176475,
+    "ast_hash": "30c140da6443da97849f802758cc957d",
     "semantic_hash": ""
   },
   "fonzi-gym-video-editor/MOVE_TO_NEW_ACCOUNT.md": {
@@ -1386,9 +1386,9 @@
     "semantic_hash": ""
   },
   "fonzi-gym-video-editor/posted/batch_2027-01-01_ranges.json": {
-    "mtime": 1798779923.9734845,
-    "seen": 1798785058.9754894,
-    "ast_hash": "04b4266b96f7b078a49dcfb591bb69a9",
+    "mtime": 1798830686.8289905,
+    "seen": 1798832568.517496,
+    "ast_hash": "a82bca8e512fa56e59ff366a95e37fd0",
     "semantic_hash": ""
   },
   "fonzi-gym-video-editor/scripts/fix_flash.py": {

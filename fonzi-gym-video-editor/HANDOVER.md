@@ -223,3 +223,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - V3 FINAL RENDER DONE; QA running. V4 render running.
 - V3 PUSH HARD: QA PASS, exported. HOLD.
 - V4 FINAL RENDER DONE; QA running. V2 titles worker takes CUTOUT_BUSY next.
+- V4 QA FAIL (only: slow-mo corner shading hit the 0.5 dark limit at 20.0 s). Fixed in Overlay.tsx (0.5 -> 0.45); V4 RE-RENDER queued (fr.sh 4) after V2 titles. V5 WO-03 titles worker queued behind. Then fr.sh 2, fr.sh 5, QA again for V4. Accepted: AI-3 in V4 only shows hands holding the bar.

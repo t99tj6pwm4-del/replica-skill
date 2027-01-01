@@ -671,7 +671,7 @@ const EventAccent: React.FC<{ ev: TimedEvent; brand: Brand; frames: number }> = 
         <AbsoluteFill
           style={{
             background:
-              "radial-gradient(ellipse at center, rgba(0,0,0,0) 52%, rgba(0,0,0,0.5) 100%)",
+              "radial-gradient(ellipse at center, rgba(0,0,0,0) 52%, rgba(0,0,0,0.45) 100%)",
             opacity: interpolate(frame, [0, 8], [0, 1], clamp),
           }}
         />
