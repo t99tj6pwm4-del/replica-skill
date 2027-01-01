@@ -194,3 +194,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - V1 WO-01/02 DONE (curl counter removed by hand); WO-03 titles worker running (agent a7cf35859e19b8bf7).
 - V4 recut DONE (90.1 s, clean slow-mo); multicam running via /tmp/kc/mcrun.sh 4.
 - V5 source input/c5_night2.mp4 READY (strobe gone, checked). Storyboard being extended to >= 89 s (agent ad935516d318ac806).
+- V3 multicam DONE; text plan running. 
