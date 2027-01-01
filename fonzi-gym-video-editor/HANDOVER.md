@@ -222,3 +222,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - V4 render queued behind V3 (/tmp/kc/fr.sh 4).
 - V3 FINAL RENDER DONE; QA running. V4 render running.
 - V3 PUSH HARD: QA PASS, exported. HOLD.
+- V4 FINAL RENDER DONE; QA running. V2 titles worker takes CUTOUT_BUSY next.
