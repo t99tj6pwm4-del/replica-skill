@@ -137,3 +137,36 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - FINAL PLAN V1 BACK DAY input/c1_back.mp4 (built by /tmp/kc/mix.py, raw 103.15-122.05*, 306-349.5, 88.85-102.9*, 240.95-249.9, 388.5-394.5; * = strobe fixed). V2 LEG BURN 843-875, 797.4-812.9, 881.2-915.7, 925-945, hook 916-923. V3 PUSH HARD 595-631, 455-476, 481-503, seated curl 165.7-169.1, hook from fly. V4 FULL SEND 541-564, 510-535, 815-833, Smith 946-957. V5 NIGHT SHIFT 16-28*, 28.5-30.3/35.3-38.8/82.5-88.6*, 966-988, 350-388 pulldown. Strong 30 Hz strobe in all clips before 122 s: must be fixed.
 - Shot edges: 28.38 79.05 88.73 103.03 122.13 131.63 156.03 186.25 250.0 290.82 454.12 480.43 506.75 538.93 568.95 636.7 797.32 813.05 834.05 881.1 915.82 923.15 959.62 1016.2
 - V1 Back Day: job started, input/c1_back.mp4 checked (strobe gone); storyboard agent running. Mixes c2_legs, c3_push, c4_send, c5_night building, mapping in /tmp/kc/mix_rest.log.
+
+- Mix maps (mix time = raw):
+  0.000-27.800 = raw 847.0-874.8 (raw = mix +847.000)
+  27.800-43.300 = raw 797.4-812.9 (raw = mix +769.600)
+  43.300-77.800 = raw 881.2-915.7 (raw = mix +837.900)
+  77.800-98.300 = raw 925.0-945.5 (raw = mix +847.200)
+  98.300-105.350 = raw 915.95-923.0 (raw = mix +817.650)
+  frames 6321 dur 105.35 DONE
+  0.000-36.000 = raw 595.5-631.5 (raw = mix +595.500)
+  36.000-58.250 = raw 454.25-476.5 (raw = mix +418.250)
+  58.250-81.150 = raw 480.6-503.5 (raw = mix +422.350)
+  81.150-84.650 = raw 156.1-159.6 (raw = mix +74.950)
+  84.650-88.050 = raw 165.75-169.15 (raw = mix +81.100)
+  frames 5283 dur 88.05 DONE
+  0.000-23.200 = raw 541.0-564.2 (raw = mix +541.000)
+  23.200-49.000 = raw 509.8-535.6 (raw = mix +486.600)
+  49.000-67.950 = raw 815.0-833.95 (raw = mix +766.000)
+  67.950-80.450 = raw 945.5-958.0 (raw = mix +877.550)
+  80.450-86.550 = raw 82.5-88.6 (raw = mix +2.050)
+  86.550-98.050 = raw 1020.5-1032.0 (raw = mix +933.950)
+  frames 5883 dur 98.05 DONE
+  0.000-12.300 = raw 16.0-28.3 (raw = mix +16.000)
+  12.300-14.150 = raw 28.5-30.35 (raw = mix +16.200)
+  14.150-17.700 = raw 35.3-38.85 (raw = mix +21.150)
+  17.700-20.700 = raw 54.2-57.2 (raw = mix +36.500)
+  20.700-23.700 = raw 59.4-62.4 (raw = mix +38.700)
+  23.700-25.800 = raw 71.7-73.8 (raw = mix +48.000)
+  25.800-47.800 = raw 966.0-988.0 (raw = mix +940.200)
+  47.800-85.800 = raw 350.0-388.0 (raw = mix +302.200)
+  85.800-88.900 = raw 993.7-996.8 (raw = mix +907.900)
+  88.900-91.300 = raw 1000.0-1002.4 (raw = mix +911.100)
+  91.300-93.600 = raw 1004.2-1006.5 (raw = mix +912.900)
+  frames 5616 dur 93.6 DONE
