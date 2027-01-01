@@ -196,3 +196,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - V5 source input/c5_night2.mp4 READY (strobe gone, checked). Storyboard being extended to >= 89 s (agent ad935516d318ac806).
 - V3 multicam DONE; text plan running. 
 - V2 recut DONE (89.53 s, clean slow-mo); multicam queued after V4 (mcrun.sh 2).
+- V5 storyboard DONE (89.3 s; cross-body curl, lat pulldown, machine row, DB shoulder press, machine squat). V5 cuts running; Kling to order. Locks: /tmp/kc/CUTOUT_BUSY = no heavy jobs.
