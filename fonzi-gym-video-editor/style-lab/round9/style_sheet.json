@@ -1,0 +1,18 @@
+{
+ "round": "Style Lab round 9 (2026-12-19): four new ideas, 3 options each",
+ "source": "output/multicam_version.mp4 (Iron Grind, clean footage, no overlays, his song); overlay timings from output/work/overlay_props.json; face boxes output/visuals/face_map.json",
+ "look": "config.yaml text_look (A2 white glow: shadow blur 40/35%, wide glow 16/30%, tight glow 4/60%, sharp white 100%). Pure #FFFFFF, no gold, no colour, no stroke, no box. Fonts: Montserrat for everything except the intro title (Rubik Dirt).",
+ "canvas": "1080x1920, 30 fps, h264 + aac (his song, original sound silenced). Safe area y110-1500. Never any text over his face (face_map).",
+ "motion": "GSAP 3.13.0 via remotion/src/gsapFrame.ts (paused timeline sought to frame/fps). Beat grid from the song (Iron Grind 160.14 bpm, song_start 125.96).",
+ "never": [
+  "no colour grade",
+  "no gold",
+  "no stroke or outline",
+  "no box or bar behind text except the existing black 50% card behind checklist/Exercise Bar",
+  "no flash brighter than white",
+  "no shake of the footage",
+  "never over his face",
+  "no change to production code: only style-lab/round9 and output/style_lab/r9"
+ ],
+ "outputs": "output/style_lab/r9/<id>/clip.mp4 (4-6 s preview), clip.jpg (a still at the strongest frame), meta.json"
+}

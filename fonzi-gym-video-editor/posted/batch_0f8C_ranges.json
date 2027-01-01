@@ -1,0 +1,181 @@
+{
+ "raw": "input/icloud_0f8CCKF4.mov",
+ "note": "raw-time ranges (seconds) already used by each finished video of the 5-video batch of 2026-12-20; later videos must avoid them",
+ "videos": [
+  {
+   "day": 1,
+   "song": "0d0m5uNB",
+   "title": "Heavy Day",
+   "ranges": [
+    [
+     584.0,
+     589.79
+    ],
+    [
+     499.5,
+     517.05
+    ],
+    [
+     532.0,
+     551.55
+    ],
+    [
+     613.0,
+     631.55
+    ],
+    [
+     656.0,
+     672.55
+    ],
+    [
+     750.0,
+     764.55
+    ]
+   ],
+   "status": "shipped (exports/2026-12-20_heavy-day.mp4)"
+  },
+  {
+   "day": 2,
+   "song": "03aY4ZuV",
+   "title": "Grind Day",
+   "ranges": [
+    [
+     941.0,
+     946.731
+    ],
+    [
+     985.0,
+     1001.376
+    ],
+    [
+     1032.0,
+     1048.376
+    ],
+    [
+     385.0,
+     401.376
+    ],
+    [
+     1171.0,
+     1184.1
+    ],
+    [
+     1189.0,
+     1195.55
+    ],
+    [
+     1209.0,
+     1222.1
+    ]
+   ],
+   "status": "shipped (exports/2026-12-21_grind-day.mp4)"
+  },
+  {
+   "day": 3,
+   "song": "0c99MEd0",
+   "title": "All In",
+   "ranges": [
+    [
+     926.0,
+     931.36
+    ],
+    [
+     908.0,
+     925.0
+    ],
+    [
+     957.0,
+     978.25
+    ],
+    [
+     567.8,
+     583.12
+    ],
+    [
+     590.0,
+     603.71
+    ],
+    [
+     1122.3,
+     1133.02
+    ],
+    [
+     1138.5,
+     1159.33
+    ]
+   ],
+   "status": "shipped (exports/2026-12-21_all-in.mp4)"
+  },
+  {
+   "day": 4,
+   "song": "05bom6f0",
+   "title": "Day Four",
+   "ranges": [
+    [
+     1098.0,
+     1103.217
+    ],
+    [
+     358.0,
+     375.05
+    ],
+    [
+     405.0,
+     420.652
+    ],
+    [
+     821.0,
+     842.0
+    ],
+    [
+     698.0,
+     717.96
+    ],
+    [
+     34.2,
+     48.92
+    ]
+   ],
+   "status": "shipped (exports/2026-12-21_day-four.mp4)"
+  },
+  {
+   "day": 5,
+   "title": "Day Five",
+   "ranges": [
+    [
+     673.6,
+     679.138
+    ],
+    [
+     679.138,
+     690.458
+    ],
+    [
+     436.0,
+     463.73
+    ],
+    [
+     552.6,
+     563.062
+    ],
+    [
+     1086.0,
+     1097.0
+    ],
+    [
+     1104.3,
+     1116.953
+    ],
+    [
+     1223.1,
+     1234.177
+    ]
+   ],
+   "status": "shipped (exports/2026-12-21_day-five.mp4)"
+  }
+ ],
+ "raw_map": {
+  "unusable": "~60-310 s and 1275-1370 s baked reels/logo; 310-352 and 778-810 baked title cards",
+  "clean_unused": "0-60 olive tank curls (graded dark); 352-470 cable lateral raise/curl/preacher; 566-583 & 590-606 rack pulls; 700-748 & 765-775 shoulder press; 810-1275 leg machines/cable/dumbbell (sampled every 8 s only)"
+ }
+}
