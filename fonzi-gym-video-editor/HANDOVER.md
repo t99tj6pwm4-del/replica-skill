@@ -201,3 +201,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - V4 multicam DONE, text plan running. V5 angles 2-4 approved, 1 (overhead curl) being redone (fallback /tmp/kc/v5/1.mp4 cropped in).
 - V3 text plan DONE; WO-01/02 worker running.
 - V5 angles all approved in output_v5/flow_pack/returned. After V5 cuts: mcrun.sh 5 13,30,48,77 10.9-13.9,30.7-33.7,54.4-57.4,82.3-85.3 (only when no CUTOUT_BUSY).
+- V2 multicam DONE; text plan running. V1 titles may run now (MC_DONE).
