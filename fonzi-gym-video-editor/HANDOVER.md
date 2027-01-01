@@ -175,3 +175,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - PARALLEL: videos 2-5 live in output_v2..output_v5 (run every script with FONZI_OUTPUT=$PWD/output_vN). V1 stays in output/. Storyboards V2+V3 running. Renders and cut-out model strictly one at a time.
 - V1 angles approved and copied to output/flow_pack/returned (1 cropped in). Next V1: cuts report, then multicam_prompt --unfreeze --shots=13,79,28,5 --times=15.631-18.631,32.534-35.534,52.518-55.518,65.823-68.823, multicam_generate, text plan.
 - V3 storyboard DONE (90.81 s, 142.68 bpm; Cable Fly, Triceps Pushdown, Leaning Pushdown, Alternating Curl); angles 13@15.9 32@29.4 10@47.6 44@65.8.
+- V3 Kling jobs 1-4: d740d1eb-2a4f-4bd7-bb6c-574cfb3cf1a0 ece69b34-e0a6-40c6-b23e-5fdaa9946140 9089def1-71a9-4109-ac61-add040f75766 7f3d3ebd-aadd-460d-9452-b6a9ecc1233b -> /tmp/kc/v3. V3 cuts running (hook zoom eases 2.5 -> 1.0). Helpers: /tmp/kc/getk.sh <dir> n=<cdn file>.
