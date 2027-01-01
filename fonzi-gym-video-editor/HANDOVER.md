@@ -232,3 +232,7 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - V2 FINAL RENDER DONE; QA running. V5 render running.
 - V2 LEG BURN: QA PASS, exported. HOLD. Note for user: AI angles are 24 fps clips in a 30 fps video (slight judder, all videos). Left: V5 render -> QA -> ship -> send all five.
 - V5 FINAL RENDER DONE; QA running.
+
+## UPDATE 2027-01-01 (BATCH OF 5 COMPLETE, ALL SENT)
+Back Day, Leg Burn, Push Hard, Full Send, Night Shift: all QA PASS, exported to exports/2027-01-01_*, sent together. Nothing posted.
+NEXT STEP: nothing open; wait for Alfonso. Used raw ranges: posted/batch_2027-01-01_ranges.json. output_v2..v5 keep the working files (ask before deleting).

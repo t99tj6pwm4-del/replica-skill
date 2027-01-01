@@ -35,7 +35,7 @@
      392.7
     ]
    ],
-   "status": "QA passed, exported, not sent yet"
+   "status": "QA passed, exported, sent to Alfonso 2027-01-01"
   },
   {
    "day": 3,
@@ -78,7 +78,7 @@
      629.5
     ]
    ],
-   "status": "QA passed, exported, not sent yet"
+   "status": "QA passed, exported, sent to Alfonso 2027-01-01"
   },
   {
    "day": 4,
@@ -113,7 +113,7 @@
      955.6
     ]
    ],
-   "status": "QA passed, exported, not sent yet"
+   "status": "QA passed, exported, sent to Alfonso 2027-01-01"
   },
   {
    "day": 2,
@@ -148,7 +148,58 @@
      945.37
     ]
    ],
-   "status": "QA passed, exported, not sent yet"
+   "status": "QA passed, exported, sent to Alfonso 2027-01-01"
+  },
+  {
+   "day": 5,
+   "title": "Night Shift",
+   "ranges_G7": [
+    [
+     16.2,
+     19.15
+    ],
+    [
+     19.57,
+     27.55
+    ],
+    [
+     35.47,
+     38.75
+    ],
+    [
+     72.35,
+     73.67
+    ],
+    [
+     123.92,
+     130.88
+    ],
+    [
+     350.12,
+     380.55
+    ],
+    [
+     380.67,
+     384.1
+    ],
+    [
+     439.62,
+     442.9
+    ],
+    [
+     975.42,
+     987.77
+    ],
+    [
+     994.28,
+     996.1
+    ],
+    [
+     1000.48,
+     1002.29
+    ]
+   ],
+   "status": "QA passed, exported, sent to Alfonso 2027-01-01"
   }
  ]
 }

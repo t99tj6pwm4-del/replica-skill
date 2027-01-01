@@ -909,6 +909,32 @@
       "posted_at": "2027-01-01 21:44:49",
       "reel": {},
       "handed_to_alfonso": "exports/2027-01-01_leg-burn.mp4"
+    },
+    {
+      "sha256": "af5046443bcd8fd20a553ddb24605ce7b055a54f50cda4ff341ce8ad507c7e45",
+      "source_sha256": "a549d4eafe1d94ac8202a4e0017985657b4cb08094da98f939b77ffe755ee71b",
+      "fingerprint": [
+        "0000006638000000",
+        "de7f70180c5c60c0",
+        "de66648cee703030",
+        "de7e7098f8c00000",
+        "ff6b730730e85818",
+        "9696b2b0e86969f0",
+        "2d697862747ee072",
+        "3961f960f4f6e072",
+        "3170fe62f4f6e062",
+        "3969fc62f4f6e072",
+        "3170f860f4f6e472",
+        "1cacd0b033292b29",
+        "8eaaf4d1f9691066",
+        "3c703838387c7800",
+        "1c70383c5cf87000",
+        "1860307890b87000"
+      ],
+      "title": "Night Shift",
+      "posted_at": "2027-01-01 22:16:25",
+      "reel": {},
+      "handed_to_alfonso": "exports/2027-01-01_night-shift.mp4"
     }
   ]
 }
