@@ -170,3 +170,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
   88.900-91.300 = raw 1000.0-1002.4 (raw = mix +911.100)
   91.300-93.600 = raw 1004.2-1006.5 (raw = mix +912.900)
   frames 5616 dur 93.6 DONE
+- V1 storyboard DONE (89.3 s, 141.02 bpm; Trap Bar Deadlift, Lat Pulldown, Incline Curl, Dumbbell Deadlift). Cuts + Kling (#13 #79 #28 #5) running.
