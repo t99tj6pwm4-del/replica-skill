@@ -173,3 +173,5 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - V1 storyboard DONE (89.3 s, 141.02 bpm; Trap Bar Deadlift, Lat Pulldown, Incline Curl, Dumbbell Deadlift). Cuts + Kling (#13 #79 #28 #5) running.
 - V1 Kling jobs (index 1-4): 5202711d-9882-4458-bb58-12d13dd6f2dc 9b6421e3-db9f-40c6-9438-35635ae564be ac5eb10f-c721-4622-99ee-958a6fc19cf0 267d5824-570a-4637-b06a-75adde324527 (read, never resubmit). Clips go to /tmp/kc/v1/.
 - PARALLEL: videos 2-5 live in output_v2..output_v5 (run every script with FONZI_OUTPUT=$PWD/output_vN). V1 stays in output/. Storyboards V2+V3 running. Renders and cut-out model strictly one at a time.
+- V1 angles approved and copied to output/flow_pack/returned (1 cropped in). Next V1: cuts report, then multicam_prompt --unfreeze --shots=13,79,28,5 --times=15.631-18.631,32.534-35.534,52.518-55.518,65.823-68.823, multicam_generate, text plan.
+- V3 storyboard DONE (90.81 s, 142.68 bpm; Cable Fly, Triceps Pushdown, Leaning Pushdown, Alternating Curl); angles 13@15.9 32@29.4 10@47.6 44@65.8.
