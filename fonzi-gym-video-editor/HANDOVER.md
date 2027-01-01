@@ -203,3 +203,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - V5 angles all approved in output_v5/flow_pack/returned. After V5 cuts: mcrun.sh 5 13,30,48,77 10.9-13.9,30.7-33.7,54.4-57.4,82.3-85.3 (only when no CUTOUT_BUSY).
 - V2 multicam DONE; text plan running. V1 titles may run now (MC_DONE).
 - V4 text plan DONE; FormTip got optional x (set 380 for V4). V4 WO-01/02 worker next.
+- V2 text plan DONE; V2, V3, V4 WO-01/02 workers running; V1 WO-03 running with CUTOUT_BUSY; V5 cuts waiting for memory.
