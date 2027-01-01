@@ -216,3 +216,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - V1 BACK DAY: QA PASS, exported to exports/2027-01-01_back-day.mp4/.txt. HOLD: send all 5 together. Helpers: /tmp/kc/ctitles.py <out>, /tmp/kc/ship.sh <v> "<caption>", /tmp/kc/ranges.py <v> "<title>".
 - V5 WO-01/02 DONE. All graphics done; titles queue: V3 (running), V4, V2, V5.
 - V4 WO-03 titles worker queued behind V3 (lock CUTOUT_BUSY).
+- 2027-01-01 18:00: resumed after the usage limit. V3 titles 1-3 cached, title 4 to do (agent a0327f4266889231a resumed); V4 titles agent a7f34574af34669fd resumed behind it.
