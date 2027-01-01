@@ -220,3 +220,4 @@ Remotion still tests: pass textLook AND endCard in the props, or the demo defaul
 - V3 WO-03 DONE, titles in storyboard; V3 render queued (/tmp/kc/fr.sh 3, log /tmp/kc/render3.log) after V4 titles; then V2 titles worker. After that: fr.sh 4, V5 titles, fr.sh 2, fr.sh 5, QA each, ship.sh.
 - V4 WO-03 DONE, titles in storyboard (LAT needs its cached every-frame mask: backup /tmp/kc/v4/mask_bak). V3 render running.
 - V4 render queued behind V3 (/tmp/kc/fr.sh 4).
+- V3 FINAL RENDER DONE; QA running. V4 render running.
